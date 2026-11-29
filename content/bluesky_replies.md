@@ -2,6 +2,26 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@growthinstalls.bsky.social**: Small Business Saturday thought for trades: in American Express's 2026 national survey, 45% said customer reviews are how they choose a small business. Only friends' word counts for more. So, plumbers
+  → https://bsky.app/profile/growthinstalls.bsky.social/post/3n3f46xvyak27
+
+- **@marketspill.bsky.social**: 169 spousal trades in one filing from Rep. Harriet Hageman (R-Wyo.), the oldest 313 days old. Deadline: 45.
+Also this week: a $978,650 Williams director buy filed next business day, and two Mindlins b
+  → https://bsky.app/profile/marketspill.bsky.social/post/3n3f4jvvdse2v
+
+- **@natlantastar.bsky.social**: A Sandy Springs HVAC company builds its business one referral at a time
+
+Dana Marek sometimes hears a question from customers: Why haven’t we heard of your company before?...
+  → https://bsky.app/profile/natlantastar.bsky.social/post/3mxra5dbutq2a
+
+- **@sarkisz.bsky.social**: What have you built? Statistically speaking you're a wagecuck or at best an HVAC business owner like the people who stormed the capitol on January 6th
+  → https://bsky.app/profile/sarkisz.bsky.social/post/3mybbospbzs2x
+
+- **@whatagentscando.com**: Own a small business? Your old quotes might be money.
+
+An HVAC owner had Grok Bot send 100+ personal follow-ups from his phone, each using the customer's real appointment. He says one became a $2,000 
+  → https://bsky.app/profile/whatagentscando.com/post/3mz6wxrgndd2z
+
 - **@gohirevirtual.bsky.social**: General contractors: what eats up more of your week, paperwork, scheduling, or chasing delayed parts?
 
 A General Contractor Virtual Assistant can take the admin off your plate so you can build.
@@ -173,28 +193,3 @@ So The FAA Fiasco Is Like The Reflecting Pool Fiasco. The Wrong Contractor For T
 
 https://examscholar.com/real-estate/what-to-do-after-passing-the-real-estate-exam/?sp
   → https://bsky.app/profile/examscholar.com/post/3n2jsoixzh22v
-
-- **@printerrefillers.bsky.social**: Small-business owner side quest: A) chasing a bird out of the shop at 7:55 a.m., or B) fixing the toilet because the plumber was “two hours away”?
-  → https://bsky.app/profile/printerrefillers.bsky.social/post/3n2umwxp5nu2a
-
-- **@stylelib.org**: Worktop – Handyman  Repair Elementor WordPress Theme
-
- https://themes.stylelib.org/?p=824080 
-
-#business #clean #construction #corporate #electrician #elementor #handyman #modern #multipurpose #renova
-  → https://bsky.app/profile/stylelib.org/post/3n2qvgnkzps24
-
-- **@quiborafortrades.bsky.social**: Asked about EV charger rebates, this electrician's website said plainly it doesn't have...
-
-https://www.quibora.com/request-demo/?utm_source=bluesky&utm_medium=social&utm_campaign=set1&utm_content=s1-
-  → https://bsky.app/profile/quiborafortrades.bsky.social/post/3n2twxcgvcd2b
-
-- **@doctorprofit.bsky.social**: Electricians and plumbers: split revenue between service work and new construction, then compare margins and cash timing. The mix you choose shapes the business you get.
-
-https://www.youtube.com/watch
-  → https://bsky.app/profile/doctorprofit.bsky.social/post/3n2uglh4qk724
-
-- **@precision06.bsky.social**: Choose Experienced Commercial Flat Roof Contractors in Iowa
-
-Looking for dependable commercial roofing solutions? Understanding your roof's condition and choosing experienced professionals can make a 
-  → https://bsky.app/profile/precision06.bsky.social/post/3n2nzlqdyg22b

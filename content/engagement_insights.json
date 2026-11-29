@@ -1,12 +1,12 @@
 {
-  "generated": "2026-11-28T12:51",
+  "generated": "2026-11-28T18:28",
   "min_views_for_rank": 20,
   "channels": {
     "FB Reels": {
       "posts": 25,
-      "views": 4387,
+      "views": 4503,
       "engagements": 2,
-      "er": 0.05
+      "er": 0.04
     },
     "YT Shorts": {
       "posts": 25,
@@ -85,6 +85,18 @@
     },
     {
       "channel": "FB Reels",
+      "id": "1161003503000881",
+      "caption": "You always felt the lead sites were lying. They were \u2014 the FTC fined Angi's HomeAdvisor $7.2M for deceiving contractors. You weren't crazy. ",
+      "views": 205,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagements": 0,
+      "er": 0.0,
+      "date": "2026-11-28"
+    },
+    {
+      "channel": "FB Reels",
       "id": "1795032361791268",
       "caption": "A booked job from Angi runs you $542. The same job from a Google ad? $168. Stop renting your business from a website.\n\n\ud83d\udc47 Worst you've paid a",
       "views": 210,
@@ -106,33 +118,9 @@
       "engagements": 0,
       "er": 0.0,
       "date": "2026-11-26"
-    },
-    {
-      "channel": "FB Reels",
-      "id": "1851275622678354",
-      "caption": "Ranking the trades by cash per job: HVAC $2,110, Plumbing $1,714, Electrical $1,434. Painters\u2026 we didn't have the heart.\n\n\ud83d\udc47 Where'd your tra",
-      "views": 262,
-      "reactions": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagements": 0,
-      "er": 0.0,
-      "date": "2026-11-26"
     }
   ],
   "bottom": [
-    {
-      "channel": "FB Reels",
-      "id": "1751160273290339",
-      "caption": "The 1 number that cuts half your ad spend \u2014 the full breakdown's on the pod. Free playbook: https://booked-job.com \ud83d\udc47\n\n\u2795 Follow Booked Job fo",
-      "views": 89,
-      "reactions": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagements": 0,
-      "er": 0.0,
-      "date": "2026-11-16"
-    },
     {
       "channel": "FB Reels",
       "id": "2371050496999560",
@@ -216,6 +204,18 @@
       "engagements": 0,
       "er": 0.0,
       "date": "2026-11-20"
+    },
+    {
+      "channel": "FB Reels",
+      "id": "29366115389687679",
+      "caption": "When to fire Angi \u2014 the full breakdown's on the pod. Free playbook: https://booked-job.com \ud83d\udc47\n\n\ud83d\udee0\ufe0f Follow for the math nobody in marketing sho",
+      "views": 230,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagements": 0,
+      "er": 0.0,
+      "date": "2026-11-21"
     }
   ],
   "note": "ER = (reactions+comments+shares)/views, %. 'top' = hooks that earned a reaction when seen; feed these patterns into new posts. Everything near 0 = reach without resonance (content problem)."

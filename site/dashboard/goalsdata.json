@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T13:06",
+  "generated": "2026-11-28T18:42",
   "period": {
     "start": "2026-07-28",
     "end": "2026-08-27",
@@ -23,7 +23,7 @@
         "cat": "Social",
         "icon": "\ud83d\udce3",
         "label": "Social posts (all channels)",
-        "current": 2,
+        "current": 3,
         "target": 22,
         "status": "red",
         "needs": null
@@ -115,7 +115,7 @@
         "cat": "Social",
         "icon": "\ud83d\udd25",
         "label": "Engagement actions",
-        "current": 1,
+        "current": 0,
         "target": 250,
         "status": "red",
         "needs": null
@@ -125,7 +125,7 @@
         "cat": "Traffic",
         "icon": "\ud83c\udf10",
         "label": "Website visits",
-        "current": 5527,
+        "current": 5669,
         "target": 300,
         "status": "green",
         "needs": null
@@ -207,7 +207,7 @@
         "cat": "Traffic",
         "icon": "\ud83c\udf10",
         "label": "Website visits",
-        "current": 28034,
+        "current": 28176,
         "target": 1500,
         "status": "green",
         "needs": null
@@ -222,9 +222,9 @@
   "counters": {
     "articles": 150,
     "reels": 57,
-    "social_posts": 1101,
+    "social_posts": 1102,
     "followers": 402,
-    "engagement": 4,
+    "engagement": 3,
     "yt_views": 2626,
     "yt_shorts": 73,
     "email_subs": 8,
@@ -269,8 +269,8 @@
     },
     {
       "title": "\ud83d\udd25 Engagement actions behind this week",
-      "why": "1/250 \u2014 249 short of pace.",
-      "prompt": "We're behind on engagement actions this week (1/250). Refill the social queues / add more variant cards."
+      "why": "0/250 \u2014 250 short of pace.",
+      "prompt": "We're behind on engagement actions this week (0/250). Refill the social queues / add more variant cards."
     }
   ]
 }
