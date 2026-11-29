@@ -1,12 +1,13 @@
 {
   "done": [
-    "first-to-answer",
-    "last-guy",
-    "bj-first10k",
-    "is-angi-worth-it",
-    "low-bid",
     "chargeback-trap",
+    "low-bid",
+    "missed-call",
+    "last-guy",
     "519-reviews",
-    "eight-automations"
+    "first-to-answer",
+    "eight-automations",
+    "is-angi-worth-it",
+    "bj-first10k"
   ]
 }

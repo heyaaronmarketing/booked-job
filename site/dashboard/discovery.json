@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T08:38:37Z",
+  "updated": "2026-11-29T17:41:52Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -78,12 +78,12 @@
     "tags": [
       {
         "tag": "#homeimprovement",
-        "uses": 33,
+        "uses": 34,
         "link": "https://mastodon.social/tags/homeimprovement"
       },
       {
         "tag": "#contractor",
-        "uses": 27,
+        "uses": 29,
         "link": "https://mastodon.social/tags/contractor"
       },
       {
@@ -93,7 +93,7 @@
       },
       {
         "tag": "#contractors",
-        "uses": 10,
+        "uses": 11,
         "link": "https://mastodon.social/tags/contractors"
       },
       {
@@ -122,6 +122,11 @@
         "link": "https://mastodon.social/tags/hvacrepairs"
       },
       {
+        "tag": "#hvacousticperforatedacoustics",
+        "uses": 1,
+        "link": "https://mastodon.social/tags/hvacousticperforatedacoustics"
+      },
+      {
         "tag": "#roofing",
         "uses": 1,
         "link": "https://mastodon.social/tags/roofing"
@@ -130,11 +135,6 @@
         "tag": "#Contractorgame",
         "uses": 1,
         "link": "https://mastodon.social/tags/Contractorgame"
-      },
-      {
-        "tag": "#handyman",
-        "uses": 1,
-        "link": "https://mastodon.social/tags/handyman"
       }
     ],
     "accounts": [
@@ -155,7 +155,7 @@
       },
       {
         "handle": "@homeassistant@fosstodon.org",
-        "followers": 23749,
+        "followers": 23750,
         "link": "https://fosstodon.org/@homeassistant"
       },
       {
@@ -165,7 +165,7 @@
       },
       {
         "handle": "@home-page-newyorktimes@flipboard.com",
-        "followers": 8443,
+        "followers": 8445,
         "link": "https://flipboard.com/@newyorktimes/home-page-91uottdbz"
       },
       {
@@ -185,7 +185,7 @@
       },
       {
         "handle": "@Noshir",
-        "followers": 733,
+        "followers": 734,
         "link": "https://mastodon.social/@Noshir"
       }
     ]
@@ -201,14 +201,14 @@
     {
       "handle": "@hungcontractor.bsky.social",
       "display": "Hung contractor",
-      "followers": 8692,
+      "followers": 8691,
       "desc": "…",
       "link": "https://bsky.app/profile/hungcontractor.bsky.social"
     },
     {
       "handle": "@hndymn.bsky.social",
       "display": "HandymanNick",
-      "followers": 4422,
+      "followers": 4424,
       "desc": "Married pig faggot growing its hole, spreading some love and ffinding its tribe| 18+ | FF | piss | cum | big toys | big ",
       "link": "https://bsky.app/profile/hndymn.bsky.social"
     },
@@ -250,7 +250,7 @@
     {
       "handle": "@thatroofingguy.bsky.social",
       "display": "That Roofing Guy",
-      "followers": 1416,
+      "followers": 1415,
       "desc": "Blue voter Will definitely put a taliMAGAban cult member in their place. Seahawks, Mariners, Kraken, Storm, Sounders #br",
       "link": "https://bsky.app/profile/thatroofingguy.bsky.social"
     },
@@ -285,7 +285,7 @@
     {
       "handle": "@thebarehandyman.bsky.social",
       "display": "The Bare Handyman",
-      "followers": 750,
+      "followers": 749,
       "desc": "professional handyman",
       "link": "https://bsky.app/profile/thebarehandyman.bsky.social"
     }

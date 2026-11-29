@@ -1,18 +1,19 @@
 {
   "done": [
-    "pricing-diagnostic-fee",
-    "ugc-before-after",
-    "lastguy-diy",
-    "pricing-callback",
-    "lastguy-worst",
-    "pricing-pick-two",
-    "pricing-friend-price",
     "lastguy-rate",
     "pricing-once-not-twice",
     "lastguy-flextape",
+    "pricing-callback",
+    "pricing-pick-two",
+    "lastguy-panel",
+    "ba-credit",
+    "ugc-before-after",
+    "lastguy-worst",
+    "pricing-friend-price",
+    "pricing-diagnostic-fee",
     "pricing-insurance",
-    "pricing-low-bid",
-    "lastguy-panel"
+    "lastguy-diy",
+    "pricing-low-bid"
   ],
-  "last_iso": "2026-11-29T02:39:46"
+  "last_iso": "2026-11-29T11:55:17"
 }

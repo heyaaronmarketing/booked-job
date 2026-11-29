@@ -2,6 +2,18 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@madpaul67.bsky.social**: Exactly! Maybe if Trump hadn't fired hundreds of FAA workers they could have fixed the problem! BTW, any chance the "contractor" has ties to anyone in the Administration? Follow the money and let's se
+  → https://bsky.app/profile/madpaul67.bsky.social/post/3n2cwiycgss2l
+
+- **@tonistarkiii.bsky.social**: youtube.com/watch?v=BN4m...
+So The FAA Fiasco Is Like The Reflecting Pool Fiasco. The Wrong Contractor For The Job And It All Leads Back To The Grifting Department At The White House!!! We Gotta Clean
+  → https://bsky.app/profile/tonistarkiii.bsky.social/post/3n2efdgm74k2e
+
+- **@examscholar.com**: Passing the real estate exam doesn't mean you can earn commission yet. Here's what actually comes next, in order.
+
+https://examscholar.com/real-estate/what-to-do-after-passing-the-real-estate-exam/?sp
+  → https://bsky.app/profile/examscholar.com/post/3n2jsoixzh22v
+
 - **@stylelib.org**: Worktop – Handyman  Repair Elementor WordPress Theme
 
  https://themes.stylelib.org/?p=824080 
@@ -189,14 +201,3 @@ We provide specialty accounting & bookkeeping for:
 
 Thank you Anderson, I guess what I was trying to say is they were the embodiedment of small business ow
   → https://bsky.app/profile/starshine.bsky.social/post/3muytw23am22m
-
-- **@dicksonsource.bsky.social**: Retrofitting Older Commercial HVAC Systems: What's the ROI on Aging Equipment Upgrades? - https://dicksoncountysource.com/retrofitting-older-commercial-hvac-systems-whats-the-roi-on-aging-equipment-up
-  → https://bsky.app/profile/dicksonsource.bsky.social/post/3mv6cxwxb3b2o
-
-- **@wilsoncountysource.bsky.social**: Retrofitting Older Commercial HVAC Systems: What's the ROI on Aging Equipment Upgrades? - https://wilsoncountysource.com/retrofitting-older-commercial-hvac-systems-whats-the-roi-on-aging-equipment-upg
-  → https://bsky.app/profile/wilsoncountysource.bsky.social/post/3mv6d2vhchs2b
-
-- **@handle.invalid**: If you own an HVAC, plumbing, or electrical company, when did you last check your Google Business Profile yourself?
-
-You know, a lot of times an owner tells me, “We already had somebody set that up.” 
-  → https://bsky.app/profile/handle.invalid/post/3mx7ssrdqs52g
