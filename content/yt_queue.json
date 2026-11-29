@@ -369,6 +369,22 @@
       "thumbnail": "site/thumbs/bj-ai-thumb.png"
     },
     {
+      "id": "bj-speed",
+      "hook": "Answer in 5 minutes",
+      "title": "Answer in 5 minutes #Shorts",
+      "description": "78% of homeowners hire whoever answers first. Call back in 5 minutes and you're 21× more likely to close. Miss 1 in 7 calls and that's rent walking out the door.\n\n👇 How fast do you call a lead back?\n\n#speedtolead #sales #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
+      "tags": [
+        "speedtolead",
+        "sales",
+        "contractorlife",
+        "smallbusiness",
+        "tradeslife",
+        "homeservices"
+      ],
+      "video": "site/reels/bj-speed.mp4",
+      "thumbnail": "site/thumbs/bj-speed-thumb.png"
+    },
+    {
       "id": "stop-renting-leads",
       "hook": "Stop renting your leads",
       "script": "Here's the trap with lead sites. The day you stop paying, the leads stop. You rented an audience instead of building one. Every dollar into shared leads is a dollar not building something that keeps producing after you turn it off. Own your leads. Own your shop. Follow Booked Job.",
@@ -413,22 +429,6 @@
         "marketing"
       ],
       "video": "site/reels/pod-ep02-onetap.mp4"
-    },
-    {
-      "id": "bj-speed",
-      "hook": "Answer in 5 minutes",
-      "title": "Answer in 5 minutes #Shorts",
-      "description": "78% of homeowners hire whoever answers first. Call back in 5 minutes and you're 21× more likely to close. Miss 1 in 7 calls and that's rent walking out the door.\n\n👇 How fast do you call a lead back?\n\n#speedtolead #sales #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
-      "tags": [
-        "speedtolead",
-        "sales",
-        "contractorlife",
-        "smallbusiness",
-        "tradeslife",
-        "homeservices"
-      ],
-      "video": "site/reels/bj-speed.mp4",
-      "thumbnail": "site/thumbs/bj-speed-thumb.png"
     },
     {
       "id": "bj-gbp",
@@ -483,6 +483,21 @@
       "title": "How to Actually Get Google Reviews #shorts #trades"
     },
     {
+      "id": "bj-fakemaps",
+      "hook": "Someone cloned your Google listing",
+      "title": "Someone cloned your Google listing #Shorts",
+      "description": "Shady lead companies clone your Maps listing, grab your calls, and sell your customers back to you. Search your own name — if there are two of you, one is stealing.\n\n👇 Ever found a fake listing of your shop?\n\n#googlemaps #scamalert #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
+      "tags": [
+        "googlemaps",
+        "scamalert",
+        "contractorlife",
+        "smallbusiness",
+        "tradeslife",
+        "homeservices"
+      ],
+      "video": "site/reels/bj-fakemaps.mp4"
+    },
+    {
       "id": "pod-ep02-invisible",
       "hook": "91% won't call a shop under 4 stars",
       "title": "91% won't call a shop under 4 stars #Shorts",
@@ -535,21 +550,6 @@
       "video": "site/reels/pod-ep01-shared.mp4"
     },
     {
-      "id": "bj-fakemaps",
-      "hook": "Someone cloned your Google listing",
-      "title": "Someone cloned your Google listing #Shorts",
-      "description": "Shady lead companies clone your Maps listing, grab your calls, and sell your customers back to you. Search your own name — if there are two of you, one is stealing.\n\n👇 Ever found a fake listing of your shop?\n\n#googlemaps #scamalert #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
-      "tags": [
-        "googlemaps",
-        "scamalert",
-        "contractorlife",
-        "smallbusiness",
-        "tradeslife",
-        "homeservices"
-      ],
-      "video": "site/reels/bj-fakemaps.mp4"
-    },
-    {
       "id": "bj-missedcall",
       "hook": "Every missed call = the other guy's job",
       "title": "Every missed call = the other guy's job #Shorts",
@@ -564,6 +564,12 @@
       ],
       "video": "site/reels/bj-missedcall.mp4",
       "thumbnail": "site/thumbs/bj-missedcall-thumb.png"
+    },
+    {
+      "id": "lesson-cpl-vs-cpbj",
+      "hook": "A cheap lead can be your most expensive one",
+      "script": "Cost per lead is the bait. Cost per booked job is the meal. A cheap lead that never books is the most expensive lead there is. Stop judging a source by the sticker price. Judge it by what a booked job actually costs you. Follow Booked Job.",
+      "title": "Why Cheap Leads Are a Trap (CPL vs CPBJ) #shorts #contractor"
     },
     {
       "id": "pod-ep01-starter",
@@ -609,21 +615,6 @@
         "homeservices"
       ],
       "video": "site/reels/bj-scam.mp4"
-    },
-    {
-      "id": "bj-slow",
-      "hook": "Slow season starts in July",
-      "title": "Slow season starts in July #Shorts",
-      "description": "Demand triples Feb→July then falls off a cliff. Everybody markets in July when it's easy. The winners market in February.\n\n👇 Who's already dreading January?\n\n#marketing #seasonal #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
-      "tags": [
-        "marketing",
-        "seasonal",
-        "contractorlife",
-        "smallbusiness",
-        "tradeslife",
-        "homeservices"
-      ],
-      "video": "site/reels/bj-slow.mp4"
     },
     {
       "id": "low-bid",
@@ -672,12 +663,6 @@
       "video": "site/reels/pod-ep03-trap.mp4"
     },
     {
-      "id": "lesson-cpl-vs-cpbj",
-      "hook": "A cheap lead can be your most expensive one",
-      "script": "Cost per lead is the bait. Cost per booked job is the meal. A cheap lead that never books is the most expensive lead there is. Stop judging a source by the sticker price. Judge it by what a booked job actually costs you. Follow Booked Job.",
-      "title": "Why Cheap Leads Are a Trap (CPL vs CPBJ) #shorts #contractor"
-    },
-    {
       "id": "pod-ep01-verdict",
       "hook": "When to fire Angi",
       "title": "When to fire Angi #Shorts",
@@ -717,6 +702,21 @@
         "homeservices"
       ],
       "video": "site/reels/bj-cheapbid.mp4"
+    },
+    {
+      "id": "bj-slow",
+      "hook": "Slow season starts in July",
+      "title": "Slow season starts in July #Shorts",
+      "description": "Demand triples Feb→July then falls off a cliff. Everybody markets in July when it's easy. The winners market in February.\n\n👇 Who's already dreading January?\n\n#marketing #seasonal #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
+      "tags": [
+        "marketing",
+        "seasonal",
+        "contractorlife",
+        "smallbusiness",
+        "tradeslife",
+        "homeservices"
+      ],
+      "video": "site/reels/bj-slow.mp4"
     },
     {
       "id": "pod-ep02-peak",
@@ -767,18 +767,6 @@
       "video": "site/reels/bj-wordpress.mp4"
     },
     {
-      "id": "lesson-website-job",
-      "hook": "Your website has exactly one job",
-      "script": "Your website has one job. Turn a visitor into a phone call. Most fail. The average contractor site converts two to three percent. Make it fast, make it mobile, put a giant tap to call number up top, show proof, and give one clear action. That's it. Follow Booked Job.",
-      "title": "Why 98% Leave Your Website #shorts #smallbusiness"
-    },
-    {
-      "id": "lesson-reviews-decide",
-      "hook": "They judge you before you say a word",
-      "script": "Before a customer ever hears your voice, they've judged you by your reviews. Count, recency, and how you respond all matter. A shop with a hundred and forty recent reviews beats one with twelve, even at a higher price. Reviews aren't vanity. They're your close rate. Follow Booked Job.",
-      "title": "Reviews Decide Who Gets the Call #shorts #trades"
-    },
-    {
       "id": "bj-stormchaser",
       "hook": "The storm-chaser scam",
       "title": "The storm-chaser scam #Shorts",
@@ -792,6 +780,18 @@
         "homeservices"
       ],
       "video": "site/reels/bj-stormchaser.mp4"
+    },
+    {
+      "id": "lesson-website-job",
+      "hook": "Your website has exactly one job",
+      "script": "Your website has one job. Turn a visitor into a phone call. Most fail. The average contractor site converts two to three percent. Make it fast, make it mobile, put a giant tap to call number up top, show proof, and give one clear action. That's it. Follow Booked Job.",
+      "title": "Why 98% Leave Your Website #shorts #smallbusiness"
+    },
+    {
+      "id": "lesson-reviews-decide",
+      "hook": "They judge you before you say a word",
+      "script": "Before a customer ever hears your voice, they've judged you by your reviews. Count, recency, and how you respond all matter. A shop with a hundred and forty recent reviews beats one with twelve, even at a higher price. Reviews aren't vanity. They're your close rate. Follow Booked Job.",
+      "title": "Reviews Decide Who Gets the Call #shorts #trades"
     },
     {
       "id": "bj-favor",

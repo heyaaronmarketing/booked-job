@@ -1,12 +1,12 @@
 {
-  "generated": "2026-11-28T18:28",
+  "generated": "2026-11-29T02:38",
   "min_views_for_rank": 20,
   "channels": {
     "FB Reels": {
       "posts": 25,
-      "views": 4503,
-      "engagements": 2,
-      "er": 0.04
+      "views": 4520,
+      "engagements": 3,
+      "er": 0.07
     },
     "YT Shorts": {
       "posts": 25,
@@ -16,9 +16,9 @@
     },
     "TikTok": {
       "posts": 1,
-      "views": 35,
+      "views": 36,
       "engagements": 3,
-      "er": 8.57
+      "er": 8.33
     }
   },
   "post_count": 51,
@@ -61,6 +61,18 @@
     },
     {
       "channel": "FB Reels",
+      "id": "2261886534423757",
+      "caption": "One lead by trade: Electrical $39, HVAC $51, Plumbing $57, Roofing $79. And that's the cheap channel. Know your number or you're flying blin",
+      "views": 215,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "engagements": 1,
+      "er": 0.47,
+      "date": "2026-11-29"
+    },
+    {
+      "channel": "FB Reels",
       "id": "1009662104891298",
       "caption": "You need 519 Google reviews to rank #1 in HVAC. Most shops have 12. The guy beating you didn't do better work \u2014 he just asked.\n\n\ud83d\udc47 Drop your ",
       "views": 253,
@@ -99,40 +111,16 @@
       "channel": "FB Reels",
       "id": "1795032361791268",
       "caption": "A booked job from Angi runs you $542. The same job from a Google ad? $168. Stop renting your business from a website.\n\n\ud83d\udc47 Worst you've paid a",
-      "views": 210,
+      "views": 211,
       "reactions": 0,
       "comments": 0,
       "shares": 0,
       "engagements": 0,
       "er": 0.0,
       "date": "2026-11-27"
-    },
-    {
-      "channel": "FB Reels",
-      "id": "1170522612007818",
-      "caption": "Demand triples Feb\u2192July then falls off a cliff. Everybody markets in July when it's easy. The winners market in February.\n\n\ud83d\udc47 Who's already d",
-      "views": 237,
-      "reactions": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagements": 0,
-      "er": 0.0,
-      "date": "2026-11-26"
     }
   ],
   "bottom": [
-    {
-      "channel": "FB Reels",
-      "id": "2371050496999560",
-      "caption": "Why an 'expensive' exclusive lead wins \u2014 the full breakdown's on the pod. Free playbook: https://booked-job.com \ud83d\udc47\n\n\ud83d\udd27 Follow Booked Job. Get ",
-      "views": 201,
-      "reactions": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagements": 0,
-      "er": 0.0,
-      "date": "2026-11-17"
-    },
     {
       "channel": "FB Reels",
       "id": "1457902059851719",
@@ -210,6 +198,18 @@
       "id": "29366115389687679",
       "caption": "When to fire Angi \u2014 the full breakdown's on the pod. Free playbook: https://booked-job.com \ud83d\udc47\n\n\ud83d\udee0\ufe0f Follow for the math nobody in marketing sho",
       "views": 230,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagements": 0,
+      "er": 0.0,
+      "date": "2026-11-21"
+    },
+    {
+      "channel": "FB Reels",
+      "id": "1691250939280324",
+      "caption": "Answer in 5 minutes or lose the job \u2014 the full breakdown's on the pod. Free playbook: https://booked-job.com \ud83d\udc47\n\n\ud83d\udee0\ufe0f Follow for the math nobod",
+      "views": 246,
       "reactions": 0,
       "comments": 0,
       "shares": 0,

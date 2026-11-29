@@ -2,6 +2,28 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@stylelib.org**: Worktop – Handyman  Repair Elementor WordPress Theme
+
+ https://themes.stylelib.org/?p=824080 
+
+#business #clean #construction #corporate #electrician #elementor #handyman #modern #multipurpose #renova
+  → https://bsky.app/profile/stylelib.org/post/3n2qvgnkzps24
+
+- **@quiborafortrades.bsky.social**: Asked about EV charger rebates, this electrician's website said plainly it doesn't have...
+
+https://www.quibora.com/request-demo/?utm_source=bluesky&utm_medium=social&utm_campaign=set1&utm_content=s1-
+  → https://bsky.app/profile/quiborafortrades.bsky.social/post/3n2twxcgvcd2b
+
+- **@doctorprofit.bsky.social**: Electricians and plumbers: split revenue between service work and new construction, then compare margins and cash timing. The mix you choose shapes the business you get.
+
+https://www.youtube.com/watch
+  → https://bsky.app/profile/doctorprofit.bsky.social/post/3n2uglh4qk724
+
+- **@fixfoxai.bsky.social**: If you own an electrical company, listen to this.
+
+This electrician was inside a panel when a homeowner called about dead outlets. AVA, his virtual receptionist, answered and started booking the job. 
+  → https://bsky.app/profile/fixfoxai.bsky.social/post/3n3fcivbouj2l
+
 - **@growthinstalls.bsky.social**: Small Business Saturday thought for trades: in American Express's 2026 national survey, 45% said customer reviews are how they choose a small business. Only friends' word counts for more. So, plumbers
   → https://bsky.app/profile/growthinstalls.bsky.social/post/3n3f46xvyak27
 
@@ -178,18 +200,3 @@ Thank you Anderson, I guess what I was trying to say is they were the embodiedme
 
 You know, a lot of times an owner tells me, “We already had somebody set that up.” 
   → https://bsky.app/profile/handle.invalid/post/3mx7ssrdqs52g
-
-- **@rutherfordsource.bsky.social**: Retrofitting Older Commercial HVAC Systems: What's the ROI on Aging Equipment Upgrades?- https://rutherfordsource.com/retrofitting-older-commercial-hvac-systems-whats-the-roi-on-aging-equipment-upgrad
-  → https://bsky.app/profile/rutherfordsource.bsky.social/post/3n2t32mvobn2e
-
-- **@operandicat.bsky.social**: How does ServiceNow NOW support social workers transitioning into skilled trades? — https://mentaport.xyz/knowledge/how_does_servicenow_now_support_social_workers_transitioning_into_skilled_trades.php
-  → https://bsky.app/profile/operandicat.bsky.social/post/3n2w65isyo32a
-
-- **@tonistarkiii.bsky.social**: youtube.com/watch?v=BN4m...
-So The FAA Fiasco Is Like The Reflecting Pool Fiasco. The Wrong Contractor For The Job And It All Leads Back To The Grifting Department At The White House!!! We Gotta Clean
-  → https://bsky.app/profile/tonistarkiii.bsky.social/post/3n2efdgm74k2e
-
-- **@examscholar.com**: Passing the real estate exam doesn't mean you can earn commission yet. Here's what actually comes next, in order.
-
-https://examscholar.com/real-estate/what-to-do-after-passing-the-real-estate-exam/?sp
-  → https://bsky.app/profile/examscholar.com/post/3n2jsoixzh22v
