@@ -1,10 +1,10 @@
 {
-  "generated": "2026-11-29T17:59",
+  "generated": "2026-11-30T01:57",
   "min_views_for_rank": 20,
   "channels": {
     "FB Reels": {
       "posts": 25,
-      "views": 4628,
+      "views": 4643,
       "engagements": 3,
       "er": 0.06
     },
@@ -63,7 +63,7 @@
       "channel": "FB Reels",
       "id": "2261886534423757",
       "caption": "One lead by trade: Electrical $39, HVAC $51, Plumbing $57, Roofing $79. And that's the cheap channel. Know your number or you're flying blin",
-      "views": 216,
+      "views": 218,
       "reactions": 1,
       "comments": 0,
       "shares": 0,
@@ -97,42 +97,30 @@
     },
     {
       "channel": "FB Reels",
+      "id": "1192327690021194",
+      "caption": "91% of people won't even call a shop under 4 stars. They filter you out before you ever ring. Your reputation sells before you say a word.\n\n",
+      "views": 228,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagements": 0,
+      "er": 0.0,
+      "date": "2026-11-30"
+    },
+    {
+      "channel": "FB Reels",
       "id": "29658019320476264",
       "caption": "Name a more expensive sentence than 'while you're here, can you just take a quick look?' That look is free. Your drive back isn't.\n\n\ud83d\udc47 Worst ",
-      "views": 226,
+      "views": 227,
       "reactions": 0,
       "comments": 0,
       "shares": 0,
       "engagements": 0,
       "er": 0.0,
       "date": "2026-11-29"
-    },
-    {
-      "channel": "FB Reels",
-      "id": "1161003503000881",
-      "caption": "You always felt the lead sites were lying. They were \u2014 the FTC fined Angi's HomeAdvisor $7.2M for deceiving contractors. You weren't crazy. ",
-      "views": 211,
-      "reactions": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagements": 0,
-      "er": 0.0,
-      "date": "2026-11-28"
     }
   ],
   "bottom": [
-    {
-      "channel": "FB Reels",
-      "id": "29669671432637296",
-      "caption": "Why the 'cheap' lead is the expensive one \u2014 the full breakdown's on the pod. Free playbook: https://booked-job.com \ud83d\udc47\n\n\ud83d\udd27 Follow Booked Job. G",
-      "views": 219,
-      "reactions": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagements": 0,
-      "er": 0.0,
-      "date": "2026-11-17"
-    },
     {
       "channel": "FB Reels",
       "id": "2026608211631301",
@@ -216,6 +204,18 @@
       "engagements": 0,
       "er": 0.0,
       "date": "2026-11-21"
+    },
+    {
+      "channel": "FB Reels",
+      "id": "1665291031705665",
+      "caption": "The $7.2M FTC fine on Angi's leads \u2014 the full breakdown's on the pod. Free playbook: https://booked-job.com \ud83d\udc47\n\n\u2795 Follow Booked Job for the r",
+      "views": 328,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagements": 0,
+      "er": 0.0,
+      "date": "2026-11-22"
     }
   ],
   "note": "ER = (reactions+comments+shares)/views, %. 'top' = hooks that earned a reaction when seen; feed these patterns into new posts. Everything near 0 = reach without resonance (content problem)."

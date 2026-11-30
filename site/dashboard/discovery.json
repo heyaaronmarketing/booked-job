@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T23:59:29Z",
+  "updated": "2026-11-30T07:57:34Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -78,38 +78,33 @@
     "tags": [
       {
         "tag": "#homeimprovement",
-        "uses": 35,
+        "uses": 28,
         "link": "https://mastodon.social/tags/homeimprovement"
       },
       {
         "tag": "#contractor",
-        "uses": 29,
+        "uses": 25,
         "link": "https://mastodon.social/tags/contractor"
       },
       {
-        "tag": "#hvac",
-        "uses": 12,
-        "link": "https://mastodon.social/tags/hvac"
-      },
-      {
         "tag": "#plumbing",
-        "uses": 11,
+        "uses": 12,
         "link": "https://mastodon.social/tags/plumbing"
       },
       {
+        "tag": "#hvac",
+        "uses": 10,
+        "link": "https://mastodon.social/tags/hvac"
+      },
+      {
         "tag": "#contractors",
-        "uses": 11,
+        "uses": 9,
         "link": "https://mastodon.social/tags/contractors"
       },
       {
         "tag": "#hvacr",
-        "uses": 4,
+        "uses": 5,
         "link": "https://mastodon.social/tags/hvacr"
-      },
-      {
-        "tag": "#RoofingServices",
-        "uses": 2,
-        "link": "https://mastodon.social/tags/RoofingServices"
       },
       {
         "tag": "#handyman",
@@ -117,9 +112,9 @@
         "link": "https://mastodon.social/tags/handyman"
       },
       {
-        "tag": "#smallbusinessowners",
-        "uses": 2,
-        "link": "https://mastodon.social/tags/smallbusinessowners"
+        "tag": "#HVACTips",
+        "uses": 1,
+        "link": "https://mastodon.social/tags/HVACTips"
       },
       {
         "tag": "#hvacrepairs",
@@ -127,14 +122,19 @@
         "link": "https://mastodon.social/tags/hvacrepairs"
       },
       {
-        "tag": "#hvacousticperforatedacoustics",
-        "uses": 1,
-        "link": "https://mastodon.social/tags/hvacousticperforatedacoustics"
-      },
-      {
         "tag": "#roofing",
         "uses": 1,
         "link": "https://mastodon.social/tags/roofing"
+      },
+      {
+        "tag": "#Contractorgame",
+        "uses": 1,
+        "link": "https://mastodon.social/tags/Contractorgame"
+      },
+      {
+        "tag": "#smallbusinessowners",
+        "uses": 1,
+        "link": "https://mastodon.social/tags/smallbusinessowners"
       }
     ],
     "accounts": [
@@ -145,7 +145,7 @@
       },
       {
         "handle": "@FamilyHandyman@flipboard.com",
-        "followers": 36635,
+        "followers": 36636,
         "link": "https://flipboard.com/@FamilyHandyman"
       },
       {
@@ -194,21 +194,21 @@
     {
       "handle": "@handymanken.bsky.social",
       "display": "Ken",
-      "followers": 10878,
+      "followers": 10879,
       "desc": "A handyman, problem solver, husband, father, grandfather, American, democrat, disappointed person",
       "link": "https://bsky.app/profile/handymanken.bsky.social"
     },
     {
       "handle": "@hungcontractor.bsky.social",
       "display": "Hung contractor",
-      "followers": 8692,
+      "followers": 8693,
       "desc": "…",
       "link": "https://bsky.app/profile/hungcontractor.bsky.social"
     },
     {
       "handle": "@hndymn.bsky.social",
       "display": "HandymanNick",
-      "followers": 4424,
+      "followers": 4425,
       "desc": "Married pig faggot growing its hole, spreading some love and ffinding its tribe| 18+ | FF | piss | cum | big toys | big ",
       "link": "https://bsky.app/profile/hndymn.bsky.social"
     },
