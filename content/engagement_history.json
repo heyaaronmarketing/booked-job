@@ -403,19 +403,19 @@
     "date": "2026-11-29",
     "channels": {
       "FB Reels": {
-        "views": 4523,
+        "views": 4628,
         "engagements": 3,
-        "er": 0.07
+        "er": 0.06
       },
       "YT Shorts": {
-        "views": 368,
+        "views": 369,
         "engagements": 26,
-        "er": 7.07
+        "er": 7.05
       },
       "TikTok": {
-        "views": 36,
+        "views": 35,
         "engagements": 3,
-        "er": 8.33
+        "er": 8.57
       }
     }
   }

@@ -1,24 +1,24 @@
 {
-  "generated": "2026-11-29T11:41",
+  "generated": "2026-11-29T17:59",
   "min_views_for_rank": 20,
   "channels": {
     "FB Reels": {
       "posts": 25,
-      "views": 4523,
+      "views": 4628,
       "engagements": 3,
-      "er": 0.07
+      "er": 0.06
     },
     "YT Shorts": {
       "posts": 25,
-      "views": 368,
+      "views": 369,
       "engagements": 26,
-      "er": 7.07
+      "er": 7.05
     },
     "TikTok": {
       "posts": 1,
-      "views": 36,
+      "views": 35,
       "engagements": 3,
-      "er": 8.33
+      "er": 8.57
     }
   },
   "post_count": 51,
@@ -51,24 +51,24 @@
       "channel": "YT Shorts",
       "id": "331gN9RmblI",
       "caption": "Ep. 4 \u2014 Fire the Bot (Is an AI Receptionist Worth It?)",
-      "views": 82,
+      "views": 83,
       "reactions": 0,
       "comments": 1,
       "shares": 0,
       "engagements": 1,
-      "er": 1.22,
+      "er": 1.2,
       "date": "2026-11-12"
     },
     {
       "channel": "FB Reels",
       "id": "2261886534423757",
       "caption": "One lead by trade: Electrical $39, HVAC $51, Plumbing $57, Roofing $79. And that's the cheap channel. Know your number or you're flying blin",
-      "views": 215,
+      "views": 216,
       "reactions": 1,
       "comments": 0,
       "shares": 0,
       "engagements": 1,
-      "er": 0.47,
+      "er": 0.46,
       "date": "2026-11-29"
     },
     {
@@ -97,42 +97,30 @@
     },
     {
       "channel": "FB Reels",
-      "id": "1161003503000881",
-      "caption": "You always felt the lead sites were lying. They were \u2014 the FTC fined Angi's HomeAdvisor $7.2M for deceiving contractors. You weren't crazy. ",
-      "views": 208,
+      "id": "29658019320476264",
+      "caption": "Name a more expensive sentence than 'while you're here, can you just take a quick look?' That look is free. Your drive back isn't.\n\n\ud83d\udc47 Worst ",
+      "views": 226,
       "reactions": 0,
       "comments": 0,
       "shares": 0,
       "engagements": 0,
       "er": 0.0,
-      "date": "2026-11-28"
+      "date": "2026-11-29"
     },
     {
       "channel": "FB Reels",
-      "id": "1795032361791268",
-      "caption": "A booked job from Angi runs you $542. The same job from a Google ad? $168. Stop renting your business from a website.\n\n\ud83d\udc47 Worst you've paid a",
+      "id": "1161003503000881",
+      "caption": "You always felt the lead sites were lying. They were \u2014 the FTC fined Angi's HomeAdvisor $7.2M for deceiving contractors. You weren't crazy. ",
       "views": 211,
       "reactions": 0,
       "comments": 0,
       "shares": 0,
       "engagements": 0,
       "er": 0.0,
-      "date": "2026-11-27"
+      "date": "2026-11-28"
     }
   ],
   "bottom": [
-    {
-      "channel": "FB Reels",
-      "id": "1457902059851719",
-      "caption": "Angi vs Thumbtack vs Google \u2014 real cost \u2014 the full breakdown's on the pod. Free playbook: https://booked-job.com \ud83d\udc47\n\n\u2795 Follow \u2014 we do this ev",
-      "views": 126,
-      "reactions": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagements": 0,
-      "er": 0.0,
-      "date": "2026-11-17"
-    },
     {
       "channel": "FB Reels",
       "id": "29669671432637296",
@@ -210,6 +198,18 @@
       "id": "1691250939280324",
       "caption": "Answer in 5 minutes or lose the job \u2014 the full breakdown's on the pod. Free playbook: https://booked-job.com \ud83d\udc47\n\n\ud83d\udee0\ufe0f Follow for the math nobod",
       "views": 246,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagements": 0,
+      "er": 0.0,
+      "date": "2026-11-21"
+    },
+    {
+      "channel": "FB Reels",
+      "id": "1459453002358778",
+      "caption": "The ONE time Angi actually makes sense \u2014 the full breakdown's on the pod. Free playbook: https://booked-job.com \ud83d\udc47\n\n\ud83d\udd27 Follow Booked Job. Get ",
+      "views": 267,
       "reactions": 0,
       "comments": 0,
       "shares": 0,
