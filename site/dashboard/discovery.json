@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T07:57:34Z",
+  "updated": "2026-11-30T21:15:31Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -78,7 +78,7 @@
     "tags": [
       {
         "tag": "#homeimprovement",
-        "uses": 28,
+        "uses": 31,
         "link": "https://mastodon.social/tags/homeimprovement"
       },
       {
@@ -88,17 +88,17 @@
       },
       {
         "tag": "#plumbing",
-        "uses": 12,
+        "uses": 13,
         "link": "https://mastodon.social/tags/plumbing"
       },
       {
         "tag": "#hvac",
-        "uses": 10,
+        "uses": 12,
         "link": "https://mastodon.social/tags/hvac"
       },
       {
         "tag": "#contractors",
-        "uses": 9,
+        "uses": 11,
         "link": "https://mastodon.social/tags/contractors"
       },
       {
@@ -140,7 +140,7 @@
     "accounts": [
       {
         "handle": "@BusinessInsider@flipboard.com",
-        "followers": 469985,
+        "followers": 469986,
         "link": "https://flipboard.com/@BusinessInsider"
       },
       {
@@ -194,7 +194,7 @@
     {
       "handle": "@handymanken.bsky.social",
       "display": "Ken",
-      "followers": 10879,
+      "followers": 10880,
       "desc": "A handyman, problem solver, husband, father, grandfather, American, democrat, disappointed person",
       "link": "https://bsky.app/profile/handymanken.bsky.social"
     },
@@ -208,7 +208,7 @@
     {
       "handle": "@hndymn.bsky.social",
       "display": "HandymanNick",
-      "followers": 4425,
+      "followers": 4426,
       "desc": "Married pig faggot growing its hole, spreading some love and ffinding its tribe| 18+ | FF | piss | cum | big toys | big ",
       "link": "https://bsky.app/profile/hndymn.bsky.social"
     },
@@ -222,7 +222,7 @@
     {
       "handle": "@noshir.bsky.social",
       "display": "Noshir Contractor",
-      "followers": 2263,
+      "followers": 2262,
       "desc": "Noshir Contractor is the Jane S. & William J. White Professor of Behavioral Sciences at Northwestern University. He inve",
       "link": "https://bsky.app/profile/noshir.bsky.social"
     },
@@ -257,7 +257,7 @@
     {
       "handle": "@girdley.bsky.social",
       "display": "Michael Girdley",
-      "followers": 1183,
+      "followers": 1184,
       "desc": "I share 25 years of direct business knowledge and life advice. $100M (and counting) HoldCo owner. Fireworks, software, s",
       "link": "https://bsky.app/profile/girdley.bsky.social"
     },
@@ -285,7 +285,7 @@
     {
       "handle": "@thebarehandyman.bsky.social",
       "display": "The Bare Handyman",
-      "followers": 749,
+      "followers": 750,
       "desc": "professional handyman",
       "link": "https://bsky.app/profile/thebarehandyman.bsky.social"
     }

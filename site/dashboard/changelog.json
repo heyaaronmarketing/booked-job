@@ -1,6 +1,30 @@
 {
   "entries": [
     {
+      "ts": "2026-11-30T15:28",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Posted to Mastodon: Winter Is When Contractors Build the Pipeline"
+    },
+    {
+      "ts": "2026-11-30T15:27",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Posted engagement to Bluesky: homeowner quick"
+    },
+    {
+      "ts": "2026-11-30T15:27",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Syndicated to Telegraph: Winter Is When Contractors Build the Pipeline"
+    },
+    {
+      "ts": "2026-11-30T15:27",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Syndicated to Blogger (backlink): Winter Is When Contractors Build the Pipeline"
+    },
+    {
       "ts": "2026-11-30T01:58",
       "kind": "site",
       "icon": "🌐",
@@ -1175,30 +1199,6 @@
       "kind": "site",
       "icon": "🌐",
       "text": "Queued engagement to LinkedIn: pricing pick two"
-    },
-    {
-      "ts": "2026-11-03T00:35",
-      "kind": "site",
-      "icon": "🌐",
-      "text": "Queued engagement to LinkedIn: ba nobody sees"
-    },
-    {
-      "ts": "2026-11-03T00:35",
-      "kind": "site",
-      "icon": "🌐",
-      "text": "Queued engagement to LinkedIn: biz gbp stale"
-    },
-    {
-      "ts": "2026-11-03T00:35",
-      "kind": "site",
-      "icon": "🌐",
-      "text": "Queued engagement to LinkedIn: biz truck payment"
-    },
-    {
-      "ts": "2026-11-03T00:35",
-      "kind": "site",
-      "icon": "🌐",
-      "text": "Posted engagement to Bluesky: pricing scope creep"
     }
   ]
 }

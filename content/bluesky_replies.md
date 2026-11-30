@@ -2,6 +2,19 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@cciaeurope.bsky.social**: 🇪🇺 How many ‘authorised representatives’ should an EU-based business need to sell in ONE #SingleMarket? 
+
+CCIA Europe and 17 other trades are calling for the suspension of new #EPR packaging requireme
+  → https://bsky.app/profile/cciaeurope.bsky.social/post/3n3j77o6u2u25
+
+- **@stocktitan.net**: #LOT Lotus Tech Announces US$5 million Share Repurchase Program
+
+https://www.stocktitan.net/news/LOT/lotus-tech-announces-us-5-million-share-repurchase-ksefziawfzio.html?utm_source=stocktitan-bluesky&
+  → https://bsky.app/profile/stocktitan.net/post/3n3jonsrbul25
+
+- **@stoakley.bsky.social**: #JobHunting got you jumping through hoops? We remove obstacles with our EASY APPLY https://www.linkedin.com/jobs/search-results/?currentJobId=4494220568&keywords=jobs&origin=COMPANY_PAGE_JOBS_CLUSTER_
+  → https://bsky.app/profile/stoakley.bsky.social/post/3n3k6rmacsf2w
+
 - **@madpaul67.bsky.social**: Exactly! Maybe if Trump hadn't fired hundreds of FAA workers they could have fixed the problem! BTW, any chance the "contractor" has ties to anyone in the Administration? Follow the money and let's se
   → https://bsky.app/profile/madpaul67.bsky.social/post/3n2cwiycgss2l
 
@@ -184,20 +197,3 @@ A
 
 #business #corporate #electrician #engineering #maintenance #repair #themeforest #wordpress
   → https://bsky.app/profile/stylelib.org/post/3n32twzxcad2m
-
-- **@websitebuilders.bsky.social**: Your landscaping/roofing/plumbing business deserves a website that books calls 24/7. We build it, optimize it for local SEO, add an AI chatbot to answer questions at 2am, and handle the automations. R
-  → https://bsky.app/profile/websitebuilders.bsky.social/post/3n2zdnodklq27
-
-- **@itsyourmoney.bsky.social**: Running a trade or service business in DFW?
-
-Your books should work as hard as you do.
-
-We provide specialty accounting & bookkeeping for:
-→ HVAC companies & contractors
-→ Realtors & home service busi
-  → https://bsky.app/profile/itsyourmoney.bsky.social/post/3mumwsxs6wd2r
-
-- **@starshine.bsky.social**: now when you said fuck those hvac dentist car dealering looking mfers, what did you mean that? 
-
-Thank you Anderson, I guess what I was trying to say is they were the embodiedment of small business ow
-  → https://bsky.app/profile/starshine.bsky.social/post/3muytw23am22m

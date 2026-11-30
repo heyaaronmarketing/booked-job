@@ -5,21 +5,22 @@
       "card-angi",
       "card-reviews",
       "card-rev-plumb",
-      "card-rev-roof"
+      "card-rev-roof",
+      "card-rev-elec"
     ],
-    "last_iso": "2026-11-29T18:11:14",
+    "last_iso": "2026-11-30T15:28:01",
     "day": {
-      "date": "2026-11-29",
-      "count": 2
+      "date": "2026-11-30",
+      "count": 1
     }
   },
   "ig": {
     "posted": [
       "carousel-leadsites"
     ],
-    "last_iso": "2026-11-29T11:55:17",
+    "last_iso": "2026-11-30T15:28:01",
     "day": {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "count": 1
     }
   },
@@ -36,11 +37,12 @@
       "card-ftc",
       "card-stars",
       "card-ai",
-      "card-anon98"
+      "card-anon98",
+      "card-missedcall"
     ],
-    "last_iso": "2026-11-29T11:55:17",
+    "last_iso": "2026-11-30T15:28:01",
     "day": {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "count": 1
     }
   }
