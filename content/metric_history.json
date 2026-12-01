@@ -622,6 +622,13 @@
       "engagement": 3,
       "email": 8,
       "reach": 36753
+    },
+    {
+      "date": "2026-12-01",
+      "audience": 414,
+      "engagement": 4,
+      "email": 8,
+      "reach": 36723
     }
   ]
 }

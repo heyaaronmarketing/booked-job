@@ -788,20 +788,6 @@
       "video": "site/reels/bj-stormchaser.mp4"
     },
     {
-      "id": "bj-favor",
-      "hook": "'While you're here…'",
-      "title": "'While you're here…' #Shorts",
-      "description": "Name a more expensive sentence than 'while you're here, can you just take a quick look?' That look is free. Your drive back isn't.\n\n👇 Worst 'while you're here' you've caught?\n\n#contractorhumor #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
-      "tags": [
-        "contractorhumor",
-        "contractorlife",
-        "smallbusiness",
-        "tradeslife",
-        "homeservices"
-      ],
-      "video": "site/reels/bj-favor.mp4"
-    },
-    {
       "id": "pod-ep03-verdict",
       "hook": "The 2 numbers every contractor tracks",
       "title": "The 2 numbers every contractor tracks #Shorts",
@@ -832,6 +818,20 @@
       "hook": "Free real estate at the top of Google",
       "script": "The map pack is the top of local search. Three spots, totally free. Your Google Business Profile is what gets you in. Claim it, pick the right category, and add real photos of real work. Most contractors leave it half empty and wonder why they don't show up. Follow Booked Job.",
       "title": "Win Google's Map Pack (It's Free) #shorts #contractor"
+    },
+    {
+      "id": "bj-favor",
+      "hook": "'While you're here…'",
+      "title": "'While you're here…' #Shorts",
+      "description": "Name a more expensive sentence than 'while you're here, can you just take a quick look?' That look is free. Your drive back isn't.\n\n👇 Worst 'while you're here' you've caught?\n\n#contractorhumor #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
+      "tags": [
+        "contractorhumor",
+        "contractorlife",
+        "smallbusiness",
+        "tradeslife",
+        "homeservices"
+      ],
+      "video": "site/reels/bj-favor.mp4"
     },
     {
       "id": "lesson-website-job",

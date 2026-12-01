@@ -1,12 +1,12 @@
 {
-  "generated": "2026-11-30T15:15",
+  "generated": "2026-12-01T04:43",
   "min_views_for_rank": 20,
   "channels": {
     "FB Reels": {
       "posts": 25,
-      "views": 4647,
-      "engagements": 3,
-      "er": 0.06
+      "views": 4870,
+      "engagements": 4,
+      "er": 0.08
     },
     "YT Shorts": {
       "posts": 25,
@@ -16,9 +16,9 @@
     },
     "TikTok": {
       "posts": 1,
-      "views": 34,
-      "engagements": 3,
-      "er": 8.82
+      "views": 23,
+      "engagements": 2,
+      "er": 8.7
     }
   },
   "post_count": 51,
@@ -73,6 +73,18 @@
     },
     {
       "channel": "FB Reels",
+      "id": "1984940552863866",
+      "caption": "91% of people won't even call a shop under 4 stars. They filter you out before you ever ring. Your reputation sells before you say a word.\n\n",
+      "views": 238,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "engagements": 1,
+      "er": 0.42,
+      "date": "2026-11-30"
+    },
+    {
+      "channel": "FB Reels",
       "id": "1009662104891298",
       "caption": "You need 519 Google reviews to rank #1 in HVAC. Most shops have 12. The guy beating you didn't do better work \u2014 he just asked.\n\n\ud83d\udc47 Drop your ",
       "views": 253,
@@ -106,18 +118,6 @@
       "engagements": 0,
       "er": 0.0,
       "date": "2026-11-30"
-    },
-    {
-      "channel": "FB Reels",
-      "id": "29658019320476264",
-      "caption": "Name a more expensive sentence than 'while you're here, can you just take a quick look?' That look is free. Your drive back isn't.\n\n\ud83d\udc47 Worst ",
-      "views": 227,
-      "reactions": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagements": 0,
-      "er": 0.0,
-      "date": "2026-11-29"
     }
   ],
   "bottom": [

@@ -2,6 +2,40 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@peoriaspotlight.bsky.social**: It's Small Business Saturday in Peoria! 🛍️ Who is your favorite small local shop? Coffee spot, boutique, bakery, a great plumber? Reply and give them a shout out today.
+  → https://bsky.app/profile/peoriaspotlight.bsky.social/post/3n3eulpwfts22
+
+- **@stylelib.org**: Plumco – Plumber WordPress Theme
+
+ https://stylelib.org/?p=432252 
+
+#cleaning #constructor #handyman #painter #plumbing #remodeling #roofing #themeforest #wordpress #business #plumber #consulting #cor
+  → https://bsky.app/profile/stylelib.org/post/3n3euoyq2p42l
+
+- **@recoradar.app**: Which Denver plumber do the AIs name? Across 29 answers in one Nov 25 audit, Applewood came up 12 times and Brothers 11. The film follows that client report from adding the business to the share link:
+  → https://bsky.app/profile/recoradar.app/post/3n3f3vfajxs2y
+
+- **@restlessveteran.bsky.social**: "small business" is defined by the SBA and it's not what you think.
+
+It's not just your neighbor the plumber.
+
+Being a SB qualifies for special gov "set asides" contracts.
+
+So corporations lobby. 
+
+Di
+  → https://bsky.app/profile/restlessveteran.bsky.social/post/3n3gprm2y3k27
+
+- **@stylelib.org**: Renovate – Construction WordPress Theme
+
+ https://themes.stylelib.org/?p=4227 
+
+#business #construction #contractor #corporate #electrician #elementor #handyman #painter #plumber #renovation #themefor
+  → https://bsky.app/profile/stylelib.org/post/3n3i5qnja7b2h
+
+- **@lalocalbuilder.bsky.social**: Local business owners: when someone asks an AI search engine for the best dentist, lawyer or plumber in your city, are you in the answer? Free check: cognitive-authority.com?utm_source=b...
+  → https://bsky.app/profile/lalocalbuilder.bsky.social/post/3n3juhzhowk2a
+
 - **@cciaeurope.bsky.social**: 🇪🇺 How many ‘authorised representatives’ should an EU-based business need to sell in ONE #SingleMarket? 
 
 CCIA Europe and 17 other trades are calling for the suspension of new #EPR packaging requireme
@@ -160,40 +194,3 @@ https://getrea
 
 - **@falcorepublicmktg.bsky.social**: Plumber SEO = getting found when homeowners need help fast. Optimize your Google Business Profile, target emergency keywords, build local pages, keep your site mobile-friendly. 46% of searches are loc
   → https://bsky.app/profile/falcorepublicmktg.bsky.social/post/3n2vq3jvmcc27
-
-- **@sakurapark.bsky.social**: Top SEO Companies in India: Find the Best Local SEO Company -
-Looking for reliable SEO companies in India? Explore our list of the top 10 best local SEO companies and compare their services, pricing, 
-  → https://bsky.app/profile/sakurapark.bsky.social/post/3n2xyxdsthk2d
-
-- **@refigman.bsky.social**: As a small business owner, white male, a college education, skilled in the trades, more than any white male group in the USA, we’re discriminated against the most in an attempt to bring required balan
-  → https://bsky.app/profile/refigman.bsky.social/post/3len6bblir22y
-
-- **@premarcu.bsky.social**: Rebuilt a quote-drafting flow for a small trades business.
-
-V1 wrote clean professional quotes. The owner rewrote every one.
-
-So I fed it his own past emails and had it copy his phrasing, not mine.
-
-A
-  → https://bsky.app/profile/premarcu.bsky.social/post/3mzuhohmb6x26
-
-- **@stylelib.org**: Construction – WordPress Theme
-
- https://themes.stylelib.org/?p=786 
-
-#architecture #building #business #company #construction #constructor #contractor #corporate #electrician #engineering #handyman #
-  → https://bsky.app/profile/stylelib.org/post/3n24v2m3sbc2p
-
-- **@stylelib.org**: Tanj  – Construction WordPress Theme
-
- https://themes.stylelib.org/?p=32413 
-
-#agency #architecture #building #business #company #construction #contractor #corporate #designthemes #electrician #plumbe
-  → https://bsky.app/profile/stylelib.org/post/3n27iurxi5m2o
-
-- **@stylelib.org**: Electrician – Electricity Services WordPress Theme
-
- https://themes.stylelib.org/?p=4166 
-
-#business #corporate #electrician #engineering #maintenance #repair #themeforest #wordpress
-  → https://bsky.app/profile/stylelib.org/post/3n32twzxcad2m
