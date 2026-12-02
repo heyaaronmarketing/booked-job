@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "ts": "2026-12-02T02:50",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Posted engagement to Bluesky: homeowner neighbor"
+    },
+    {
       "ts": "2026-12-01T04:45",
       "kind": "site",
       "icon": "🌐",
@@ -1193,12 +1199,6 @@
       "kind": "site",
       "icon": "🌐",
       "text": "Posted engagement to Bluesky: lastguy caulk"
-    },
-    {
-      "ts": "2026-11-03T09:00",
-      "kind": "site",
-      "icon": "🌐",
-      "text": "Sent weekly newsletter: Booked Job — Is Angi Worth It?"
     }
   ]
 }

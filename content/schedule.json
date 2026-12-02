@@ -515,7 +515,8 @@
       "slug": "ai-tools-for-contractors-what-actually-helps",
       "series": "Fire the Bot",
       "go_live": "2026-12-02",
-      "status": "pending"
+      "status": "live",
+      "published": "2026-12-02"
     },
     {
       "slug": "is-servicetitan-overkill-for-small-shops",
