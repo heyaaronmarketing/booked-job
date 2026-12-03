@@ -1,4 +1,17 @@
 {
-  "updated": "2026-12-02T02:52",
-  "posts": []
+  "updated": "2026-12-03T05:22",
+  "posts": [
+    {
+      "ts": "2026-12-03T05:20:42",
+      "channel": "mastodon",
+      "item": "ai-tools-for-contractors-what-actually-helps",
+      "url": "https://mastodon.social/@bookedjob/117722109861909048"
+    },
+    {
+      "ts": "2026-12-03T05:20:40",
+      "channel": "telegraph",
+      "item": "ai-tools-for-contractors-what-actually-helps",
+      "url": "https://telegra.ph/AI-Tools-for-Contractors-Wh"
+    }
+  ]
 }

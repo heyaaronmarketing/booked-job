@@ -2,6 +2,21 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@growbasementfinish.bsky.social**: Your competitors have websites. Do you have a lead machine? GYRO transforms basic contractor sites into powerful marketing tools that consistently deliver qualified basement finishing leads. Here is e
+  → https://bsky.app/profile/growbasementfinish.bsky.social/post/3n3qcr27vpc25
+
+- **@stylelib.org**: Electrician – Electricity Services WordPress Theme
+
+ https://themes.stylelib.org/?p=4166 
+
+#business #corporate #electrician #engineering #maintenance #repair #themeforest #wordpress
+  → https://bsky.app/profile/stylelib.org/post/3n32twzxcad2m
+
+- **@jmsantiago.bsky.social**: And some (many?) voc students  need access to business classes, so they have a foundation to set up their own business someday
+
+… says the child of the Master electrician who spend decades running a s
+  → https://bsky.app/profile/jmsantiago.bsky.social/post/3n3kvu6ws3c2j
+
 - **@peoriaspotlight.bsky.social**: It's Small Business Saturday in Peoria! 🛍️ Who is your favorite small local shop? Coffee spot, boutique, bakery, a great plumber? Reply and give them a shout out today.
   → https://bsky.app/profile/peoriaspotlight.bsky.social/post/3n3eulpwfts22
 
@@ -179,18 +194,3 @@ and-rodcontracting.
 
 https://g
   → https://bsky.app/profile/gohirevirtual.bsky.social/post/3n35glrr2fm27
-
-- **@passittobulis.bsky.social**: With the Max Sasson trade, the #Canucks appear to be open for business.
-
-So, let's talk trade: Who has value? Who doesn't? Who's likely to get moved? Who isn't? And what's the deal with Filip Hronek? 
-  → https://bsky.app/profile/passittobulis.bsky.social/post/3n33mzgg5zc2h
-
-- **@jmshinhwa.bsky.social**: AI search visibility, 22 Nov 2026: same 10 Denver customer questions to ChatGPT, Claude, Perplexity and Google AI. 156 businesses named, only 7 by every engine.
-
-#ChatGPT #Productivity
-
-https://getrea
-  → https://bsky.app/profile/jmshinhwa.bsky.social/post/3n2vph3xqna2a
-
-- **@falcorepublicmktg.bsky.social**: Plumber SEO = getting found when homeowners need help fast. Optimize your Google Business Profile, target emergency keywords, build local pages, keep your site mobile-friendly. 46% of searches are loc
-  → https://bsky.app/profile/falcorepublicmktg.bsky.social/post/3n2vq3jvmcc27
