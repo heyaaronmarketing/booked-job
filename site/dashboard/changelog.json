@@ -1,6 +1,30 @@
 {
   "entries": [
     {
+      "ts": "2026-12-04T11:06",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Posted to Mastodon: Is ServiceTitan Overkill for a Small Shop? Usually."
+    },
+    {
+      "ts": "2026-12-04T11:06",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Posted engagement to Bluesky: humor that guy"
+    },
+    {
+      "ts": "2026-12-04T11:06",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Syndicated to Telegraph: Is ServiceTitan Overkill for a Small Shop? Usually."
+    },
+    {
+      "ts": "2026-12-04T11:06",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Syndicated to Blogger (backlink): Is ServiceTitan Overkill for a Small Shop? Usually."
+    },
+    {
       "ts": "2026-12-04T01:49",
       "kind": "site",
       "icon": "🌐",
@@ -1175,30 +1199,6 @@
       "kind": "site",
       "icon": "🌐",
       "text": "Queued engagement to LinkedIn: pricing friend price"
-    },
-    {
-      "ts": "2026-11-04T03:01",
-      "kind": "site",
-      "icon": "🌐",
-      "text": "Posted engagement to Bluesky: homeowner son"
-    },
-    {
-      "ts": "2026-11-03T19:26",
-      "kind": "site",
-      "icon": "🌐",
-      "text": "Queued engagement to LinkedIn: pricing callback"
-    },
-    {
-      "ts": "2026-11-03T19:26",
-      "kind": "site",
-      "icon": "🌐",
-      "text": "Posted engagement to Bluesky: homeowner warranty"
-    },
-    {
-      "ts": "2026-11-03T15:07",
-      "kind": "site",
-      "icon": "🌐",
-      "text": "Queued engagement to LinkedIn: pricing diagnostic fee"
     }
   ]
 }

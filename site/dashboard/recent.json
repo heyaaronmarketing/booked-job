@@ -1,4 +1,71 @@
 {
-  "updated": "2026-12-04T01:52",
-  "posts": []
+  "updated": "2026-12-04T11:10",
+  "posts": [
+    {
+      "ts": "2026-12-04T11:07:39",
+      "channel": "facebook",
+      "item": "card-trade",
+      "url": null
+    },
+    {
+      "ts": "2026-12-04T11:07:35",
+      "channel": "ig",
+      "item": "carousel-leadsites",
+      "url": null
+    },
+    {
+      "ts": "2026-12-04T11:06:45",
+      "channel": "mastodon",
+      "item": "card-rev-paint",
+      "url": null
+    },
+    {
+      "ts": "2026-12-04T11:06:41",
+      "channel": "mastodon",
+      "item": "is-servicetitan-overkill-for-small-shops",
+      "url": "https://mastodon.social/@bookedjob/117729132623113755"
+    },
+    {
+      "ts": "2026-12-04T11:06:38",
+      "channel": "telegraph",
+      "item": "is-servicetitan-overkill-for-small-shops",
+      "url": "https://telegra.ph/Is-ServiceTitan-Overkill-for-a-"
+    },
+    {
+      "ts": "2026-12-04T11:06:37",
+      "channel": "tumblr",
+      "item": "pod-ep01-starter",
+      "url": null
+    },
+    {
+      "ts": "2026-12-04T11:06:34",
+      "channel": "bluesky",
+      "item": "pod-ep01-verdict",
+      "url": null
+    },
+    {
+      "ts": "2026-12-04T11:06:32",
+      "channel": "linkedin",
+      "item": "rip-angi-rip",
+      "url": null
+    },
+    {
+      "ts": "2026-12-04T11:06:30",
+      "channel": "tiktok",
+      "item": "rip-reviews-rip",
+      "url": null
+    },
+    {
+      "ts": "2026-12-04T11:06:29",
+      "channel": "ig",
+      "item": "bj-cpl",
+      "url": null
+    },
+    {
+      "ts": "2026-12-04T11:05:51",
+      "channel": "facebook",
+      "item": "bj-ai",
+      "url": null
+    }
+  ]
 }

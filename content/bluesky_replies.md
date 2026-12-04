@@ -2,6 +2,9 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@kellyanchovies.com**: He also said a general contractor license is “a license to steal,” if anyone out there is looking for an easy path to becoming a business genius
+  → https://bsky.app/profile/kellyanchovies.com/post/3n3sqlqgkas2l
+
 - **@settar-jp.bsky.social**: リフォーム検討者の約3割が「施工品質」や「工事後の対応」に不安を感じています。ビフォーアフターの映像に加えて、施工中の工程や担当者の説明を加えることで、その不確実性を減らし、納得感のある会社選びを支援できるかもしれません。
 
 記事で詳細を見る
@@ -195,6 +198,3 @@ https://www.quibora.com/request-demo/?utm_source=bluesky&utm_medium=social&utm_c
 - **@androdconstruction.bsky.social**: See what thoughtful craftsmanship can create. Tobermory's general contractor delivers custom homes, renovations, and standout details designed to make every space feel truly yours.
 and-rodcontracting.
   → https://bsky.app/profile/androdconstruction.bsky.social/post/3n35fuhwh4s2u
-
-- **@hiddenentry.bsky.social**: Planning an evening in Jalandhar? Agree on the venue and start time in advance, confirm how you’ll get home, and ask before sharing anyone’s photos. Hidden Entry’s Jalandhar page has more on what to d
-  → https://bsky.app/profile/hiddenentry.bsky.social/post/3n32c2xx6622p

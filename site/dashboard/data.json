@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T01:47",
+  "updated": "2026-12-04T10:53",
   "goals": {
     "label": "Month 2 \u2014 Convert the audience we built",
     "end": "2026-08-27",
@@ -151,9 +151,9 @@
   "search": {
     "google": {
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 9,
       "ctr": 0,
-      "position": 32,
+      "position": 38.8,
       "top_queries": [
         {
           "query": "booked",
@@ -174,6 +174,12 @@
           "position": 6
         },
         {
+          "query": "thumbtack vs angi",
+          "clicks": 0,
+          "impressions": 1,
+          "position": 93
+        },
+        {
           "query": "thumbtack vs angie's list",
           "clicks": 0,
           "impressions": 1,
@@ -184,11 +190,11 @@
     },
     "cloudflare": {
       "pageviews_daily": 653,
-      "pageviews_weekly": 4735,
-      "pageviews_monthly": 2016
+      "pageviews_weekly": 4949,
+      "pageviews_monthly": 2230
     },
     "total_clicks": 0,
-    "total_impressions": 8,
+    "total_impressions": 9,
     "configured": true
   },
   "buffer": {
@@ -427,7 +433,7 @@
     {
       "name": "Blog",
       "status": "live",
-      "count": 155,
+      "count": 156,
       "unit": "articles",
       "grade": "B",
       "group": "content"
@@ -447,7 +453,7 @@
       "unit": "posts",
       "grade": "B",
       "group": "social",
-      "views": 1881,
+      "views": 1796,
       "followers": 20,
       "likes": 4
     },
@@ -458,7 +464,7 @@
       "unit": "posts",
       "grade": "B",
       "group": "social",
-      "views": 1933,
+      "views": 1812,
       "followers": 1
     },
     {
@@ -499,7 +505,7 @@
     {
       "name": "Bluesky",
       "status": "live",
-      "count": 20,
+      "count": 21,
       "unit": "posts",
       "followers": 387,
       "grade": "A",
@@ -611,7 +617,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 18
+        "count": 20
       },
       {
         "type": "Polls",
@@ -641,7 +647,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 18
+        "count": 20
       },
       {
         "type": "Long video",
@@ -728,7 +734,7 @@
       {
         "type": "Posts",
         "status": "live",
-        "count": 20
+        "count": 21
       },
       {
         "type": "Video",
@@ -834,16 +840,16 @@
     }
   ],
   "funnel": {
-    "reach": 36602,
+    "reach": 36282,
     "engagement": 4,
     "audience": 419,
-    "cr_clicks": 218
+    "cr_clicks": 220
   },
   "trends": {
     "audience": 9,
     "engagement": 0,
     "email": 0,
-    "reach": -286
+    "reach": -606
   },
   "mafia": {
     "metrics": [
@@ -854,12 +860,12 @@
       },
       {
         "label": "Total Clicks",
-        "value": 218,
+        "value": 220,
         "grade": "B"
       },
       {
         "label": "Total Posts",
-        "value": 1555,
+        "value": 1557,
         "grade": "A"
       },
       {
@@ -879,6 +885,6 @@
       }
     ],
     "overall": "B",
-    "summary": "Strong. 419 audience and 218 clicks to Consent Resolve \u2014 this is working. To hit an A: scale the winning channels, push reach (ads + video), and fix the funnel's weakest stage."
+    "summary": "Strong. 419 audience and 220 clicks to Consent Resolve \u2014 this is working. To hit an A: scale the winning channels, push reach (ads + video), and fix the funnel's weakest stage."
   }
 }

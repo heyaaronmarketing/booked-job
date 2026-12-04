@@ -27,11 +27,12 @@
       "bj-slow",
       "bj-cpbj",
       "bj-speed",
-      "bj-ftc"
+      "bj-ftc",
+      "bj-cpl"
     ],
-    "last_iso": "2026-11-30T15:26:48",
+    "last_iso": "2026-12-04T11:05:22",
     "day": {
-      "date": "2026-11-30",
+      "date": "2026-12-04",
       "count": 1
     }
   },
@@ -100,11 +101,12 @@
       "money-leaks-torque",
       "money-leaks",
       "explainer-lesson-01",
-      "rip-angi-rip"
+      "rip-angi-rip",
+      "rip-reviews-rip"
     ],
-    "last_iso": "2026-11-30T15:26:48",
+    "last_iso": "2026-12-04T11:05:22",
     "day": {
-      "date": "2026-11-30",
+      "date": "2026-12-04",
       "count": 1
     }
   },
@@ -169,11 +171,12 @@
       "is-angi-worth-it",
       "money-leaks-torque",
       "money-leaks",
-      "explainer-lesson-01"
+      "explainer-lesson-01",
+      "rip-angi-rip"
     ],
-    "last_iso": "2026-11-30T15:26:48",
+    "last_iso": "2026-12-04T11:05:22",
     "day": {
-      "date": "2026-11-30",
+      "date": "2026-12-04",
       "count": 1
     }
   },
@@ -208,11 +211,12 @@
       "bj-ftc",
       "bj-cpl",
       "bj-favor",
-      "bj-stars"
+      "bj-stars",
+      "bj-ai"
     ],
-    "last_iso": "2026-11-30T15:26:48",
+    "last_iso": "2026-12-04T11:05:22",
     "day": {
-      "date": "2026-11-30",
+      "date": "2026-12-04",
       "count": 1
     }
   },
@@ -237,11 +241,12 @@
       "pod-ep02-onetap",
       "pod-ep02-peak",
       "pod-ep02-howmany",
-      "pod-ep02-invisible"
+      "pod-ep02-invisible",
+      "pod-ep01-verdict"
     ],
-    "last_iso": "2026-11-30T15:26:48",
+    "last_iso": "2026-12-04T11:05:22",
     "day": {
-      "date": "2026-11-30",
+      "date": "2026-12-04",
       "count": 1
     }
   },
@@ -275,11 +280,12 @@
       "pod-ep02-howmany",
       "pod-ep02-invisible",
       "pod-ep01-verdict",
-      "pod-ep01-speed"
+      "pod-ep01-speed",
+      "pod-ep01-starter"
     ],
-    "last_iso": "2026-11-30T15:26:48",
+    "last_iso": "2026-12-04T11:05:22",
     "day": {
-      "date": "2026-11-30",
+      "date": "2026-12-04",
       "count": 1
     }
   }
