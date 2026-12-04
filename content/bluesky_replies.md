@@ -2,6 +2,22 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@settar-jp.bsky.social**: リフォーム検討者の約3割が「施工品質」や「工事後の対応」に不安を感じています。ビフォーアフターの映像に加えて、施工中の工程や担当者の説明を加えることで、その不確実性を減らし、納得感のある会社選びを支援できるかもしれません。
+
+記事で詳細を見る
+
+#SETTAR
+
+https://settar.jp/renovation-contractor-short-video-marketing-2026/?
+  → https://bsky.app/profile/settar-jp.bsky.social/post/3n3iavekhle6a
+
+- **@kazwan.bsky.social**: NJ Home Contractor GBP Optimization & Local Search Visibility Services Announced
+
+NJ Local Marketing announces Google Business Profile optimization as...
+
+https://ohsem.me/2026/11/nj-home-contractor-g
+  → https://bsky.app/profile/kazwan.bsky.social/post/3n3iz6nl3mn2l
+
 - **@growbasementfinish.bsky.social**: Your competitors have websites. Do you have a lead machine? GYRO transforms basic contractor sites into powerful marketing tools that consistently deliver qualified basement finishing leads. Here is e
   → https://bsky.app/profile/growbasementfinish.bsky.social/post/3n3qcr27vpc25
 
@@ -182,15 +198,3 @@ and-rodcontracting.
 
 - **@hiddenentry.bsky.social**: Planning an evening in Jalandhar? Agree on the venue and start time in advance, confirm how you’ll get home, and ask before sharing anyone’s photos. Hidden Entry’s Jalandhar page has more on what to d
   → https://bsky.app/profile/hiddenentry.bsky.social/post/3n32c2xx6622p
-
-- **@1happygirl.bsky.social**: With all the online "tasks", uploading apps, setting up new accounts with user names & passwords, keeping track of all of that, I am frustrated, exhausted, tired of all the "improvements" that were su
-  → https://bsky.app/profile/1happygirl.bsky.social/post/3n335r2gelk2o
-
-- **@gohirevirtual.bsky.social**: Hiring help for a home service business? Check:
-
-1. Can they work in Housecall Pro, ServiceTitan, or Jobber?
-2. Do they take live inbound calls?
-3. Is English/Spanish phone support offered?
-
-https://g
-  → https://bsky.app/profile/gohirevirtual.bsky.social/post/3n35glrr2fm27
