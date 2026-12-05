@@ -2,6 +2,10 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@lepslair.com**: Why did the electrician close early on Mondays?
+Because business was very light
+  → https://bsky.app/profile/lepslair.com/post/3n3ufn7iirp26
+
 - **@mabido.bsky.social**: 23,690 roofing contractors with employees in the US (Census, 2021). 45% of US consumers use AI tools for local business recommendations (BrightLocal 2026).
 
 Free 2-minute check: https://mabido.com/vis
@@ -195,8 +199,3 @@ I would rather eat at the table where
 
 - **@shareefhuddle.bsky.social**: Readiness test for a second market: visibility grows without constant effort, a real share of jobs come from people who already knew you, you can name your unclaimed areas, and the business runs witho
   → https://bsky.app/profile/shareefhuddle.bsky.social/post/3n342hd3tyw2e
-
-- **@caseysseo.bsky.social**: Electrician near 10th St in Greeley? Your Google Business Profile should match the work and areas you actually cover. Call 719-639-8238. caseysseo.com #LocalSEO #GreeleyCO
-
-https://www.youtube.com/sho
-  → https://bsky.app/profile/caseysseo.bsky.social/post/3n33jo3obkg2i

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T01:29",
+  "updated": "2026-12-05T11:04",
   "goals": {
     "label": "Month 2 \u2014 Convert the audience we built",
     "end": "2026-08-27",
@@ -81,7 +81,7 @@
       {
         "label": "Email subscribers",
         "icon": "\ud83d\udce7",
-        "current": 44,
+        "current": 48,
         "target": 25,
         "pct": 100,
         "on_track": true
@@ -140,12 +140,12 @@
     "media": 767
   },
   "email": {
-    "subscribers": 44
+    "subscribers": 48
   },
   "signups": {
-    "total": 44,
+    "total": 48,
     "goal": 1000,
-    "pct": 4.4,
+    "pct": 4.8,
     "top_sources": []
   },
   "search": {
@@ -190,8 +190,8 @@
     },
     "cloudflare": {
       "pageviews_daily": 804,
-      "pageviews_weekly": 4904,
-      "pageviews_monthly": 2826
+      "pageviews_weekly": 5165,
+      "pageviews_monthly": 3087
     },
     "total_clicks": 0,
     "total_impressions": 9,
@@ -208,7 +208,7 @@
     },
     "tiktok": {
       "name": "bookedjob",
-      "posts": 68,
+      "posts": 67,
       "views": 31,
       "reactions": 3,
       "comments": 0,
@@ -217,7 +217,7 @@
     "linkedin": {
       "name": "Booked Job",
       "posts": 18,
-      "views": 36,
+      "views": 37,
       "reactions": 1,
       "comments": 0,
       "engagement_rate": 1.65
@@ -453,7 +453,7 @@
       "unit": "posts",
       "grade": "B",
       "group": "social",
-      "views": 1796,
+      "views": 1789,
       "followers": 20,
       "likes": 4
     },
@@ -464,7 +464,7 @@
       "unit": "posts",
       "grade": "B",
       "group": "social",
-      "views": 1812,
+      "views": 1811,
       "followers": 1
     },
     {
@@ -505,9 +505,9 @@
     {
       "name": "Bluesky",
       "status": "live",
-      "count": 23,
+      "count": 24,
       "unit": "posts",
-      "followers": 388,
+      "followers": 389,
       "grade": "A",
       "group": "social",
       "likes": 7
@@ -550,7 +550,7 @@
     {
       "name": "Email",
       "status": "live",
-      "count": 44,
+      "count": 48,
       "unit": "subs",
       "grade": "C",
       "group": "content"
@@ -561,7 +561,7 @@
       "count": 68,
       "unit": "posts (Buffer)",
       "stat": "80 reach \u00b7 1 reactions",
-      "views": 36,
+      "views": 37,
       "likes": 1,
       "grade": "B",
       "group": "social"
@@ -617,7 +617,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 4
+        "count": 6
       },
       {
         "type": "Polls",
@@ -647,7 +647,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 4
+        "count": 6
       },
       {
         "type": "Long video",
@@ -734,7 +734,7 @@
       {
         "type": "Posts",
         "status": "live",
-        "count": 23
+        "count": 24
       },
       {
         "type": "Video",
@@ -840,16 +840,16 @@
     }
   ],
   "funnel": {
-    "reach": 36286,
+    "reach": 36279,
     "engagement": 4,
-    "audience": 456,
+    "audience": 461,
     "cr_clicks": 221
   },
   "trends": {
-    "audience": 46,
+    "audience": 51,
     "engagement": 1,
-    "email": 36,
-    "reach": -703
+    "email": 40,
+    "reach": -710
   },
   "mafia": {
     "metrics": [
@@ -865,7 +865,7 @@
       },
       {
         "label": "Total Posts",
-        "value": 1598,
+        "value": 1603,
         "grade": "A"
       },
       {
@@ -875,7 +875,7 @@
       },
       {
         "label": "Audience Size",
-        "value": 456,
+        "value": 461,
         "grade": "B"
       },
       {
@@ -885,6 +885,6 @@
       }
     ],
     "overall": "B",
-    "summary": "Strong. 456 audience and 221 clicks to Consent Resolve \u2014 this is working. To hit an A: scale the winning channels, push reach (ads + video), and fix the funnel's weakest stage."
+    "summary": "Strong. 461 audience and 221 clicks to Consent Resolve \u2014 this is working. To hit an A: scale the winning channels, push reach (ads + video), and fix the funnel's weakest stage."
   }
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T07:29:40Z",
+  "updated": "2026-12-05T17:04:34Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -78,7 +78,7 @@
     "tags": [
       {
         "tag": "#homeimprovement",
-        "uses": 30,
+        "uses": 33,
         "link": "https://mastodon.social/tags/homeimprovement"
       },
       {
@@ -93,18 +93,18 @@
       },
       {
         "tag": "#contractors",
-        "uses": 7,
+        "uses": 8,
         "link": "https://mastodon.social/tags/contractors"
+      },
+      {
+        "tag": "#hvacr",
+        "uses": 5,
+        "link": "https://mastodon.social/tags/hvacr"
       },
       {
         "tag": "#contractor",
         "uses": 5,
         "link": "https://mastodon.social/tags/contractor"
-      },
-      {
-        "tag": "#hvacr",
-        "uses": 4,
-        "link": "https://mastodon.social/tags/hvacr"
       },
       {
         "tag": "#HVACTips",
@@ -140,7 +140,7 @@
     "accounts": [
       {
         "handle": "@BusinessInsider@flipboard.com",
-        "followers": 470389,
+        "followers": 470462,
         "link": "https://flipboard.com/@BusinessInsider"
       },
       {
@@ -155,7 +155,7 @@
       },
       {
         "handle": "@homeassistant@fosstodon.org",
-        "followers": 23788,
+        "followers": 23790,
         "link": "https://fosstodon.org/@homeassistant"
       },
       {
@@ -165,7 +165,7 @@
       },
       {
         "handle": "@home-page-newyorktimes@flipboard.com",
-        "followers": 8445,
+        "followers": 8443,
         "link": "https://flipboard.com/@newyorktimes/home-page-91uottdbz"
       },
       {
@@ -175,7 +175,7 @@
       },
       {
         "handle": "@business-bloomberg@flipboard.com",
-        "followers": 2351,
+        "followers": 2352,
         "link": "https://flipboard.com/@bloomberg/business-oojh6r0lz"
       },
       {
@@ -201,7 +201,7 @@
     {
       "handle": "@hndymn.bsky.social",
       "display": "HandymanNick",
-      "followers": 4435,
+      "followers": 4436,
       "desc": "Married pig faggot growing its hole, spreading some love and ffinding its tribe| 18+ | FF | piss | cum | big toys | big ",
       "link": "https://bsky.app/profile/hndymn.bsky.social"
     },
@@ -236,14 +236,14 @@
     {
       "handle": "@roofing11.bsky.social",
       "display": "Barbara",
-      "followers": 1472,
+      "followers": 1473,
       "desc": "Retired Lead Emergency Service Dispatcher in Texas. Hate the state, love the City. True Blue especially now.",
       "link": "https://bsky.app/profile/roofing11.bsky.social"
     },
     {
       "handle": "@thatroofingguy.bsky.social",
       "display": "That Roofing Guy",
-      "followers": 1415,
+      "followers": 1416,
       "desc": "Blue voter Will definitely put a taliMAGAban cult member in their place. Seahawks, Mariners, Kraken, Storm, Sounders #br",
       "link": "https://bsky.app/profile/thatroofingguy.bsky.social"
     },
@@ -257,7 +257,7 @@
     {
       "handle": "@girdley.bsky.social",
       "display": "Michael Girdley",
-      "followers": 1185,
+      "followers": 1186,
       "desc": "I share 25 years of direct business knowledge and life advice. $100M (and counting) HoldCo owner. Fireworks, software, s",
       "link": "https://bsky.app/profile/girdley.bsky.social"
     },
