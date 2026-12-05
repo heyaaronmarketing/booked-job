@@ -55,13 +55,22 @@
       "id": "bluesky-q0",
       "platform": "Bluesky",
       "emoji": "🦋",
+      "task": "Reply to @lepslair.com: “Why did the electrician close early on Mondays?\r Because business was very light…”",
+      "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
+      "link": "https://bsky.app/profile/lepslair.com/post/3n3ufn7iirp26",
+      "est": "2 min"
+    },
+    {
+      "id": "bluesky-q1",
+      "platform": "Bluesky",
+      "emoji": "🦋",
       "task": "Reply to @mabido.bsky.social: “23,690 roofing contractors with employees in the US (Census, 2021). 45% of US consumers us…”",
       "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
       "link": "https://bsky.app/profile/mabido.bsky.social/post/3n3owdcmka427",
       "est": "2 min"
     },
     {
-      "id": "bluesky-q1",
+      "id": "bluesky-q2",
       "platform": "Bluesky",
       "emoji": "🦋",
       "task": "Reply to @glossreply.bsky.social: “\"For estimates call the office Mon-Fri 8 to 4.\" That's this made-up roofer's old page. No …”",
@@ -70,7 +79,7 @@
       "est": "2 min"
     },
     {
-      "id": "bluesky-q2",
+      "id": "bluesky-q3",
       "platform": "Bluesky",
       "emoji": "🦋",
       "task": "Reply to @kellyanchovies.com: “He also said a general contractor license is “a license to steal,” if anyone out there is …”",
@@ -79,21 +88,12 @@
       "est": "2 min"
     },
     {
-      "id": "bluesky-q3",
+      "id": "bluesky-q4",
       "platform": "Bluesky",
       "emoji": "🦋",
       "task": "Reply to @settar-jp.bsky.social: “リフォーム検討者の約3割が「施工品質」や「工事後の対応」に不安を感じています。ビフォーアフターの映像に加えて、施工中の工程や担当者の説明を加えることで、その不確実性を減らし、納得感…”",
       "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
       "link": "https://bsky.app/profile/settar-jp.bsky.social/post/3n3iavekhle6a",
-      "est": "2 min"
-    },
-    {
-      "id": "bluesky-q4",
-      "platform": "Bluesky",
-      "emoji": "🦋",
-      "task": "Reply to @kazwan.bsky.social: “NJ Home Contractor GBP Optimization & Local Search Visibility Services Announced  NJ Local…”",
-      "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
-      "link": "https://bsky.app/profile/kazwan.bsky.social/post/3n3iz6nl3mn2l",
       "est": "2 min"
     },
     {

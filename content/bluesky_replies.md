@@ -2,6 +2,40 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@carterenterprise.bsky.social**: Those AI SEO steps are worth testing in the field. When you test them for a local business, who does AI name near you for the service they sell?
+  → https://bsky.app/profile/carterenterprise.bsky.social/post/3n3n5it22vk2n
+
+- **@welcomelegacy.bsky.social**: Make room for the business work.
+Free lawn care startup guide:
+https://jameswelcomesteamwob7244.myclickfunnels.com/build-your-legacy?utm_source=bluesky&utm_medium=organic_social&utm_campaign=wealth_fu
+  → https://bsky.app/profile/welcomelegacy.bsky.social/post/3n3pxra7bg32y
+
+- **@refigman.bsky.social**: As a small business owner, white male, a college education, skilled in the trades, more than any white male group in the USA, we’re discriminated against the most in an attempt to bring required balan
+  → https://bsky.app/profile/refigman.bsky.social/post/3len6bblir22y
+
+- **@premarcu.bsky.social**: Rebuilt a quote-drafting flow for a small trades business.
+
+V1 wrote clean professional quotes. The owner rewrote every one.
+
+So I fed it his own past emails and had it copy his phrasing, not mine.
+
+A
+  → https://bsky.app/profile/premarcu.bsky.social/post/3mzuhohmb6x26
+
+- **@dicksonsource.bsky.social**: Retrofitting Older Commercial HVAC Systems: What's the ROI on Aging Equipment Upgrades? - https://dicksoncountysource.com/retrofitting-older-commercial-hvac-systems-whats-the-roi-on-aging-equipment-up
+  → https://bsky.app/profile/dicksonsource.bsky.social/post/3mv6cxwxb3b2o
+
+- **@wilsoncountysource.bsky.social**: Retrofitting Older Commercial HVAC Systems: What's the ROI on Aging Equipment Upgrades? - https://wilsoncountysource.com/retrofitting-older-commercial-hvac-systems-whats-the-roi-on-aging-equipment-upg
+  → https://bsky.app/profile/wilsoncountysource.bsky.social/post/3mv6d2vhchs2b
+
+- **@handle.invalid**: If you own an HVAC, plumbing, or electrical company, when did you last check your Google Business Profile yourself?
+
+You know, a lot of times an owner tells me, “We already had somebody set that up.” 
+  → https://bsky.app/profile/handle.invalid/post/3mx7ssrdqs52g
+
+- **@rutherfordsource.bsky.social**: Retrofitting Older Commercial HVAC Systems: What's the ROI on Aging Equipment Upgrades?- https://rutherfordsource.com/retrofitting-older-commercial-hvac-systems-whats-the-roi-on-aging-equipment-upgrad
+  → https://bsky.app/profile/rutherfordsource.bsky.social/post/3n2t32mvobn2e
+
 - **@lepslair.com**: Why did the electrician close early on Mondays?
 Because business was very light
   → https://bsky.app/profile/lepslair.com/post/3n3ufn7iirp26
@@ -161,41 +195,3 @@ gohir
 
 - **@jvanbooven.bsky.social**: Ghosts? Yeah Mate, I Got a Guy for That. A General Contractor Mystery Novel
   → https://bsky.app/profile/jvanbooven.bsky.social/post/3n3e2u37py22g
-
-- **@stylelib.org**: Constructo – Construction WordPress Theme
-
- https://themes.stylelib.org/?p=6194 
-
-#architecture #building #business #company #construction #constructor #contractor #corporate #electrician #elementor #
-  → https://bsky.app/profile/stylelib.org/post/3n2nxkmodae2h
-
-- **@riversdaughter.bsky.social**: Signal boosting my husband's business. Go! Hire him today!
-
-MA folks! Do you or someone you know need electrical work done before the holidays set in, but don't know where to find a good electrician w
-  → https://bsky.app/profile/riversdaughter.bsky.social/post/3n2ofie72jk2t
-
-- **@caseysseo.bsky.social**: Searching for an electrician near Lookout Mountain? Golden locals check the map pack first. Your Google Business Profile needs to match the work you actually do. #CaseysSEO #MapPack
-
-https://youtu.be/
-  → https://bsky.app/profile/caseysseo.bsky.social/post/3n3akbs65bt2z
-
-- **@comichealresearch.bsky.social**: "I run a research editing service for papers in every field: sciences, medicine, engineering, social sciences and business.
-
-What I check that most editors don't: do your tables, figures and numbers m
-  → https://bsky.app/profile/comichealresearch.bsky.social/post/3n3bx54bwts2r
-
-- **@leogirl4u.bsky.social**: You know who looks down on skilled trades? Rich people. 
-
-Who gives a shit what they think, you nor I will ever be invited to eat at their table. Bsh, big deal.
-
-I would rather eat at the table where 
-  → https://bsky.app/profile/leogirl4u.bsky.social/post/3n3a63qitu22f
-
-- **@websitebuilders.bsky.social**: Your landscaping/roofing/HVAC business gets 3-5 calls a week max? A proper website + SEO + AI chatbot handling inquiries 24/7 = 15-20+ qualified leads monthly. We build it, optimize it, automate it. N
-  → https://bsky.app/profile/websitebuilders.bsky.social/post/3n2kau52wg32j
-
-- **@websitebuilders.bsky.social**: Your landscaping/roofing/plumbing business is leaving money on the table. A done-for-you website + SEO + AI chatbot answering calls 24/7 = more qualified leads. We handle it all. Ready to actually com
-  → https://bsky.app/profile/websitebuilders.bsky.social/post/3n33u4ky5tt27
-
-- **@shareefhuddle.bsky.social**: Readiness test for a second market: visibility grows without constant effort, a real share of jobs come from people who already knew you, you can name your unclaimed areas, and the business runs witho
-  → https://bsky.app/profile/shareefhuddle.bsky.social/post/3n342hd3tyw2e
