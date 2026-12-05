@@ -102,12 +102,13 @@
       "money-leaks",
       "explainer-lesson-01",
       "rip-angi-rip",
-      "rip-reviews-rip"
+      "rip-reviews-rip",
+      "rip-speed-rip"
     ],
-    "last_iso": "2026-12-04T11:05:22",
+    "last_iso": "2026-12-04T18:00:58",
     "day": {
       "date": "2026-12-04",
-      "count": 1
+      "count": 2
     }
   },
   "linkedin": {
@@ -172,12 +173,13 @@
       "money-leaks-torque",
       "money-leaks",
       "explainer-lesson-01",
-      "rip-angi-rip"
+      "rip-angi-rip",
+      "rip-reviews-rip"
     ],
-    "last_iso": "2026-12-04T11:05:22",
+    "last_iso": "2026-12-04T18:00:58",
     "day": {
       "date": "2026-12-04",
-      "count": 1
+      "count": 2
     }
   },
   "facebook": {
@@ -212,12 +214,13 @@
       "bj-cpl",
       "bj-favor",
       "bj-stars",
-      "bj-ai"
+      "bj-ai",
+      "bj-scam"
     ],
-    "last_iso": "2026-12-04T11:05:22",
+    "last_iso": "2026-12-04T18:00:58",
     "day": {
       "date": "2026-12-04",
-      "count": 1
+      "count": 2
     }
   },
   "pinterest": {
@@ -242,12 +245,13 @@
       "pod-ep02-peak",
       "pod-ep02-howmany",
       "pod-ep02-invisible",
-      "pod-ep01-verdict"
+      "pod-ep01-verdict",
+      "pod-ep01-speed"
     ],
-    "last_iso": "2026-12-04T11:05:22",
+    "last_iso": "2026-12-04T18:00:58",
     "day": {
       "date": "2026-12-04",
-      "count": 1
+      "count": 2
     }
   },
   "telegram": {
@@ -281,12 +285,13 @@
       "pod-ep02-invisible",
       "pod-ep01-verdict",
       "pod-ep01-speed",
-      "pod-ep01-starter"
+      "pod-ep01-starter",
+      "pod-ep01-ftc"
     ],
-    "last_iso": "2026-12-04T11:05:22",
+    "last_iso": "2026-12-04T18:00:58",
     "day": {
       "date": "2026-12-04",
-      "count": 1
+      "count": 2
     }
   }
 }

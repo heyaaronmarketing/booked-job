@@ -2,6 +2,17 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@mabido.bsky.social**: 23,690 roofing contractors with employees in the US (Census, 2021). 45% of US consumers use AI tools for local business recommendations (BrightLocal 2026).
+
+Free 2-minute check: https://mabido.com/vis
+  → https://bsky.app/profile/mabido.bsky.social/post/3n3owdcmka427
+
+- **@glossreply.bsky.social**: "For estimates call the office Mon-Fri 8 to 4." That's this made-up roofer's old page. No request form.
+Rebuilt: a free roof inspection form on the first screen.
+We'll mock up yours free first:
+glossr
+  → https://bsky.app/profile/glossreply.bsky.social/post/3n3ucswesvk2a
+
 - **@kellyanchovies.com**: He also said a general contractor license is “a license to steal,” if anyone out there is looking for an easy path to becoming a business genius
   → https://bsky.app/profile/kellyanchovies.com/post/3n3sqlqgkas2l
 
@@ -189,12 +200,3 @@ I would rather eat at the table where
 
 https://www.youtube.com/sho
   → https://bsky.app/profile/caseysseo.bsky.social/post/3n33jo3obkg2i
-
-- **@quiborafortrades.bsky.social**: Wire down at 11:38pm: the electrician's website gives its own safety instruction first.
-
-https://www.quibora.com/request-demo/?utm_source=bluesky&utm_medium=social&utm_campaign=set1&utm_content=s1-001
-  → https://bsky.app/profile/quiborafortrades.bsky.social/post/3n35ysqhdxu2a
-
-- **@androdconstruction.bsky.social**: See what thoughtful craftsmanship can create. Tobermory's general contractor delivers custom homes, renovations, and standout details designed to make every space feel truly yours.
-and-rodcontracting.
-  → https://bsky.app/profile/androdconstruction.bsky.social/post/3n35fuhwh4s2u
