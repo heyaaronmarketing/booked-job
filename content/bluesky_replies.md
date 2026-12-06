@@ -2,6 +2,11 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@alonghurst.bsky.social**: Canada’s budget 2026 invests billions in the trades, but what about nurses and care workers?
+
+Ottawa is committing nearly $6 billion to skilled trades training while offering comparatively little supp
+  → https://bsky.app/profile/alonghurst.bsky.social/post/3n3zqy2yvn22n
+
 - **@stylelib.org**: Wood Workshop – Carpenter and Craftman HTML Template
 
  https://stylelib.org/?p=285775 
@@ -196,6 +201,3 @@ https://www.youtube.com/watch
 
 This electrician was inside a panel when a homeowner called about dead outlets. AVA, his virtual receptionist, answered and started booking the job. 
   → https://bsky.app/profile/fixfoxai.bsky.social/post/3n3fcivbouj2l
-
-- **@growthinstalls.bsky.social**: Small Business Saturday thought for trades: in American Express's 2026 national survey, 45% said customer reviews are how they choose a small business. Only friends' word counts for more. So, plumbers
-  → https://bsky.app/profile/growthinstalls.bsky.social/post/3n3f46xvyak27

@@ -543,7 +543,7 @@
     "date": "2026-12-06",
     "channels": {
       "FB Reels": {
-        "views": 5121,
+        "views": 4934,
         "engagements": 5,
         "er": 0.1
       },
@@ -553,9 +553,9 @@
         "er": 7.05
       },
       "TikTok": {
-        "views": 31,
+        "views": 32,
         "engagements": 3,
-        "er": 9.68
+        "er": 9.38
       }
     }
   }
