@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T23:11:01Z",
+  "updated": "2026-12-06T07:16:30Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -78,22 +78,22 @@
     "tags": [
       {
         "tag": "#homeimprovement",
-        "uses": 34,
+        "uses": 31,
         "link": "https://mastodon.social/tags/homeimprovement"
       },
       {
         "tag": "#plumbing",
-        "uses": 19,
+        "uses": 15,
         "link": "https://mastodon.social/tags/plumbing"
       },
       {
         "tag": "#hvac",
-        "uses": 9,
+        "uses": 8,
         "link": "https://mastodon.social/tags/hvac"
       },
       {
         "tag": "#contractors",
-        "uses": 8,
+        "uses": 7,
         "link": "https://mastodon.social/tags/contractors"
       },
       {
@@ -102,19 +102,14 @@
         "link": "https://mastodon.social/tags/hvacr"
       },
       {
-        "tag": "#contractor",
-        "uses": 5,
-        "link": "https://mastodon.social/tags/contractor"
-      },
-      {
         "tag": "#HVACTips",
         "uses": 2,
         "link": "https://mastodon.social/tags/HVACTips"
       },
       {
-        "tag": "#HVACLeads",
-        "uses": 1,
-        "link": "https://mastodon.social/tags/HVACLeads"
+        "tag": "#contractor",
+        "uses": 2,
+        "link": "https://mastodon.social/tags/contractor"
       },
       {
         "tag": "#PlumbingAndBoiler",
@@ -122,19 +117,24 @@
         "link": "https://mastodon.social/tags/PlumbingAndBoiler"
       },
       {
-        "tag": "#handyman",
-        "uses": 1,
-        "link": "https://mastodon.social/tags/handyman"
-      },
-      {
         "tag": "#hvacrepairs",
         "uses": 0,
         "link": "https://mastodon.social/tags/hvacrepairs"
       },
       {
+        "tag": "#hvacousticperforatedacoustics",
+        "uses": 0,
+        "link": "https://mastodon.social/tags/hvacousticperforatedacoustics"
+      },
+      {
         "tag": "#PlumbingInstallationTampaFL",
         "uses": 0,
         "link": "https://mastodon.social/tags/PlumbingInstallationTampaFL"
+      },
+      {
+        "tag": "#PlumbingContractorsTampaFL",
+        "uses": 0,
+        "link": "https://mastodon.social/tags/PlumbingContractorsTampaFL"
       }
     ],
     "accounts": [
@@ -155,7 +155,7 @@
       },
       {
         "handle": "@homeassistant@fosstodon.org",
-        "followers": 23790,
+        "followers": 23793,
         "link": "https://fosstodon.org/@homeassistant"
       },
       {
@@ -185,7 +185,7 @@
       },
       {
         "handle": "@Noshir",
-        "followers": 736,
+        "followers": 735,
         "link": "https://mastodon.social/@Noshir"
       }
     ]
@@ -194,7 +194,7 @@
     {
       "handle": "@hungcontractor.bsky.social",
       "display": "Hung contractor",
-      "followers": 8690,
+      "followers": 8691,
       "desc": "…",
       "link": "https://bsky.app/profile/hungcontractor.bsky.social"
     },

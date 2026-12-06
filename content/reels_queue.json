@@ -165,6 +165,13 @@
       "video": "site/reels/show-up.mp4"
     },
     {
+      "id": "chasing-invoices",
+      "hook": "Three months chasing one invoice",
+      "script": "Three months chasing a customer for a four thousand dollar invoice. Sound familiar? Here's the hard truth. You're not a bank. Every week that invoice sits unpaid, it's a loan you didn't agree to give. Set net terms in writing, take a deposit up front, and don't start the next phase until the last one's paid. The nicest thing you can do for your business is get paid on time. Follow Booked Job.",
+      "description": "At what point is a $4k unpaid invoice worth the lien? Asking for me. 👇 #getpaid #contractor #smallbusiness",
+      "video": "site/reels/chasing-invoices.mp4"
+    },
+    {
       "id": "slow-season",
       "hook": "Slow season starts in summer",
       "script": "Here's the trap. The phone's ringing now, so you stop marketing. Then January hits and it's dead silent. The work you book in winter was sold in summer. The time to fill the pipe is when you're busy, not when you're broke. Market in your good months. Coast through your slow ones. Follow Booked Job.",
@@ -184,13 +191,6 @@
       "script": "You got a one-star review. It stings. But here's the thing. Every future customer is going to read your reply, not just the complaint. Answer it calm, professional, and offer to make it right. Do that and the one-star actually builds trust, because it proves you don't run when things go sideways. The review isn't the reputation. Your response is. Follow Booked Job.",
       "description": "Future customers read your REPLY to the 1-star, not just the complaint. #reputation #contractor #trades",
       "video": "site/reels/one-star.mp4"
-    },
-    {
-      "id": "chasing-invoices",
-      "hook": "Three months chasing one invoice",
-      "script": "Three months chasing a customer for a four thousand dollar invoice. Sound familiar? Here's the hard truth. You're not a bank. Every week that invoice sits unpaid, it's a loan you didn't agree to give. Set net terms in writing, take a deposit up front, and don't start the next phase until the last one's paid. The nicest thing you can do for your business is get paid on time. Follow Booked Job.",
-      "description": "At what point is a $4k unpaid invoice worth the lien? Asking for me. 👇 #getpaid #contractor #smallbusiness",
-      "video": "site/reels/chasing-invoices.mp4"
     },
     {
       "id": "low-bid",
@@ -253,6 +253,13 @@
       "video": "site/reels/dont-discount.mp4"
     },
     {
+      "id": "diagnostic-fee",
+      "hook": "Stop waiving the diagnostic fee",
+      "script": "Customer says, since you're already here, can you just waive the service fee? Here's why you don't. That fee isn't for showing up. It's for knowing exactly what's wrong in ten minutes when it'd take them ten hours and a wrecked weekend. The knowledge is the product. You spent years learning to make it look easy. Charge for the easy. Follow Booked Job.",
+      "description": "The diagnostic fee pays for knowing which part — that's the whole job. Do you hold the line? 👇 #contractor #pricing #trades",
+      "video": "site/reels/diagnostic-fee.mp4"
+    },
+    {
       "id": "ad-pauls",
       "hook": "The spite ad that opens the show",
       "description": "We hated our competitor, so we paid to have his radio ad made. Pure vendetta. From Get Booked, Not F***ed — free/podcast. 🎧 @PlayMorePods #PodcastsOnAmazonMusic",
@@ -265,11 +272,11 @@
       "video": "content/podcast/clips/clip-porno2.mp4"
     },
     {
-      "id": "diagnostic-fee",
-      "hook": "Stop waiving the diagnostic fee",
-      "script": "Customer says, since you're already here, can you just waive the service fee? Here's why you don't. That fee isn't for showing up. It's for knowing exactly what's wrong in ten minutes when it'd take them ten hours and a wrecked weekend. The knowledge is the product. You spent years learning to make it look easy. Charge for the easy. Follow Booked Job.",
-      "description": "The diagnostic fee pays for knowing which part — that's the whole job. Do you hold the line? 👇 #contractor #pricing #trades",
-      "video": "site/reels/diagnostic-fee.mp4"
+      "id": "youtube-expert",
+      "hook": "\"I watched a video, it looked easy\"",
+      "script": "Customer tells you, I watched a video, it looked easy. Here's what I've learned to say. It did look easy. That's exactly why I have a job. The video didn't show the corroded fitting behind the wall, the code violation, or the part that's discontinued. You're not paying me to do the easy version. You're paying me so the easy version doesn't turn into a flood at 2 a.m. Follow Booked Job.",
+      "description": "It looked easy in the video. That's the whole business model. 😅 #plumbing #electrician #contractor #trades",
+      "video": "site/reels/youtube-expert.mp4"
     },
     {
       "id": "pick-two",
@@ -277,13 +284,6 @@
       "script": "Customer wants it fast, cheap, and perfect. Here's the line that resets the whole conversation. You can have any two of those. Fast and cheap won't be perfect. Cheap and perfect won't be fast. Fast and perfect won't be cheap. That's not me being difficult. That's just physics. Pick your two and I'll deliver them. Follow Booked Job.",
       "description": "Fast, cheap, perfect — pick two. Which two do your customers pick? 👇 #pricing #contractor #trades",
       "video": "site/reels/pick-two.mp4"
-    },
-    {
-      "id": "youtube-expert",
-      "hook": "\"I watched a video, it looked easy\"",
-      "script": "Customer tells you, I watched a video, it looked easy. Here's what I've learned to say. It did look easy. That's exactly why I have a job. The video didn't show the corroded fitting behind the wall, the code violation, or the part that's discontinued. You're not paying me to do the easy version. You're paying me so the easy version doesn't turn into a flood at 2 a.m. Follow Booked Job.",
-      "description": "It looked easy in the video. That's the whole business model. 😅 #plumbing #electrician #contractor #trades",
-      "video": "site/reels/youtube-expert.mp4"
     },
     {
       "id": "cash-job",

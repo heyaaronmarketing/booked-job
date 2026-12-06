@@ -511,19 +511,6 @@
       "video": "site/reels/pod-ep02-invisible.mp4"
     },
     {
-      "id": "pod-ep01-speed",
-      "hook": "Answer in 5 minutes or lose the job",
-      "title": "Answer in 5 minutes or lose the job #Shorts",
-      "description": "Answer in 5 minutes or lose the job\n\nFull episode + free playbook: https://booked-job.com #Shorts",
-      "tags": [
-        "contractor",
-        "homeservices",
-        "leadgeneration",
-        "marketing"
-      ],
-      "video": "site/reels/pod-ep01-speed.mp4"
-    },
-    {
       "id": "pod-ep02-system",
       "hook": "The 90-day review system",
       "title": "The 90-day review system #Shorts",
@@ -535,6 +522,19 @@
         "marketing"
       ],
       "video": "site/reels/pod-ep02-system.mp4"
+    },
+    {
+      "id": "pod-ep01-speed",
+      "hook": "Answer in 5 minutes or lose the job",
+      "title": "Answer in 5 minutes or lose the job #Shorts",
+      "description": "Answer in 5 minutes or lose the job\n\nFull episode + free playbook: https://booked-job.com #Shorts",
+      "tags": [
+        "contractor",
+        "homeservices",
+        "leadgeneration",
+        "marketing"
+      ],
+      "video": "site/reels/pod-ep01-speed.mp4"
     },
     {
       "id": "pod-ep01-shared",
@@ -753,6 +753,21 @@
       "video": "site/reels/pod-ep02-peak.mp4"
     },
     {
+      "id": "bj-stormchaser",
+      "hook": "The storm-chaser scam",
+      "title": "The storm-chaser scam #Shorts",
+      "description": "After every big storm the roofing scammers roll in — free inspection, out-of-state plates, sign today, insurance games. Real roofers don't chase storms door to door.\n\n👇 Seen the storm-chasers in your area?\n\n#roofing #scamalert #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
+      "tags": [
+        "roofing",
+        "scamalert",
+        "contractorlife",
+        "smallbusiness",
+        "tradeslife",
+        "homeservices"
+      ],
+      "video": "site/reels/bj-stormchaser.mp4"
+    },
+    {
       "id": "money-leaks",
       "hook": "3 ways shops bleed money",
       "script": "Here's three ways your shop bleeds money you never even see. Number one: change orders you never billed for. The job grew, the invoice didn't. Number two: quick favors. There's no such thing as a five minute favor on a paying job. Number three: you're not charging for the drive. Windshield time is still time. Plug those three leaks, and you just gave yourself a raise. Follow Booked Job.",
@@ -771,21 +786,6 @@
         "contractor business",
         "getting paid"
       ]
-    },
-    {
-      "id": "bj-stormchaser",
-      "hook": "The storm-chaser scam",
-      "title": "The storm-chaser scam #Shorts",
-      "description": "After every big storm the roofing scammers roll in — free inspection, out-of-state plates, sign today, insurance games. Real roofers don't chase storms door to door.\n\n👇 Seen the storm-chasers in your area?\n\n#roofing #scamalert #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
-      "tags": [
-        "roofing",
-        "scamalert",
-        "contractorlife",
-        "smallbusiness",
-        "tradeslife",
-        "homeservices"
-      ],
-      "video": "site/reels/bj-stormchaser.mp4"
     },
     {
       "id": "pod-ep03-verdict",
@@ -852,16 +852,16 @@
       "title": "Get Found by Google AND AI #shorts #contractor"
     },
     {
-      "id": "lesson-scorecard",
-      "hook": "The five numbers that run your shop",
-      "script": "Track five numbers every month. Cost per lead, cost per booked job, close rate, review count, and response time. Color each one green, yellow, or red. Knowing your numbers is the one thing that makes you impossible to fleece. Run it like an owner. Follow Booked Job.",
-      "title": "Your Marketing Scorecard: 5 Numbers #shorts #smallbiz"
-    },
-    {
       "id": "lesson-five-doors",
       "hook": "Customers find you through five doors",
       "script": "Customers come through five doors. Your Google profile, your website, paid ads, lead apps, and reviews. Two of them are free and they come first. If you're living behind just one door, you're one algorithm change from zero calls. Open more doors. Follow Booked Job.",
       "title": "The 5 Doors Every Customer Comes Through #shorts #trades"
+    },
+    {
+      "id": "lesson-scorecard",
+      "hook": "The five numbers that run your shop",
+      "script": "Track five numbers every month. Cost per lead, cost per booked job, close rate, review count, and response time. Color each one green, yellow, or red. Knowing your numbers is the one thing that makes you impossible to fleece. Run it like an owner. Follow Booked Job.",
+      "title": "Your Marketing Scorecard: 5 Numbers #shorts #smallbiz"
     },
     {
       "id": "slow-season-cushion",

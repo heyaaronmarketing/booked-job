@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-05T17:11",
+  "generated": "2026-12-06T01:16",
   "min_views_for_rank": 20,
   "channels": {
     "FB Reels": {
       "posts": 25,
-      "views": 5118,
-      "engagements": 4,
-      "er": 0.08
+      "views": 5120,
+      "engagements": 5,
+      "er": 0.1
     },
     "YT Shorts": {
       "posts": 25,
@@ -61,6 +61,18 @@
     },
     {
       "channel": "FB Reels",
+      "id": "1842689947062261",
+      "caption": "Plumbers \u2014 337 reviews to rank #1 on Google. Ask every time and you lap the whole town in 18 months.\n\n\ud83d\udc47 Plumbers \u2014 what's your review count?",
+      "views": 209,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "engagements": 1,
+      "er": 0.48,
+      "date": "2026-12-05"
+    },
+    {
+      "channel": "FB Reels",
       "id": "2261886534423757",
       "caption": "One lead by trade: Electrical $39, HVAC $51, Plumbing $57, Roofing $79. And that's the cheap channel. Know your number or you're flying blin",
       "views": 221,
@@ -106,33 +118,9 @@
       "engagements": 1,
       "er": 0.39,
       "date": "2026-11-23"
-    },
-    {
-      "channel": "FB Reels",
-      "id": "3662099347282817",
-      "caption": "If a marketing company guarantees you #1 on Google \u2014 hang up. Google says nobody can promise that. Guaranteed rankings is the tell.\n\n\ud83d\udc47 Got a",
-      "views": 33,
-      "reactions": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagements": 0,
-      "er": 0.0,
-      "date": "2026-12-05"
     }
   ],
   "bottom": [
-    {
-      "channel": "FB Reels",
-      "id": "1207793871571152",
-      "caption": "Ask for the review at the PEAK \u2014 the full breakdown's on the pod. Free playbook: https://booked-job.com \ud83d\udc47\n\n\u2795 Follow Booked Job for the real ",
-      "views": 207,
-      "reactions": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagements": 0,
-      "er": 0.0,
-      "date": "2026-11-19"
-    },
     {
       "channel": "FB Reels",
       "id": "2028073261202234",
@@ -216,6 +204,18 @@
       "engagements": 0,
       "er": 0.0,
       "date": "2026-11-23"
+    },
+    {
+      "channel": "FB Reels",
+      "id": "1650628066553485",
+      "caption": "The number Angi doesn't want you doing \u2014 the full breakdown's on the pod. Free playbook: https://booked-job.com \ud83d\udc47\n\n\ud83d\udee0\ufe0f Follow for the math no",
+      "views": 140,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagements": 0,
+      "er": 0.0,
+      "date": "2026-11-24"
     }
   ],
   "note": "ER = (reactions+comments+shares)/views, %. 'top' = hooks that earned a reaction when seen; feed these patterns into new posts. Everything near 0 = reach without resonance (content problem)."

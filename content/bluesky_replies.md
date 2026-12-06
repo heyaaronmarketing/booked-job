@@ -2,6 +2,20 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@sundayk.bsky.social**: Indeed, it seems that skilled trades are in great shortage. 
+Trained Talking Heads? There seems to be an excess there.
+  → https://bsky.app/profile/sundayk.bsky.social/post/3n3xal4szjs2g
+
+- **@jbiznews.bsky.social**: Welders vs. rocket scientists? SpaceX president says the company’s skilled tradespeople earn more money than starting engineers
+
+The U.S. economy already needs hundreds of thousands of skilled trades 
+  → https://bsky.app/profile/jbiznews.bsky.social/post/3n3xetzaoey27
+
+- **@newisty.com**: SpaceX president Gwynne Shotwell says skilled trades workers at the company…
+
+https://newisty.com/blog/spacex-president-gwynne-shotwell-says-skilled-trades-workers-at-the-company-earn-more-than-starti
+  → https://bsky.app/profile/newisty.com/post/3n3xrt5i6wl2z
+
 - **@carterenterprise.bsky.social**: Those AI SEO steps are worth testing in the field. When you test them for a local business, who does AI name near you for the service they sell?
   → https://bsky.app/profile/carterenterprise.bsky.social/post/3n3n5it22vk2n
 
@@ -180,18 +194,3 @@ Dana Marek sometimes hears a question from customers: Why haven’t we heard of 
 
 - **@sarkisz.bsky.social**: What have you built? Statistically speaking you're a wagecuck or at best an HVAC business owner like the people who stormed the capitol on January 6th
   → https://bsky.app/profile/sarkisz.bsky.social/post/3mybbospbzs2x
-
-- **@whatagentscando.com**: Own a small business? Your old quotes might be money.
-
-An HVAC owner had Grok Bot send 100+ personal follow-ups from his phone, each using the customer's real appointment. He says one became a $2,000 
-  → https://bsky.app/profile/whatagentscando.com/post/3mz6wxrgndd2z
-
-- **@gohirevirtual.bsky.social**: General contractors: what eats up more of your week, paperwork, scheduling, or chasing delayed parts?
-
-A General Contractor Virtual Assistant can take the admin off your plate so you can build.
-
-gohir
-  → https://bsky.app/profile/gohirevirtual.bsky.social/post/3n3ddv4pkwt2y
-
-- **@jvanbooven.bsky.social**: Ghosts? Yeah Mate, I Got a Guy for That. A General Contractor Mystery Novel
-  → https://bsky.app/profile/jvanbooven.bsky.social/post/3n3e2u37py22g
