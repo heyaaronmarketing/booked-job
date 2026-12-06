@@ -2,6 +2,23 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@stylelib.org**: Wood Workshop – Carpenter and Craftman HTML Template
+
+ https://stylelib.org/?p=285775 
+
+#constructor #handyman #mechanic #remodeling #renovation #sitetemplates #themeforest #architecture #business #pl
+  → https://bsky.app/profile/stylelib.org/post/3n3tu56ohlm2n
+
+- **@gohirevirtual.bsky.social**: Plumbing owners: if you could hand off one behind-the-scenes task tomorrow, what would it be? Scheduling, email, records, or customer follow-ups? A Virtual Assistant can take on all of them. gohirevir
+  → https://bsky.app/profile/gohirevirtual.bsky.social/post/3n3uyvqjwyf26
+
+- **@stylelib.org**: Hmend – Home Maintenance  Repair Service HTML Template
+
+ https://stylelib.org/?p=196964 
+
+#handyman #home #painting #renovation #service #sitetemplates #themeforest #business #plumber #corporate #main
+  → https://bsky.app/profile/stylelib.org/post/3n3wbat6q4s2y
+
 - **@sundayk.bsky.social**: Indeed, it seems that skilled trades are in great shortage. 
 Trained Talking Heads? There seems to be an excess there.
   → https://bsky.app/profile/sundayk.bsky.social/post/3n3xal4szjs2g
@@ -182,15 +199,3 @@ This electrician was inside a panel when a homeowner called about dead outlets. 
 
 - **@growthinstalls.bsky.social**: Small Business Saturday thought for trades: in American Express's 2026 national survey, 45% said customer reviews are how they choose a small business. Only friends' word counts for more. So, plumbers
   → https://bsky.app/profile/growthinstalls.bsky.social/post/3n3f46xvyak27
-
-- **@marketspill.bsky.social**: 169 spousal trades in one filing from Rep. Harriet Hageman (R-Wyo.), the oldest 313 days old. Deadline: 45.
-Also this week: a $978,650 Williams director buy filed next business day, and two Mindlins b
-  → https://bsky.app/profile/marketspill.bsky.social/post/3n3f4jvvdse2v
-
-- **@natlantastar.bsky.social**: A Sandy Springs HVAC company builds its business one referral at a time
-
-Dana Marek sometimes hears a question from customers: Why haven’t we heard of your company before?...
-  → https://bsky.app/profile/natlantastar.bsky.social/post/3mxra5dbutq2a
-
-- **@sarkisz.bsky.social**: What have you built? Statistically speaking you're a wagecuck or at best an HVAC business owner like the people who stormed the capitol on January 6th
-  → https://bsky.app/profile/sarkisz.bsky.social/post/3mybbospbzs2x
