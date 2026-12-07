@@ -55,13 +55,22 @@
       "id": "bluesky-q0",
       "platform": "Bluesky",
       "emoji": "🦋",
+      "task": "Reply to @searchers.com: “Found this one in western Wisconsin: a heating and cooling company that has been open sinc…”",
+      "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
+      "link": "https://bsky.app/profile/searchers.com/post/3n3zj4vfl5p2r",
+      "est": "2 min"
+    },
+    {
+      "id": "bluesky-q1",
+      "platform": "Bluesky",
+      "emoji": "🦋",
       "task": "Reply to @alonghurst.bsky.social: “Canada’s budget 2026 invests billions in the trades, but what about nurses and care worker…”",
       "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
       "link": "https://bsky.app/profile/alonghurst.bsky.social/post/3n3zqy2yvn22n",
       "est": "2 min"
     },
     {
-      "id": "bluesky-q1",
+      "id": "bluesky-q2",
       "platform": "Bluesky",
       "emoji": "🦋",
       "task": "Reply to @stylelib.org: “Wood Workshop – Carpenter and Craftman HTML Template   https://stylelib.org/?p=285775   #c…”",
@@ -70,7 +79,7 @@
       "est": "2 min"
     },
     {
-      "id": "bluesky-q2",
+      "id": "bluesky-q3",
       "platform": "Bluesky",
       "emoji": "🦋",
       "task": "Reply to @gohirevirtual.bsky.social: “Plumbing owners: if you could hand off one behind-the-scenes task tomorrow, what would it …”",
@@ -79,21 +88,12 @@
       "est": "2 min"
     },
     {
-      "id": "bluesky-q3",
+      "id": "bluesky-q4",
       "platform": "Bluesky",
       "emoji": "🦋",
       "task": "Reply to @stylelib.org: “Hmend – Home Maintenance  Repair Service HTML Template   https://stylelib.org/?p=196964   …”",
       "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
       "link": "https://bsky.app/profile/stylelib.org/post/3n3wbat6q4s2y",
-      "est": "2 min"
-    },
-    {
-      "id": "bluesky-q4",
-      "platform": "Bluesky",
-      "emoji": "🦋",
-      "task": "Reply to @sundayk.bsky.social: “Indeed, it seems that skilled trades are in great shortage.  Trained Talking Heads? There …”",
-      "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
-      "link": "https://bsky.app/profile/sundayk.bsky.social/post/3n3xal4szjs2g",
       "est": "2 min"
     },
     {

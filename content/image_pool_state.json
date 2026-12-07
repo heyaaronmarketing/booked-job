@@ -12,31 +12,33 @@
       "card-ftc",
       "card-stars",
       "card-ai",
-      "card-anon98"
+      "card-anon98",
+      "card-missedcall"
     ],
-    "last_iso": "2026-12-06T17:27:07",
+    "last_iso": "2026-12-07T15:57:57",
     "day": {
-      "date": "2026-12-06",
-      "count": 2
+      "date": "2026-12-07",
+      "count": 1
     }
   },
   "ig": {
     "posted": [
       "carousel-leadsites"
     ],
-    "last_iso": "2026-12-06T11:13:42",
+    "last_iso": "2026-12-07T15:57:57",
     "day": {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "count": 1
     }
   },
   "facebook": {
     "posted": [
-      "card-cpbj"
+      "card-cpbj",
+      "card-angi"
     ],
-    "last_iso": "2026-12-06T11:13:42",
+    "last_iso": "2026-12-07T15:57:57",
     "day": {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "count": 1
     }
   }

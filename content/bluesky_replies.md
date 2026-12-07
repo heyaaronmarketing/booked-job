@@ -2,6 +2,42 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@danneidle.bsky.social**: But for anyone running a business, be they a plumber or a large multinational, tax complexity has a cost. HMRC has estimated the annual admin cost for taxpayers at £15.4bn/year
+  → https://bsky.app/profile/danneidle.bsky.social/post/3n3qvr4z7ao23
+
+- **@sakibquraisheseo.bsky.social**: Adding 'Best Plumber Dallas' to your Google Business name might bump you up for a while.
+
+Then a competitor reports it, Google edits or suspends the listing, and years of rankings go with it. Keywords
+  → https://bsky.app/profile/sakibquraisheseo.bsky.social/post/3n3rnip4nrl2t
+
+- **@carterenterprise.bsky.social**: Two towns over is the part that matters. A plumber can own the block around the shop and still miss half the calls. When you check a business like that, do you test from the towns where the calls come
+  → https://bsky.app/profile/carterenterprise.bsky.social/post/3n44bq64fwc22
+
+- **@caseysseo.bsky.social**: Electrician near 10th St in Greeley? Your Google Business Profile should match the work and areas you actually cover. Call 719-639-8238. caseysseo.com #LocalSEO #GreeleyCO
+
+https://www.youtube.com/sho
+  → https://bsky.app/profile/caseysseo.bsky.social/post/3n33jo3obkg2i
+
+- **@quiborafortrades.bsky.social**: Wire down at 11:38pm: the electrician's website gives its own safety instruction first.
+
+https://www.quibora.com/request-demo/?utm_source=bluesky&utm_medium=social&utm_campaign=set1&utm_content=s1-001
+  → https://bsky.app/profile/quiborafortrades.bsky.social/post/3n35ysqhdxu2a
+
+- **@caseysseo.bsky.social**: Searching for an electrician near Lookout Mountain? Golden locals check the map pack first. Your Google Business Profile needs to match the work you actually do. #CaseysSEO #MapPack
+
+https://youtu.be/
+  → https://bsky.app/profile/caseysseo.bsky.social/post/3n3akbs65bt2z
+
+- **@fixfoxai.bsky.social**: If you own an electrical company, listen to this.
+
+This electrician was inside a panel when a homeowner called about dead outlets. AVA, his virtual receptionist, answered and started booking the job. 
+  → https://bsky.app/profile/fixfoxai.bsky.social/post/3n3fcivbouj2l
+
+- **@electriccaraust.bsky.social**: 🚙⚡ Can an electric ute really cut it as a working vehicle?
+After 1 yr ownership, an Electrician tells it like it is!
+Real-world range, carrying heavy equipment, charging in remote areas & running cost
+  → https://bsky.app/profile/electriccaraust.bsky.social/post/3n3ycichwuk2n
+
 - **@searchers.com**: Found this one in western Wisconsin: a heating and cooling company that has been open since 1935.
 
 $4.8M sales, $1M SDE, 15 full-time staff. Asking $2.4M with real estate.
@@ -166,40 +202,3 @@ Di
 
 CCIA Europe and 17 other trades are calling for the suspension of new #EPR packaging requireme
   → https://bsky.app/profile/cciaeurope.bsky.social/post/3n3j77o6u2u25
-
-- **@stocktitan.net**: #LOT Lotus Tech Announces US$5 million Share Repurchase Program
-
-https://www.stocktitan.net/news/LOT/lotus-tech-announces-us-5-million-share-repurchase-ksefziawfzio.html?utm_source=stocktitan-bluesky&
-  → https://bsky.app/profile/stocktitan.net/post/3n3jonsrbul25
-
-- **@stoakley.bsky.social**: #JobHunting got you jumping through hoops? We remove obstacles with our EASY APPLY https://www.linkedin.com/jobs/search-results/?currentJobId=4494220568&keywords=jobs&origin=COMPANY_PAGE_JOBS_CLUSTER_
-  → https://bsky.app/profile/stoakley.bsky.social/post/3n3k6rmacsf2w
-
-- **@madpaul67.bsky.social**: Exactly! Maybe if Trump hadn't fired hundreds of FAA workers they could have fixed the problem! BTW, any chance the "contractor" has ties to anyone in the Administration? Follow the money and let's se
-  → https://bsky.app/profile/madpaul67.bsky.social/post/3n2cwiycgss2l
-
-- **@tonistarkiii.bsky.social**: youtube.com/watch?v=BN4m...
-So The FAA Fiasco Is Like The Reflecting Pool Fiasco. The Wrong Contractor For The Job And It All Leads Back To The Grifting Department At The White House!!! We Gotta Clean
-  → https://bsky.app/profile/tonistarkiii.bsky.social/post/3n2efdgm74k2e
-
-- **@examscholar.com**: Passing the real estate exam doesn't mean you can earn commission yet. Here's what actually comes next, in order.
-
-https://examscholar.com/real-estate/what-to-do-after-passing-the-real-estate-exam/?sp
-  → https://bsky.app/profile/examscholar.com/post/3n2jsoixzh22v
-
-- **@stylelib.org**: Worktop – Handyman  Repair Elementor WordPress Theme
-
- https://themes.stylelib.org/?p=824080 
-
-#business #clean #construction #corporate #electrician #elementor #handyman #modern #multipurpose #renova
-  → https://bsky.app/profile/stylelib.org/post/3n2qvgnkzps24
-
-- **@quiborafortrades.bsky.social**: Asked about EV charger rebates, this electrician's website said plainly it doesn't have...
-
-https://www.quibora.com/request-demo/?utm_source=bluesky&utm_medium=social&utm_campaign=set1&utm_content=s1-
-  → https://bsky.app/profile/quiborafortrades.bsky.social/post/3n2twxcgvcd2b
-
-- **@doctorprofit.bsky.social**: Electricians and plumbers: split revenue between service work and new construction, then compare margins and cash timing. The mix you choose shapes the business you get.
-
-https://www.youtube.com/watch
-  → https://bsky.app/profile/doctorprofit.bsky.social/post/3n2uglh4qk724

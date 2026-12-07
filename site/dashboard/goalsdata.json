@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T01:55",
+  "generated": "2026-12-07T16:01",
   "period": {
     "start": "2026-07-28",
     "end": "2026-08-27",
@@ -23,7 +23,7 @@
         "cat": "Social",
         "icon": "\ud83d\udce3",
         "label": "Social posts (all channels)",
-        "current": 1,
+        "current": 5,
         "target": 22,
         "status": "red",
         "needs": null
@@ -75,9 +75,9 @@
         "cat": "Social",
         "icon": "\ud83d\udce3",
         "label": "Social posts",
-        "current": 19,
+        "current": 23,
         "target": 150,
-        "status": "yellow",
+        "status": "green",
         "needs": null
       },
       {
@@ -125,7 +125,7 @@
         "cat": "Traffic",
         "icon": "\ud83c\udf10",
         "label": "Website visits",
-        "current": 5028,
+        "current": 5488,
         "target": 300,
         "status": "green",
         "needs": null
@@ -207,7 +207,7 @@
         "cat": "Traffic",
         "icon": "\ud83c\udf10",
         "label": "Website visits",
-        "current": 26191,
+        "current": 26651,
         "target": 1500,
         "status": "green",
         "needs": null
@@ -222,12 +222,12 @@
   "counters": {
     "articles": 154,
     "reels": 57,
-    "social_posts": 1129,
+    "social_posts": 1133,
     "followers": 424,
     "engagement": 5,
     "yt_views": 2627,
     "yt_shorts": 73,
-    "email_subs": 84,
+    "email_subs": 119,
     "traffic": 0
   },
   "top_move": "Top up the FB/IG queue \u2014 generate a batch of stat cards / quote-card variants from the stats DB and queue them.",
