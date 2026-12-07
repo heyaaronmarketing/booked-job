@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-06T17:15",
+  "generated": "2026-12-07T01:51",
   "min_views_for_rank": 20,
   "channels": {
     "FB Reels": {
       "posts": 25,
-      "views": 4934,
+      "views": 4870,
       "engagements": 5,
       "er": 0.1
     },
@@ -123,18 +123,6 @@
   "bottom": [
     {
       "channel": "FB Reels",
-      "id": "1853653439012815",
-      "caption": "91% won't call a shop under 4 stars \u2014 the full breakdown's on the pod. Free playbook: https://booked-job.com \ud83d\udc47\n\n\u2795 Follow Booked Job for the ",
-      "views": 223,
-      "reactions": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagements": 0,
-      "er": 0.0,
-      "date": "2026-11-20"
-    },
-    {
-      "channel": "FB Reels",
       "id": "29366115389687679",
       "caption": "When to fire Angi \u2014 the full breakdown's on the pod. Free playbook: https://booked-job.com \ud83d\udc47\n\n\ud83d\udee0\ufe0f Follow for the math nobody in marketing sho",
       "views": 230,
@@ -210,6 +198,18 @@
       "id": "29325809473750353",
       "caption": "One Angi lead \u2014 sold to 5 other guys \u2014 the full breakdown's on the pod. Free playbook: https://booked-job.com \ud83d\udc47\n\n\ud83d\udd27 Follow Booked Job. Get fo",
       "views": 247,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagements": 0,
+      "er": 0.0,
+      "date": "2026-11-25"
+    },
+    {
+      "channel": "FB Reels",
+      "id": "1422052419697247",
+      "caption": "Angi charges $79 for a single lead \u2014 then sells it to 5 other guys. You're not buying a lead, you're buying a bidding war against yourself.\n",
+      "views": 124,
       "reactions": 0,
       "comments": 0,
       "shares": 0,

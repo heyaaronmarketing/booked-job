@@ -2,6 +2,13 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@searchers.com**: Found this one in western Wisconsin: a heating and cooling company that has been open since 1935.
+
+$4.8M sales, $1M SDE, 15 full-time staff. Asking $2.4M with real estate.
+
+It still makes its own shee
+  → https://bsky.app/profile/searchers.com/post/3n3zj4vfl5p2r
+
 - **@alonghurst.bsky.social**: Canada’s budget 2026 invests billions in the trades, but what about nurses and care workers?
 
 Ottawa is committing nearly $6 billion to skilled trades training while offering comparatively little supp
@@ -196,8 +203,3 @@ https://www.quibora.com/request-demo/?utm_source=bluesky&utm_medium=social&utm_c
 
 https://www.youtube.com/watch
   → https://bsky.app/profile/doctorprofit.bsky.social/post/3n2uglh4qk724
-
-- **@fixfoxai.bsky.social**: If you own an electrical company, listen to this.
-
-This electrician was inside a panel when a homeowner called about dead outlets. AVA, his virtual receptionist, answered and started booking the job. 
-  → https://bsky.app/profile/fixfoxai.bsky.social/post/3n3fcivbouj2l

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T17:29",
+  "generated": "2026-12-07T01:55",
   "period": {
     "start": "2026-07-28",
     "end": "2026-08-27",
@@ -13,7 +13,7 @@
         "cat": "Content",
         "icon": "\ud83d\udcdd",
         "label": "Articles published",
-        "current": 0,
+        "current": 1,
         "target": 2,
         "status": "red",
         "needs": null
@@ -23,7 +23,7 @@
         "cat": "Social",
         "icon": "\ud83d\udce3",
         "label": "Social posts (all channels)",
-        "current": 3,
+        "current": 1,
         "target": 22,
         "status": "red",
         "needs": null
@@ -43,7 +43,7 @@
         "cat": "Traffic",
         "icon": "\ud83c\udf10",
         "label": "Website visits",
-        "current": 630,
+        "current": 816,
         "target": 40,
         "status": "green",
         "needs": null
@@ -67,7 +67,7 @@
         "label": "Articles",
         "current": 3,
         "target": 14,
-        "status": "red",
+        "status": "green",
         "needs": null
       },
       {
@@ -75,9 +75,9 @@
         "cat": "Social",
         "icon": "\ud83d\udce3",
         "label": "Social posts",
-        "current": 23,
+        "current": 19,
         "target": 150,
-        "status": "red",
+        "status": "yellow",
         "needs": null
       },
       {
@@ -105,9 +105,9 @@
         "cat": "Social",
         "icon": "\ud83d\udc65",
         "label": "New followers (all)",
-        "current": 16,
+        "current": 19,
         "target": 120,
-        "status": "red",
+        "status": "green",
         "needs": null
       },
       {
@@ -125,7 +125,7 @@
         "cat": "Traffic",
         "icon": "\ud83c\udf10",
         "label": "Website visits",
-        "current": 5578,
+        "current": 5028,
         "target": 300,
         "status": "green",
         "needs": null
@@ -207,7 +207,7 @@
         "cat": "Traffic",
         "icon": "\ud83c\udf10",
         "label": "Website visits",
-        "current": 26538,
+        "current": 26191,
         "target": 1500,
         "status": "green",
         "needs": null
@@ -217,17 +217,17 @@
   "queues": {
     "fb_ig_posts": 0,
     "reels": 0,
-    "staged_articles": 10
+    "staged_articles": 9
   },
   "counters": {
-    "articles": 153,
+    "articles": 154,
     "reels": 57,
-    "social_posts": 1128,
-    "followers": 422,
+    "social_posts": 1129,
+    "followers": 424,
     "engagement": 5,
     "yt_views": 2627,
     "yt_shorts": 73,
-    "email_subs": 79,
+    "email_subs": 84,
     "traffic": 0
   },
   "top_move": "Top up the FB/IG queue \u2014 generate a batch of stat cards / quote-card variants from the stats DB and queue them.",
@@ -243,16 +243,6 @@
       "prompt": "Cut more vertical clips from the podcast and course and add them to the reels queue."
     },
     {
-      "title": "\ud83d\udcdd Articles behind this week",
-      "why": "3/14 \u2014 11 short of pace.",
-      "prompt": "We're behind on articles this week (3/14). Run a content workflow batch (staged)."
-    },
-    {
-      "title": "\ud83d\udce3 Social posts behind this week",
-      "why": "23/150 \u2014 127 short of pace.",
-      "prompt": "We're behind on social posts this week (23/150). Refill the social queues / add more variant cards."
-    },
-    {
       "title": "\ud83c\udfac Reels behind this week",
       "why": "0/7 \u2014 7 short of pace.",
       "prompt": "We're behind on reels this week (0/7). Cut more podcast & course clips."
@@ -261,11 +251,6 @@
       "title": "\ud83d\udcfa YouTube Shorts/videos behind this week",
       "why": "0/7 \u2014 7 short of pace.",
       "prompt": "We're behind on youtube shorts/videos this week (0/7). Produce more youtube shorts from the course/podcast."
-    },
-    {
-      "title": "\ud83d\udc65 New followers (all) behind this week",
-      "why": "16/120 \u2014 104 short of pace.",
-      "prompt": "We're behind on new followers (all) this week (16/120). Refill the social queues / add more variant cards."
     },
     {
       "title": "\ud83d\udd25 Engagement actions behind this week",

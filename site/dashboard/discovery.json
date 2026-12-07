@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T23:15:24Z",
+  "updated": "2026-12-07T07:51:07Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -78,33 +78,28 @@
     "tags": [
       {
         "tag": "#homeimprovement",
-        "uses": 32,
+        "uses": 28,
         "link": "https://mastodon.social/tags/homeimprovement"
       },
       {
         "tag": "#plumbing",
-        "uses": 16,
+        "uses": 15,
         "link": "https://mastodon.social/tags/plumbing"
       },
       {
         "tag": "#hvac",
-        "uses": 8,
+        "uses": 6,
         "link": "https://mastodon.social/tags/hvac"
       },
       {
-        "tag": "#contractors",
-        "uses": 7,
-        "link": "https://mastodon.social/tags/contractors"
-      },
-      {
         "tag": "#hvacr",
-        "uses": 6,
+        "uses": 5,
         "link": "https://mastodon.social/tags/hvacr"
       },
       {
-        "tag": "#HVACTips",
-        "uses": 2,
-        "link": "https://mastodon.social/tags/HVACTips"
+        "tag": "#contractors",
+        "uses": 5,
+        "link": "https://mastodon.social/tags/contractors"
       },
       {
         "tag": "#roofing",
@@ -112,14 +107,19 @@
         "link": "https://mastodon.social/tags/roofing"
       },
       {
-        "tag": "#contractor",
-        "uses": 2,
-        "link": "https://mastodon.social/tags/contractor"
+        "tag": "#HVACTips",
+        "uses": 1,
+        "link": "https://mastodon.social/tags/HVACTips"
       },
       {
         "tag": "#PlumbingAndBoiler",
         "uses": 1,
         "link": "https://mastodon.social/tags/PlumbingAndBoiler"
+      },
+      {
+        "tag": "#contractor",
+        "uses": 1,
+        "link": "https://mastodon.social/tags/contractor"
       },
       {
         "tag": "#handyman",
@@ -140,7 +140,7 @@
     "accounts": [
       {
         "handle": "@BusinessInsider@flipboard.com",
-        "followers": 470575,
+        "followers": 470577,
         "link": "https://flipboard.com/@BusinessInsider"
       },
       {
@@ -155,7 +155,7 @@
       },
       {
         "handle": "@homeassistant@fosstodon.org",
-        "followers": 23803,
+        "followers": 23805,
         "link": "https://fosstodon.org/@homeassistant"
       },
       {
@@ -192,6 +192,13 @@
   },
   "bluesky": [
     {
+      "handle": "@handymanken.bsky.social",
+      "display": "Ken",
+      "followers": 10851,
+      "desc": "A handyman, problem solver, husband, father, grandfather, American, democrat, disappointed person",
+      "link": "https://bsky.app/profile/handymanken.bsky.social"
+    },
+    {
       "handle": "@hungcontractor.bsky.social",
       "display": "Hung contractor",
       "followers": 8693,
@@ -201,16 +208,9 @@
     {
       "handle": "@hndymn.bsky.social",
       "display": "HandymanNick",
-      "followers": 4435,
+      "followers": 4434,
       "desc": "Married pig faggot growing its hole, spreading some love and ffinding its tribe| 18+ | FF | piss | cum | big toys | big ",
       "link": "https://bsky.app/profile/hndymn.bsky.social"
-    },
-    {
-      "handle": "@sbaer28.bsky.social",
-      "display": "S Baer",
-      "followers": 3822,
-      "desc": "Mom | competitive intelligence consultant | lover of farmers and small business owners | dog, cat, rabbit, and snake own",
-      "link": "https://bsky.app/profile/sbaer28.bsky.social"
     },
     {
       "handle": "@noshir.bsky.social",
@@ -248,20 +248,6 @@
       "link": "https://bsky.app/profile/thatroofingguy.bsky.social"
     },
     {
-      "handle": "@nakedvampire.bsky.social",
-      "display": "Naked handyman Nottingham ✂️🇬🇧",
-      "followers": 1385,
-      "desc": "Nottingham nudist, circumcised",
-      "link": "https://bsky.app/profile/nakedvampire.bsky.social"
-    },
-    {
-      "handle": "@girdley.bsky.social",
-      "display": "Michael Girdley",
-      "followers": 1186,
-      "desc": "I share 25 years of direct business knowledge and life advice. $100M (and counting) HoldCo owner. Fireworks, software, s",
-      "link": "https://bsky.app/profile/girdley.bsky.social"
-    },
-    {
       "handle": "@dndwithplumbing.bsky.social",
       "display": "Dungeons With Plumbing (Runic Press)",
       "followers": 1076,
@@ -288,6 +274,20 @@
       "followers": 751,
       "desc": "professional handyman",
       "link": "https://bsky.app/profile/thebarehandyman.bsky.social"
+    },
+    {
+      "handle": "@hvacdave.bsky.social",
+      "display": "Time Out",
+      "followers": 717,
+      "desc": "If we don't solve climate change then nothing else matters.",
+      "link": "https://bsky.app/profile/hvacdave.bsky.social"
+    },
+    {
+      "handle": "@handymanbill.bsky.social",
+      "display": "• HANDYMAN BILL ",
+      "followers": 424,
+      "desc": "• Conta de Roleplay • Bill cipher da HANDYMAN AU • Foto de perfil feita por: @NakariiaLe on twt • Meu amor: @stanfordfpi",
+      "link": "https://bsky.app/profile/handymanbill.bsky.social"
     }
   ]
 }
