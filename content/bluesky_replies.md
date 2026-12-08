@@ -2,6 +2,13 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@stylelib.org**: Renovate – Construction WordPress Theme
+
+ https://themes.stylelib.org/?p=4227 
+
+#business #construction #contractor #corporate #electrician #elementor #handyman #painter #plumber #renovation #themefor
+  → https://bsky.app/profile/stylelib.org/post/3n3i5qnja7b2h
+
 - **@madpaul67.bsky.social**: Exactly! Maybe if Trump hadn't fired hundreds of FAA workers they could have fixed the problem! BTW, any chance the "contractor" has ties to anyone in the Administration? Follow the money and let's se
   → https://bsky.app/profile/madpaul67.bsky.social/post/3n2cwiycgss2l
 
@@ -188,14 +195,3 @@ https://ohsem.me/2026/11/nj-home-contractor-g
 
 - **@recoradar.app**: Which Denver plumber do the AIs name? Across 29 answers in one Nov 25 audit, Applewood came up 12 times and Brothers 11. The film follows that client report from adding the business to the share link:
   → https://bsky.app/profile/recoradar.app/post/3n3f3vfajxs2y
-
-- **@restlessveteran.bsky.social**: "small business" is defined by the SBA and it's not what you think.
-
-It's not just your neighbor the plumber.
-
-Being a SB qualifies for special gov "set asides" contracts.
-
-So corporations lobby. 
-
-Di
-  → https://bsky.app/profile/restlessveteran.bsky.social/post/3n3gprm2y3k27

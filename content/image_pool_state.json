@@ -13,11 +13,12 @@
       "card-stars",
       "card-ai",
       "card-anon98",
-      "card-missedcall"
+      "card-missedcall",
+      "card-trade"
     ],
-    "last_iso": "2026-12-07T15:57:57",
+    "last_iso": "2026-12-08T14:28:43",
     "day": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "count": 1
     }
   },
@@ -25,20 +26,21 @@
     "posted": [
       "carousel-leadsites"
     ],
-    "last_iso": "2026-12-07T15:57:57",
+    "last_iso": "2026-12-08T14:28:43",
     "day": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "count": 1
     }
   },
   "facebook": {
     "posted": [
       "card-cpbj",
-      "card-angi"
+      "card-angi",
+      "card-reviews"
     ],
-    "last_iso": "2026-12-07T15:57:57",
+    "last_iso": "2026-12-08T14:28:43",
     "day": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "count": 1
     }
   }

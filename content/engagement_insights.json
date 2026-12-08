@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-08T01:35",
+  "generated": "2026-12-08T14:16",
   "min_views_for_rank": 20,
   "channels": {
     "FB Reels": {
       "posts": 25,
-      "views": 4814,
+      "views": 4815,
       "engagements": 5,
       "er": 0.1
     },
@@ -16,9 +16,9 @@
     },
     "TikTok": {
       "posts": 1,
-      "views": 30,
+      "views": 27,
       "engagements": 3,
-      "er": 10.0
+      "er": 11.11
     }
   },
   "post_count": 51,

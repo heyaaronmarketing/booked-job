@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T01:39",
+  "generated": "2026-12-08T14:32",
   "period": {
     "start": "2026-07-28",
     "end": "2026-08-27",
@@ -23,7 +23,7 @@
         "cat": "Social",
         "icon": "\ud83d\udce3",
         "label": "Social posts (all channels)",
-        "current": 1,
+        "current": 2,
         "target": 22,
         "status": "red",
         "needs": null
@@ -75,7 +75,7 @@
         "cat": "Social",
         "icon": "\ud83d\udce3",
         "label": "Social posts",
-        "current": 23,
+        "current": 24,
         "target": 150,
         "status": "red",
         "needs": null
@@ -125,7 +125,7 @@
         "cat": "Traffic",
         "icon": "\ud83c\udf10",
         "label": "Website visits",
-        "current": 5023,
+        "current": 5415,
         "target": 300,
         "status": "green",
         "needs": null
@@ -207,7 +207,7 @@
         "cat": "Traffic",
         "icon": "\ud83c\udf10",
         "label": "Website visits",
-        "current": 26288,
+        "current": 26680,
         "target": 1500,
         "status": "green",
         "needs": null
@@ -222,12 +222,12 @@
   "counters": {
     "articles": 154,
     "reels": 57,
-    "social_posts": 1134,
+    "social_posts": 1135,
     "followers": 425,
     "engagement": 5,
-    "yt_views": 2627,
+    "yt_views": 2631,
     "yt_shorts": 73,
-    "email_subs": 131,
+    "email_subs": 151,
     "traffic": 0
   },
   "top_move": "Top up the FB/IG queue \u2014 generate a batch of stat cards / quote-card variants from the stats DB and queue them.",
@@ -244,8 +244,8 @@
     },
     {
       "title": "\ud83d\udce3 Social posts behind this week",
-      "why": "23/150 \u2014 127 short of pace.",
-      "prompt": "We're behind on social posts this week (23/150). Refill the social queues / add more variant cards."
+      "why": "24/150 \u2014 126 short of pace.",
+      "prompt": "We're behind on social posts this week (24/150). Refill the social queues / add more variant cards."
     },
     {
       "title": "\ud83c\udfac Reels behind this week",
