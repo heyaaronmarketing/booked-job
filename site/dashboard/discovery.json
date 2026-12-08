@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T21:44:59Z",
+  "updated": "2026-12-08T07:35:19Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -78,7 +78,7 @@
     "tags": [
       {
         "tag": "#homeimprovement",
-        "uses": 33,
+        "uses": 30,
         "link": "https://mastodon.social/tags/homeimprovement"
       },
       {
@@ -88,13 +88,8 @@
       },
       {
         "tag": "#hvac",
-        "uses": 7,
+        "uses": 5,
         "link": "https://mastodon.social/tags/hvac"
-      },
-      {
-        "tag": "#contractors",
-        "uses": 6,
-        "link": "https://mastodon.social/tags/contractors"
       },
       {
         "tag": "#hvacr",
@@ -102,14 +97,14 @@
         "link": "https://mastodon.social/tags/hvacr"
       },
       {
+        "tag": "#contractors",
+        "uses": 5,
+        "link": "https://mastodon.social/tags/contractors"
+      },
+      {
         "tag": "#roofing",
         "uses": 3,
         "link": "https://mastodon.social/tags/roofing"
-      },
-      {
-        "tag": "#HVACTips",
-        "uses": 1,
-        "link": "https://mastodon.social/tags/HVACTips"
       },
       {
         "tag": "#PlumbingAndBoiler",
@@ -127,6 +122,11 @@
         "link": "https://mastodon.social/tags/handyman"
       },
       {
+        "tag": "#HVACTips",
+        "uses": 0,
+        "link": "https://mastodon.social/tags/HVACTips"
+      },
+      {
         "tag": "#hvacrepairs",
         "uses": 0,
         "link": "https://mastodon.social/tags/hvacrepairs"
@@ -140,12 +140,12 @@
     "accounts": [
       {
         "handle": "@BusinessInsider@flipboard.com",
-        "followers": 470637,
+        "followers": 470639,
         "link": "https://flipboard.com/@BusinessInsider"
       },
       {
         "handle": "@FamilyHandyman@flipboard.com",
-        "followers": 36725,
+        "followers": 36727,
         "link": "https://flipboard.com/@FamilyHandyman"
       },
       {
@@ -194,7 +194,7 @@
     {
       "handle": "@handymanken.bsky.social",
       "display": "Ken",
-      "followers": 10856,
+      "followers": 10859,
       "desc": "A handyman, problem solver, husband, father, grandfather, American, democrat, disappointed person",
       "link": "https://bsky.app/profile/handymanken.bsky.social"
     },
@@ -229,7 +229,7 @@
     {
       "handle": "@cocksroade.bsky.social",
       "display": "Handyman",
-      "followers": 1892,
+      "followers": 1900,
       "desc": "In Palm Springs  February -March ish Hit me up  if you need a handyman work in the future.    Also  started Loveseat . A",
       "link": "https://bsky.app/profile/cocksroade.bsky.social"
     },

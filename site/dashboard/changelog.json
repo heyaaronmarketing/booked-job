@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "ts": "2026-12-08T01:37",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Posted engagement to Bluesky: guy measures"
+    },
+    {
       "ts": "2026-12-07T15:57",
       "kind": "site",
       "icon": "🌐",
@@ -1193,12 +1199,6 @@
       "kind": "engage",
       "icon": "💬",
       "text": "📧 Outreach reply from postmaster@cio54818.mail.apollo.io: What it takes to win in the age of AI agents"
-    },
-    {
-      "ts": "2026-11-04T17:46",
-      "kind": "site",
-      "icon": "🌐",
-      "text": "Queued engagement to LinkedIn: homeowner drain"
     }
   ]
 }

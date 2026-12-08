@@ -2,6 +2,18 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@madpaul67.bsky.social**: Exactly! Maybe if Trump hadn't fired hundreds of FAA workers they could have fixed the problem! BTW, any chance the "contractor" has ties to anyone in the Administration? Follow the money and let's se
+  → https://bsky.app/profile/madpaul67.bsky.social/post/3n2cwiycgss2l
+
+- **@tonistarkiii.bsky.social**: youtube.com/watch?v=BN4m...
+So The FAA Fiasco Is Like The Reflecting Pool Fiasco. The Wrong Contractor For The Job And It All Leads Back To The Grifting Department At The White House!!! We Gotta Clean
+  → https://bsky.app/profile/tonistarkiii.bsky.social/post/3n2efdgm74k2e
+
+- **@examscholar.com**: Passing the real estate exam doesn't mean you can earn commission yet. Here's what actually comes next, in order.
+
+https://examscholar.com/real-estate/what-to-do-after-passing-the-real-estate-exam/?sp
+  → https://bsky.app/profile/examscholar.com/post/3n2jsoixzh22v
+
 - **@danneidle.bsky.social**: But for anyone running a business, be they a plumber or a large multinational, tax complexity has a cost. HMRC has estimated the annual admin cost for taxpayers at £15.4bn/year
   → https://bsky.app/profile/danneidle.bsky.social/post/3n3qvr4z7ao23
 
@@ -187,18 +199,3 @@ So corporations lobby.
 
 Di
   → https://bsky.app/profile/restlessveteran.bsky.social/post/3n3gprm2y3k27
-
-- **@stylelib.org**: Renovate – Construction WordPress Theme
-
- https://themes.stylelib.org/?p=4227 
-
-#business #construction #contractor #corporate #electrician #elementor #handyman #painter #plumber #renovation #themefor
-  → https://bsky.app/profile/stylelib.org/post/3n3i5qnja7b2h
-
-- **@lalocalbuilder.bsky.social**: Local business owners: when someone asks an AI search engine for the best dentist, lawyer or plumber in your city, are you in the answer? Free check: cognitive-authority.com?utm_source=b...
-  → https://bsky.app/profile/lalocalbuilder.bsky.social/post/3n3juhzhowk2a
-
-- **@cciaeurope.bsky.social**: 🇪🇺 How many ‘authorised representatives’ should an EU-based business need to sell in ONE #SingleMarket? 
-
-CCIA Europe and 17 other trades are calling for the suspension of new #EPR packaging requireme
-  → https://bsky.app/profile/cciaeurope.bsky.social/post/3n3j77o6u2u25
