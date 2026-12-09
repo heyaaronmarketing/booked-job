@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-08T14:16",
+  "generated": "2026-12-08T23:33",
   "min_views_for_rank": 20,
   "channels": {
     "FB Reels": {
       "posts": 25,
-      "views": 4815,
+      "views": 4808,
       "engagements": 5,
       "er": 0.1
     },
@@ -16,9 +16,9 @@
     },
     "TikTok": {
       "posts": 1,
-      "views": 27,
+      "views": 25,
       "engagements": 3,
-      "er": 11.11
+      "er": 12.0
     }
   },
   "post_count": 51,
@@ -123,18 +123,6 @@
   "bottom": [
     {
       "channel": "FB Reels",
-      "id": "1691250939280324",
-      "caption": "Answer in 5 minutes or lose the job \u2014 the full breakdown's on the pod. Free playbook: https://booked-job.com \ud83d\udc47\n\n\ud83d\udee0\ufe0f Follow for the math nobod",
-      "views": 246,
-      "reactions": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagements": 0,
-      "er": 0.0,
-      "date": "2026-11-21"
-    },
-    {
-      "channel": "FB Reels",
       "id": "1459453002358778",
       "caption": "The ONE time Angi actually makes sense \u2014 the full breakdown's on the pod. Free playbook: https://booked-job.com \ud83d\udc47\n\n\ud83d\udd27 Follow Booked Job. Get ",
       "views": 267,
@@ -210,6 +198,18 @@
       "id": "1851275622678354",
       "caption": "Ranking the trades by cash per job: HVAC $2,110, Plumbing $1,714, Electrical $1,434. Painters\u2026 we didn't have the heart.\n\n\ud83d\udc47 Where'd your tra",
       "views": 265,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagements": 0,
+      "er": 0.0,
+      "date": "2026-11-26"
+    },
+    {
+      "channel": "FB Reels",
+      "id": "1170522612007818",
+      "caption": "Demand triples Feb\u2192July then falls off a cliff. Everybody markets in July when it's easy. The winners market in February.\n\n\ud83d\udc47 Who's already d",
+      "views": 238,
       "reactions": 0,
       "comments": 0,
       "shares": 0,

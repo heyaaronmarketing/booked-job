@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T20:16:18Z",
+  "updated": "2026-12-09T05:33:22Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -78,28 +78,23 @@
     "tags": [
       {
         "tag": "#homeimprovement",
-        "uses": 32,
+        "uses": 25,
         "link": "https://mastodon.social/tags/homeimprovement"
       },
       {
         "tag": "#plumbing",
-        "uses": 17,
+        "uses": 14,
         "link": "https://mastodon.social/tags/plumbing"
       },
       {
         "tag": "#hvac",
-        "uses": 6,
+        "uses": 4,
         "link": "https://mastodon.social/tags/hvac"
       },
       {
         "tag": "#hvacr",
-        "uses": 5,
+        "uses": 4,
         "link": "https://mastodon.social/tags/hvacr"
-      },
-      {
-        "tag": "#contractors",
-        "uses": 5,
-        "link": "https://mastodon.social/tags/contractors"
       },
       {
         "tag": "#roofing",
@@ -107,9 +102,9 @@
         "link": "https://mastodon.social/tags/roofing"
       },
       {
-        "tag": "#PlumbingAndBoiler",
-        "uses": 1,
-        "link": "https://mastodon.social/tags/PlumbingAndBoiler"
+        "tag": "#contractors",
+        "uses": 4,
+        "link": "https://mastodon.social/tags/contractors"
       },
       {
         "tag": "#contractor",
@@ -120,6 +115,11 @@
         "tag": "#handyman",
         "uses": 1,
         "link": "https://mastodon.social/tags/handyman"
+      },
+      {
+        "tag": "#smallbusinessowners",
+        "uses": 1,
+        "link": "https://mastodon.social/tags/smallbusinessowners"
       },
       {
         "tag": "#HVACTips",
@@ -140,7 +140,7 @@
     "accounts": [
       {
         "handle": "@BusinessInsider@flipboard.com",
-        "followers": 470679,
+        "followers": 470681,
         "link": "https://flipboard.com/@BusinessInsider"
       },
       {
@@ -155,7 +155,7 @@
       },
       {
         "handle": "@homeassistant@fosstodon.org",
-        "followers": 23824,
+        "followers": 23825,
         "link": "https://fosstodon.org/@homeassistant"
       },
       {
@@ -165,7 +165,7 @@
       },
       {
         "handle": "@home-page-newyorktimes@flipboard.com",
-        "followers": 8445,
+        "followers": 8446,
         "link": "https://flipboard.com/@newyorktimes/home-page-91uottdbz"
       },
       {
@@ -175,7 +175,7 @@
       },
       {
         "handle": "@business-bloomberg@flipboard.com",
-        "followers": 2352,
+        "followers": 2351,
         "link": "https://flipboard.com/@bloomberg/business-oojh6r0lz"
       },
       {
@@ -201,7 +201,7 @@
     {
       "handle": "@hungcontractor.bsky.social",
       "display": "Hung contractor",
-      "followers": 8694,
+      "followers": 8696,
       "desc": "…",
       "link": "https://bsky.app/profile/hungcontractor.bsky.social"
     },
@@ -229,14 +229,14 @@
     {
       "handle": "@cocksroade.bsky.social",
       "display": "Handyman",
-      "followers": 1901,
+      "followers": 1903,
       "desc": "In Palm Springs  February -March ish Hit me up  if you need a handyman work in the future.    Also  started Loveseat . A",
       "link": "https://bsky.app/profile/cocksroade.bsky.social"
     },
     {
       "handle": "@hvac66.bsky.social",
       "display": "William🇨🇦",
-      "followers": 1627,
+      "followers": 1626,
       "desc": "🇨🇦 🍁Windsor Ontario. Worn out service tech. Proud grandpa and lucky husband. Liberal. Manager. Teacher. Vaxed to the max",
       "link": "https://bsky.app/profile/hvac66.bsky.social"
     },
@@ -271,7 +271,7 @@
     {
       "handle": "@kirtolson.bsky.social",
       "display": "Kirt Olson | World's Worst Handyman",
-      "followers": 861,
+      "followers": 860,
       "desc": "Making a thrilling stealth-lite comedy game about the World's Worst Handyman.  Baby Lumberjack Founder.  🔧World’s Worst ",
       "link": "https://bsky.app/profile/kirtolson.bsky.social"
     },

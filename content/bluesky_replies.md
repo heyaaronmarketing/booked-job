@@ -2,6 +2,28 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@mumairii810.bsky.social**: Most case studies show a hockey stick. Mine does not. A home service business I work with went from 5 to 10 calls a month to 58 calls from April to July, up from 45 last year. Slow, then it adds up. A
+  → https://bsky.app/profile/mumairii810.bsky.social/post/3n46v7vlbfc2n
+
+- **@lahoff.bsky.social**: Appreciate this article noting 
+1-lack of privacy safeguards in chatbot health products, 
+2- Qs of reliability (& liability?) when scope of the source data is unknown, 
+3-suggestions for how to addres
+  → https://bsky.app/profile/lahoff.bsky.social/post/3n4743hiscs2f
+
+- **@natlantastar.bsky.social**: A Sandy Springs HVAC company builds its business one referral at a time
+
+Dana Marek sometimes hears a question from customers: Why haven’t we heard of your company before?...
+  → https://bsky.app/profile/natlantastar.bsky.social/post/3mxra5dbutq2a
+
+- **@sarkisz.bsky.social**: What have you built? Statistically speaking you're a wagecuck or at best an HVAC business owner like the people who stormed the capitol on January 6th
+  → https://bsky.app/profile/sarkisz.bsky.social/post/3mybbospbzs2x
+
+- **@whatagentscando.com**: Own a small business? Your old quotes might be money.
+
+An HVAC owner had Grok Bot send 100+ personal follow-ups from his phone, each using the customer's real appointment. He says one became a $2,000 
+  → https://bsky.app/profile/whatagentscando.com/post/3mz6wxrgndd2z
+
 - **@stylelib.org**: Renovate – Construction WordPress Theme
 
  https://themes.stylelib.org/?p=4227 
@@ -170,28 +192,3 @@ https://ohsem.me/2026/11/nj-home-contractor-g
 
 - **@growbasementfinish.bsky.social**: Your competitors have websites. Do you have a lead machine? GYRO transforms basic contractor sites into powerful marketing tools that consistently deliver qualified basement finishing leads. Here is e
   → https://bsky.app/profile/growbasementfinish.bsky.social/post/3n3qcr27vpc25
-
-- **@stylelib.org**: Electrician – Electricity Services WordPress Theme
-
- https://themes.stylelib.org/?p=4166 
-
-#business #corporate #electrician #engineering #maintenance #repair #themeforest #wordpress
-  → https://bsky.app/profile/stylelib.org/post/3n32twzxcad2m
-
-- **@jmsantiago.bsky.social**: And some (many?) voc students  need access to business classes, so they have a foundation to set up their own business someday
-
-… says the child of the Master electrician who spend decades running a s
-  → https://bsky.app/profile/jmsantiago.bsky.social/post/3n3kvu6ws3c2j
-
-- **@peoriaspotlight.bsky.social**: It's Small Business Saturday in Peoria! 🛍️ Who is your favorite small local shop? Coffee spot, boutique, bakery, a great plumber? Reply and give them a shout out today.
-  → https://bsky.app/profile/peoriaspotlight.bsky.social/post/3n3eulpwfts22
-
-- **@stylelib.org**: Plumco – Plumber WordPress Theme
-
- https://stylelib.org/?p=432252 
-
-#cleaning #constructor #handyman #painter #plumbing #remodeling #roofing #themeforest #wordpress #business #plumber #consulting #cor
-  → https://bsky.app/profile/stylelib.org/post/3n3euoyq2p42l
-
-- **@recoradar.app**: Which Denver plumber do the AIs name? Across 29 answers in one Nov 25 audit, Applewood came up 12 times and Brothers 11. The film follows that client report from adding the business to the share link:
-  → https://bsky.app/profile/recoradar.app/post/3n3f3vfajxs2y
