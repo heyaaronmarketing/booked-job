@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T05:33:22Z",
+  "updated": "2026-12-09T20:37:52Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -78,23 +78,28 @@
     "tags": [
       {
         "tag": "#homeimprovement",
-        "uses": 25,
+        "uses": 26,
         "link": "https://mastodon.social/tags/homeimprovement"
       },
       {
         "tag": "#plumbing",
-        "uses": 14,
+        "uses": 16,
         "link": "https://mastodon.social/tags/plumbing"
       },
       {
         "tag": "#hvac",
-        "uses": 4,
+        "uses": 5,
         "link": "https://mastodon.social/tags/hvac"
       },
       {
         "tag": "#hvacr",
-        "uses": 4,
+        "uses": 5,
         "link": "https://mastodon.social/tags/hvacr"
+      },
+      {
+        "tag": "#contractors",
+        "uses": 5,
+        "link": "https://mastodon.social/tags/contractors"
       },
       {
         "tag": "#roofing",
@@ -102,9 +107,9 @@
         "link": "https://mastodon.social/tags/roofing"
       },
       {
-        "tag": "#contractors",
-        "uses": 4,
-        "link": "https://mastodon.social/tags/contractors"
+        "tag": "#PlumbingJonesboroAR",
+        "uses": 2,
+        "link": "https://mastodon.social/tags/PlumbingJonesboroAR"
       },
       {
         "tag": "#contractor",
@@ -130,17 +135,12 @@
         "tag": "#hvacrepairs",
         "uses": 0,
         "link": "https://mastodon.social/tags/hvacrepairs"
-      },
-      {
-        "tag": "#hvacousticperforatedacoustics",
-        "uses": 0,
-        "link": "https://mastodon.social/tags/hvacousticperforatedacoustics"
       }
     ],
     "accounts": [
       {
         "handle": "@BusinessInsider@flipboard.com",
-        "followers": 470681,
+        "followers": 470684,
         "link": "https://flipboard.com/@BusinessInsider"
       },
       {
@@ -165,17 +165,17 @@
       },
       {
         "handle": "@home-page-newyorktimes@flipboard.com",
-        "followers": 8446,
+        "followers": 8447,
         "link": "https://flipboard.com/@newyorktimes/home-page-91uottdbz"
       },
       {
         "handle": "@BusinessPunk@flipboard.com",
-        "followers": 7255,
+        "followers": 7256,
         "link": "https://flipboard.com/@BusinessPunk"
       },
       {
         "handle": "@business-bloomberg@flipboard.com",
-        "followers": 2351,
+        "followers": 2352,
         "link": "https://flipboard.com/@bloomberg/business-oojh6r0lz"
       },
       {
@@ -194,21 +194,21 @@
     {
       "handle": "@handymanken.bsky.social",
       "display": "Ken",
-      "followers": 10859,
+      "followers": 10860,
       "desc": "A handyman, problem solver, husband, father, grandfather, American, democrat, disappointed person",
       "link": "https://bsky.app/profile/handymanken.bsky.social"
     },
     {
       "handle": "@hungcontractor.bsky.social",
       "display": "Hung contractor",
-      "followers": 8696,
+      "followers": 8700,
       "desc": "…",
       "link": "https://bsky.app/profile/hungcontractor.bsky.social"
     },
     {
       "handle": "@hndymn.bsky.social",
       "display": "HandymanNick",
-      "followers": 4434,
+      "followers": 4436,
       "desc": "Married pig faggot growing its hole, spreading some love and ffinding its tribe| 18+ | FF | piss | cum | big toys | big ",
       "link": "https://bsky.app/profile/hndymn.bsky.social"
     },
@@ -229,14 +229,14 @@
     {
       "handle": "@cocksroade.bsky.social",
       "display": "Handyman",
-      "followers": 1903,
+      "followers": 1904,
       "desc": "In Palm Springs  February -March ish Hit me up  if you need a handyman work in the future.    Also  started Loveseat . A",
       "link": "https://bsky.app/profile/cocksroade.bsky.social"
     },
     {
       "handle": "@hvac66.bsky.social",
       "display": "William🇨🇦",
-      "followers": 1626,
+      "followers": 1627,
       "desc": "🇨🇦 🍁Windsor Ontario. Worn out service tech. Proud grandpa and lucky husband. Liberal. Manager. Teacher. Vaxed to the max",
       "link": "https://bsky.app/profile/hvac66.bsky.social"
     },
@@ -278,7 +278,7 @@
     {
       "handle": "@thebarehandyman.bsky.social",
       "display": "The Bare Handyman",
-      "followers": 752,
+      "followers": 753,
       "desc": "professional handyman",
       "link": "https://bsky.app/profile/thebarehandyman.bsky.social"
     },

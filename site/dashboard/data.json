@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T23:33",
+  "updated": "2026-12-09T14:37",
   "goals": {
     "label": "Month 2 \u2014 Convert the audience we built",
     "end": "2026-08-27",
@@ -81,7 +81,7 @@
       {
         "label": "Email subscribers",
         "icon": "\ud83d\udce7",
-        "current": 164,
+        "current": 165,
         "target": 25,
         "pct": 100,
         "on_track": true
@@ -140,12 +140,12 @@
     "media": 779
   },
   "email": {
-    "subscribers": 164
+    "subscribers": 165
   },
   "signups": {
-    "total": 164,
+    "total": 165,
     "goal": 1000,
-    "pct": 16.4,
+    "pct": 16.5,
     "top_sources": []
   },
   "search": {
@@ -189,9 +189,9 @@
       "days": 28
     },
     "cloudflare": {
-      "pageviews_daily": 743,
-      "pageviews_weekly": 5675,
-      "pageviews_monthly": 5675
+      "pageviews_daily": 684,
+      "pageviews_weekly": 5650,
+      "pageviews_monthly": 6182
     },
     "total_clicks": 0,
     "total_impressions": 9,
@@ -209,7 +209,7 @@
     "tiktok": {
       "name": "bookedjob",
       "posts": 62,
-      "views": 25,
+      "views": 26,
       "reactions": 3,
       "comments": 0,
       "engagement_rate": 0
@@ -220,7 +220,7 @@
       "views": 39,
       "reactions": 1,
       "comments": 0,
-      "engagement_rate": 1.83
+      "engagement_rate": 1.64
     }
   },
   "agents": [
@@ -453,7 +453,7 @@
       "unit": "posts",
       "grade": "B",
       "group": "social",
-      "views": 1826,
+      "views": 1785,
       "followers": 20,
       "likes": 5
     },
@@ -464,7 +464,7 @@
       "unit": "posts",
       "grade": "B",
       "group": "social",
-      "views": 1698,
+      "views": 1681,
       "followers": 1
     },
     {
@@ -505,9 +505,9 @@
     {
       "name": "Bluesky",
       "status": "live",
-      "count": 33,
+      "count": 34,
       "unit": "posts",
-      "followers": 401,
+      "followers": 405,
       "grade": "A",
       "group": "social",
       "likes": 10
@@ -550,7 +550,7 @@
     {
       "name": "Email",
       "status": "live",
-      "count": 164,
+      "count": 165,
       "unit": "subs",
       "grade": "B",
       "group": "content"
@@ -571,8 +571,8 @@
       "status": "live",
       "count": 85,
       "unit": "videos (Buffer)",
-      "stat": "25 views \u00b7 3 reactions",
-      "views": 25,
+      "stat": "26 views \u00b7 3 reactions",
+      "views": 26,
       "likes": 3,
       "grade": "B",
       "group": "social"
@@ -617,7 +617,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 16
+        "count": 14
       },
       {
         "type": "Polls",
@@ -647,7 +647,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 16
+        "count": 14
       },
       {
         "type": "Long video",
@@ -734,7 +734,7 @@
       {
         "type": "Posts",
         "status": "live",
-        "count": 33
+        "count": 34
       },
       {
         "type": "Video",
@@ -840,16 +840,16 @@
     }
   ],
   "funnel": {
-    "reach": 36115,
+    "reach": 36045,
     "engagement": 5,
-    "audience": 589,
+    "audience": 594,
     "cr_clicks": 228
   },
   "trends": {
-    "audience": 175,
+    "audience": 179,
     "engagement": 1,
-    "email": 156,
-    "reach": -608
+    "email": 157,
+    "reach": -684
   },
   "mafia": {
     "metrics": [
@@ -865,7 +865,7 @@
       },
       {
         "label": "Total Posts",
-        "value": 1732,
+        "value": 1734,
         "grade": "A"
       },
       {
@@ -875,7 +875,7 @@
       },
       {
         "label": "Audience Size",
-        "value": 589,
+        "value": 594,
         "grade": "B"
       },
       {
@@ -885,6 +885,6 @@
       }
     ],
     "overall": "B",
-    "summary": "Strong. 589 audience and 228 clicks to Consent Resolve \u2014 this is working. To hit an A: scale the winning channels, push reach (ads + video), and fix the funnel's weakest stage."
+    "summary": "Strong. 594 audience and 228 clicks to Consent Resolve \u2014 this is working. To hit an A: scale the winning channels, push reach (ads + video), and fix the funnel's weakest stage."
   }
 }

@@ -536,7 +536,8 @@
       "slug": "is-an-ai-chatbot-worth-it-on-your-website",
       "series": "Fire the Bot",
       "go_live": "2026-12-09",
-      "status": "pending"
+      "status": "live",
+      "published": "2026-12-09"
     },
     {
       "slug": "when-to-upgrade-from-a-spreadsheet",

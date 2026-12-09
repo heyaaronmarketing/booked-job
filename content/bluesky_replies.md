@@ -2,6 +2,20 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@klyp.co.uk**: Congratulations on Medium Business of the Year. With building, roofing and plumbing all running, how do you keep up with the calls coming in?
+  → https://bsky.app/profile/klyp.co.uk/post/3n47ibeiay22r
+
+- **@lanehouseroofing.bsky.social**: Read the full article: https://lanehouseroofingandexteriors.com/factors-impact-roof-installation/
+
+— — —
+
+Lane House Roofing & Exteriors
+
+3814 Lemay Ferry Rd St. Louis, MO 63125
+
+Phone: (314) 845-2166
+  → https://bsky.app/profile/lanehouseroofing.bsky.social/post/3n4axskd3jq2w
+
 - **@mumairii810.bsky.social**: Most case studies show a hockey stick. Mine does not. A home service business I work with went from 5 to 10 calls a month to 58 calls from April to July, up from 45 last year. Slow, then it adds up. A
   → https://bsky.app/profile/mumairii810.bsky.social/post/3n46v7vlbfc2n
 
@@ -182,13 +196,3 @@ glossr
 
 https://settar.jp/renovation-contractor-short-video-marketing-2026/?
   → https://bsky.app/profile/settar-jp.bsky.social/post/3n3iavekhle6a
-
-- **@kazwan.bsky.social**: NJ Home Contractor GBP Optimization & Local Search Visibility Services Announced
-
-NJ Local Marketing announces Google Business Profile optimization as...
-
-https://ohsem.me/2026/11/nj-home-contractor-g
-  → https://bsky.app/profile/kazwan.bsky.social/post/3n3iz6nl3mn2l
-
-- **@growbasementfinish.bsky.social**: Your competitors have websites. Do you have a lead machine? GYRO transforms basic contractor sites into powerful marketing tools that consistently deliver qualified basement finishing leads. Here is e
-  → https://bsky.app/profile/growbasementfinish.bsky.social/post/3n3qcr27vpc25

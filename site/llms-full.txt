@@ -2653,3 +2653,35 @@ A: Fast. Responding in 5 minutes instead of 30 makes you up to 100x more likely 
 A: Missed-call text-back sends an automatic text so the homeowner knows you'll call back — before they dial the next contractor on their list.
 
 ---
+## Is a Website AI Chatbot Worth It? Mostly No for Shops
+URL: https://booked-job.com/blog/is-an-ai-chatbot-worth-it-on-your-website/
+
+**Short answer:** Website chat widgets carry real legal risk and rarely beat a phone number with a fast callback. For most small shops it's a no.
+
+### 
+*For most small shops a website AI chatbot adds legal risk and a layer of friction without beating a phone number and a fast callback.*
+Every website vendor wants to sell you a chat widget. Little bubble in the corner, "Hi! How can I help?" It feels modern. The question is whether it actually gets you more jobs than the phone number you already have — and whether it quietly creates problems the vendor won't mention.For most small contractors, the answer is no. A homeowner with a problem wants to talk to a person who can show up. A chat bubble is a detour. And an AI-powered one is a detour with legal risk baked in.
+
+### The Air Canada problem lives in your chat widget
+*Anything your website bot tells a customer is something your business is on the hook for.*
+Start with the risk, because it's the part nobody sells you on. In Moffatt v. Air Canada (2024), a tribunal held the company liable for false information its website chatbot gave a customer — the business owned what its bot said. That was a website chat widget, exactly like the one you're being sold.So when your widget tells a customer "we can do that for about $200" or "we're available Saturday," that's your promise now. The bot improvises to be helpful, and you're left honoring whatever it made up. That's a lot of downside for a corner bubble.
+
+### What a chatbot competes against: a fast callback
+*A phone number plus a quick human callback beats a chat widget on the only thing that matters — speed to a real answer.*
+Set the risk aside and the chatbot still has to earn its spot. What's it competing against? A phone number and a human who calls back fast. And fast wins: responding in 5 minutes instead of 30 makes you up to 100x more likely to connect with a lead, and 21x more likely to qualify it (Lead Response Management study, Prof. James Oldroyd).A chat widget doesn't beat that. At best it captures a name you then have to follow up on anyway. At worst it holds a fake conversation, quotes something wrong, and sends the lead off thinking they've been handled. Pair your phone number with missed-call text-back and you've got the speed without the robot. More on that in speed to lead for contractors.
+
+### When a widget makes sense (rarely)
+*Only consider one if it's a dumb lead-capture form that never quotes or promises anything.*
+If you insist on a widget, make it a dumb one: a form that grabs a name and number and nothing else. No AI holding court with your customers, no prices, no promises. The less it says, the less it can cost you.For most shops, though, the right move is to skip it and spend the attention on answering faster. We put the AI versions through the wringer in is an AI receptionist worth it. If you want a human reviewing your lead flow instead of a bubble, talk to a person.
+
+### FAQ
+**Q: Should a small contractor put an AI chatbot on their website?**
+A: For most small shops, no. It carries real legal risk — in Moffatt v. Air Canada (2024) the business was held liable for what its chatbot told a customer — and it rarely beats a phone number with a fast human callback.
+
+**Q: Is a website chat widget better than a phone number?**
+A: Usually not. A homeowner with a problem wants a person who can show up, and speed wins: 5-minute vs 30-minute response makes you up to 100x more likely to connect (Lead Response Management study). A widget is a detour at best.
+
+**Q: What's the safest way to use website chat?**
+A: Make it a dumb lead-capture form that grabs a name and number and nothing else. No AI quoting prices or making promises. The less the widget says, the less it can put you on the hook for.
+
+---

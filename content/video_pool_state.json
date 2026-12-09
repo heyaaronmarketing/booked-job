@@ -32,11 +32,12 @@
       "bj-favor",
       "bj-stars",
       "bj-ai",
-      "bj-scam"
+      "bj-scam",
+      "bj-rev-hvac"
     ],
-    "last_iso": "2026-12-08T14:27:40",
+    "last_iso": "2026-12-09T14:49:15",
     "day": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "count": 1
     }
   },
@@ -46,11 +47,12 @@
       "pod-ep03-track",
       "pod-ep03-exclusive",
       "pod-ep03-channels",
-      "pod-ep03-trap"
+      "pod-ep03-trap",
+      "pod-ep03-lie"
     ],
-    "last_iso": "2026-12-08T14:27:40",
+    "last_iso": "2026-12-09T14:49:15",
     "day": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "count": 1
     }
   },
@@ -59,11 +61,12 @@
       "pod-ep03-verdict",
       "pod-ep03-track",
       "pod-ep03-exclusive",
-      "pod-ep03-channels"
+      "pod-ep03-channels",
+      "pod-ep03-trap"
     ],
-    "last_iso": "2026-12-08T14:27:40",
+    "last_iso": "2026-12-09T14:49:15",
     "day": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "count": 1
     }
   },
@@ -106,11 +109,12 @@
       "bj-rev-roof",
       "bj-rev-elec",
       "bj-rev-paint",
-      "bj-cheapbid"
+      "bj-cheapbid",
+      "bj-wordpress"
     ],
-    "last_iso": "2026-12-08T14:27:40",
+    "last_iso": "2026-12-09T14:49:15",
     "day": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "count": 1
     }
   },
@@ -143,11 +147,12 @@
       "pod-ep01-refunds",
       "pod-ep01-cost",
       "pod-ep01-wrongnum",
-      "pod-ep01-shared"
+      "pod-ep01-shared",
+      "bj-angi"
     ],
-    "last_iso": "2026-12-08T14:27:40",
+    "last_iso": "2026-12-09T14:49:15",
     "day": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "count": 1
     }
   },
@@ -189,11 +194,12 @@
       "pod-ep01-wrongnum",
       "pod-ep01-shared",
       "bj-angi",
-      "bj-reviews"
+      "bj-reviews",
+      "bj-trade"
     ],
-    "last_iso": "2026-12-08T14:27:40",
+    "last_iso": "2026-12-09T14:49:15",
     "day": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "count": 1
     }
   }

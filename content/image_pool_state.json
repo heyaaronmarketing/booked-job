@@ -14,11 +14,12 @@
       "card-ai",
       "card-anon98",
       "card-missedcall",
-      "card-trade"
+      "card-trade",
+      "carousel-leadsites"
     ],
-    "last_iso": "2026-12-08T14:28:43",
+    "last_iso": "2026-12-09T14:50:33",
     "day": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "count": 1
     }
   },
@@ -26,9 +27,9 @@
     "posted": [
       "carousel-leadsites"
     ],
-    "last_iso": "2026-12-08T14:28:43",
+    "last_iso": "2026-12-09T14:50:33",
     "day": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "count": 1
     }
   },
@@ -36,11 +37,12 @@
     "posted": [
       "card-cpbj",
       "card-angi",
-      "card-reviews"
+      "card-reviews",
+      "card-rev-plumb"
     ],
-    "last_iso": "2026-12-08T14:28:43",
+    "last_iso": "2026-12-09T14:50:33",
     "day": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "count": 1
     }
   }
