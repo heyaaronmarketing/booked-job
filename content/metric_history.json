@@ -1,13 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-07-05",
-      "audience": 18,
-      "engagement": 20,
-      "email": 5,
-      "reach": 23202
-    },
-    {
       "date": "2026-07-06",
       "audience": 19,
       "engagement": 22,
@@ -629,6 +622,13 @@
       "engagement": 5,
       "email": 165,
       "reach": 36045
+    },
+    {
+      "date": "2026-12-10",
+      "audience": 593,
+      "engagement": 5,
+      "email": 165,
+      "reach": 36017
     }
   ]
 }

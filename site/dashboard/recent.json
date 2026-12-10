@@ -1,59 +1,17 @@
 {
-  "updated": "2026-12-09T14:54",
+  "updated": "2026-12-10T03:28",
   "posts": [
     {
-      "ts": "2026-12-09T14:51:37",
-      "channel": "facebook",
-      "item": "card-rev-plumb",
-      "url": null
-    },
-    {
-      "ts": "2026-12-09T14:51:33",
-      "channel": "ig",
-      "item": "carousel-leadsites",
-      "url": null
-    },
-    {
-      "ts": "2026-12-09T14:50:44",
+      "ts": "2026-12-10T03:26:16",
       "channel": "mastodon",
-      "item": "carousel-leadsites",
-      "url": null
+      "item": "is-an-ai-chatbot-worth-it-on-your-website",
+      "url": "https://mastodon.social/@bookedjob/117761296089802735"
     },
     {
-      "ts": "2026-12-09T14:50:32",
-      "channel": "tumblr",
-      "item": "bj-trade",
-      "url": null
-    },
-    {
-      "ts": "2026-12-09T14:50:29",
-      "channel": "bluesky",
-      "item": "bj-angi",
-      "url": null
-    },
-    {
-      "ts": "2026-12-09T14:50:27",
-      "channel": "linkedin",
-      "item": "pod-ep03-trap",
-      "url": null
-    },
-    {
-      "ts": "2026-12-09T14:50:26",
-      "channel": "tiktok",
-      "item": "pod-ep03-lie",
-      "url": null
-    },
-    {
-      "ts": "2026-12-09T14:50:24",
-      "channel": "ig",
-      "item": "bj-rev-hvac",
-      "url": null
-    },
-    {
-      "ts": "2026-12-09T14:49:49",
-      "channel": "facebook",
-      "item": "bj-wordpress",
-      "url": null
+      "ts": "2026-12-10T03:26:14",
+      "channel": "telegraph",
+      "item": "is-an-ai-chatbot-worth-it-on-your-website",
+      "url": "https://telegra.ph/Is-a-Website-AI-Chatbot-Worth-"
     }
   ]
 }

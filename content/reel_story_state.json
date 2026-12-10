@@ -1,18 +1,19 @@
 {
   "done": [
-    "money-leaks",
     "money-leaks-torque",
-    "first-to-answer",
-    "quick-favor",
-    "eight-automations",
-    "is-angi-worth-it",
-    "519-reviews",
-    "refund-monday",
-    "missed-call",
-    "chargeback-trap",
-    "pod-ep03-verdict",
+    "money-leaks",
     "last-guy",
+    "eight-automations",
+    "missed-call",
     "low-bid",
-    "bj-first10k"
+    "first-to-answer",
+    "519-reviews",
+    "pod-ep03-verdict",
+    "bj-first10k",
+    "rented-pipeline",
+    "chargeback-trap",
+    "refund-monday",
+    "quick-favor",
+    "is-angi-worth-it"
   ]
 }

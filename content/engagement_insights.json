@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-09T14:37",
+  "generated": "2026-12-10T03:24",
   "min_views_for_rank": 20,
   "channels": {
     "FB Reels": {
       "posts": 25,
-      "views": 4808,
+      "views": 4545,
       "engagements": 5,
-      "er": 0.1
+      "er": 0.11
     },
     "YT Shorts": {
       "posts": 25,
@@ -16,9 +16,9 @@
     },
     "TikTok": {
       "posts": 1,
-      "views": 26,
+      "views": 23,
       "engagements": 3,
-      "er": 11.54
+      "er": 13.04
     }
   },
   "post_count": 51,
@@ -123,18 +123,6 @@
   "bottom": [
     {
       "channel": "FB Reels",
-      "id": "1459453002358778",
-      "caption": "The ONE time Angi actually makes sense \u2014 the full breakdown's on the pod. Free playbook: https://booked-job.com \ud83d\udc47\n\n\ud83d\udd27 Follow Booked Job. Get ",
-      "views": 267,
-      "reactions": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagements": 0,
-      "er": 0.0,
-      "date": "2026-11-21"
-    },
-    {
-      "channel": "FB Reels",
       "id": "1665291031705665",
       "caption": "The $7.2M FTC fine on Angi's leads \u2014 the full breakdown's on the pod. Free playbook: https://booked-job.com \ud83d\udc47\n\n\u2795 Follow Booked Job for the r",
       "views": 328,
@@ -216,6 +204,18 @@
       "engagements": 0,
       "er": 0.0,
       "date": "2026-11-26"
+    },
+    {
+      "channel": "FB Reels",
+      "id": "1795032361791268",
+      "caption": "A booked job from Angi runs you $542. The same job from a Google ad? $168. Stop renting your business from a website.\n\n\ud83d\udc47 Worst you've paid a",
+      "views": 212,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagements": 0,
+      "er": 0.0,
+      "date": "2026-11-27"
     }
   ],
   "note": "ER = (reactions+comments+shares)/views, %. 'top' = hooks that earned a reaction when seen; feed these patterns into new posts. Everything near 0 = reach without resonance (content problem)."

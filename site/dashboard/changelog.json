@@ -1,6 +1,30 @@
 {
   "entries": [
     {
+      "ts": "2026-12-10T03:26",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Posted to Mastodon: Is a Website AI Chatbot Worth It? Mostly No for Shops"
+    },
+    {
+      "ts": "2026-12-10T03:26",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Posted engagement to Bluesky: biz slow season"
+    },
+    {
+      "ts": "2026-12-10T03:26",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Syndicated to Telegraph: Is a Website AI Chatbot Worth It? Mostly No for Shops"
+    },
+    {
+      "ts": "2026-12-10T03:26",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Syndicated to Blogger (backlink): Is a Website AI Chatbot Worth It? Mostly No for Shops"
+    },
+    {
       "ts": "2026-12-09T14:50",
       "kind": "site",
       "icon": "🌐",
@@ -1175,30 +1199,6 @@
       "kind": "site",
       "icon": "🌐",
       "text": "Posted engagement to Bluesky: tools loyalty"
-    },
-    {
-      "ts": "2026-11-05T09:34",
-      "kind": "site",
-      "icon": "🌐",
-      "text": "Queued engagement to LinkedIn: humor 10mm"
-    },
-    {
-      "ts": "2026-11-05T09:34",
-      "kind": "site",
-      "icon": "🌐",
-      "text": "Queued engagement to LinkedIn: homeowner cash"
-    },
-    {
-      "ts": "2026-11-05T09:34",
-      "kind": "site",
-      "icon": "🌐",
-      "text": "Queued engagement to LinkedIn: homeowner neighbor"
-    },
-    {
-      "ts": "2026-11-05T09:34",
-      "kind": "site",
-      "icon": "🌐",
-      "text": "Posted engagement to Bluesky: humor monday"
     }
   ]
 }
