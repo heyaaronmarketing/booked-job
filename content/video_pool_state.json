@@ -34,11 +34,12 @@
       "bj-ai",
       "bj-scam",
       "bj-rev-hvac",
-      "bj-rev-plumb"
+      "bj-rev-plumb",
+      "bj-rev-roof"
     ],
-    "last_iso": "2026-12-10T21:18:34",
+    "last_iso": "2026-12-11T14:54:29",
     "day": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "count": 1
     }
   },
@@ -50,11 +51,12 @@
       "pod-ep03-channels",
       "pod-ep03-trap",
       "pod-ep03-lie",
-      "pod-ep02-system"
+      "pod-ep02-system",
+      "pod-ep02-fake"
     ],
-    "last_iso": "2026-12-10T21:18:34",
+    "last_iso": "2026-12-11T14:54:29",
     "day": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "count": 1
     }
   },
@@ -65,11 +67,12 @@
       "pod-ep03-exclusive",
       "pod-ep03-channels",
       "pod-ep03-trap",
-      "pod-ep03-lie"
+      "pod-ep03-lie",
+      "pod-ep02-system"
     ],
-    "last_iso": "2026-12-10T21:18:34",
+    "last_iso": "2026-12-11T14:54:29",
     "day": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "count": 1
     }
   },
@@ -114,11 +117,12 @@
       "bj-rev-paint",
       "bj-cheapbid",
       "bj-wordpress",
-      "bj-first10k"
+      "bj-first10k",
+      "bj-yelp"
     ],
-    "last_iso": "2026-12-10T21:18:34",
+    "last_iso": "2026-12-11T14:54:29",
     "day": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "count": 1
     }
   },
@@ -153,11 +157,12 @@
       "pod-ep01-wrongnum",
       "pod-ep01-shared",
       "bj-angi",
-      "bj-reviews"
+      "bj-reviews",
+      "bj-trade"
     ],
-    "last_iso": "2026-12-10T21:18:34",
+    "last_iso": "2026-12-11T14:54:29",
     "day": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "count": 1
     }
   },
@@ -201,11 +206,12 @@
       "bj-angi",
       "bj-reviews",
       "bj-trade",
-      "bj-slow"
+      "bj-slow",
+      "bj-cpbj"
     ],
-    "last_iso": "2026-12-10T21:18:34",
+    "last_iso": "2026-12-11T14:54:29",
     "day": {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "count": 1
     }
   }

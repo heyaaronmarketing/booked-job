@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "daily": [
     {
       "id": "fb-share",
@@ -55,13 +55,22 @@
       "id": "bluesky-q0",
       "platform": "Bluesky",
       "emoji": "🦋",
+      "task": "Reply to @stylelib.org: “Fixnow – A Perfect Plumbing WordPress Theme   https://stylelib.org/?p=205476   #gas #handy…”",
+      "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
+      "link": "https://bsky.app/profile/stylelib.org/post/3n4bldxfxhw2n",
+      "est": "2 min"
+    },
+    {
+      "id": "bluesky-q1",
+      "platform": "Bluesky",
+      "emoji": "🦋",
       "task": "Reply to @klyp.co.uk: “Congratulations on Medium Business of the Year. With building, roofing and plumbing all ru…”",
       "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
       "link": "https://bsky.app/profile/klyp.co.uk/post/3n47ibeiay22r",
       "est": "2 min"
     },
     {
-      "id": "bluesky-q1",
+      "id": "bluesky-q2",
       "platform": "Bluesky",
       "emoji": "🦋",
       "task": "Reply to @lanehouseroofing.bsky.social: “Read the full article: https://lanehouseroofingandexteriors.com/factors-impact-roof-instal…”",
@@ -70,7 +79,7 @@
       "est": "2 min"
     },
     {
-      "id": "bluesky-q2",
+      "id": "bluesky-q3",
       "platform": "Bluesky",
       "emoji": "🦋",
       "task": "Reply to @mumairii810.bsky.social: “Most case studies show a hockey stick. Mine does not. A home service business I work with …”",
@@ -79,21 +88,12 @@
       "est": "2 min"
     },
     {
-      "id": "bluesky-q3",
+      "id": "bluesky-q4",
       "platform": "Bluesky",
       "emoji": "🦋",
       "task": "Reply to @lahoff.bsky.social: “Appreciate this article noting  1-lack of privacy safeguards in chatbot health products,  …”",
       "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
       "link": "https://bsky.app/profile/lahoff.bsky.social/post/3n4743hiscs2f",
-      "est": "2 min"
-    },
-    {
-      "id": "bluesky-q4",
-      "platform": "Bluesky",
-      "emoji": "🦋",
-      "task": "Reply to @natlantastar.bsky.social: “A Sandy Springs HVAC company builds its business one referral at a time  Dana Marek someti…”",
-      "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
-      "link": "https://bsky.app/profile/natlantastar.bsky.social/post/3mxra5dbutq2a",
       "est": "2 min"
     },
     {

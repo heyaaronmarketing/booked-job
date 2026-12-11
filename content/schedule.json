@@ -543,7 +543,8 @@
       "slug": "when-to-upgrade-from-a-spreadsheet",
       "series": "The Software Desk",
       "go_live": "2026-12-11",
-      "status": "pending"
+      "status": "live",
+      "published": "2026-12-11"
     },
     {
       "slug": "ask-for-reviews-before-the-year-ends",

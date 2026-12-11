@@ -2,6 +2,14 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@reluctantranger.bsky.social**: Our new (green) home has no gas. My general contractor just couldn't wrap his head around this decision. "But, what about BACK UP???" So many people just don't get it.
+  → https://bsky.app/profile/reluctantranger.bsky.social/post/3n4fj3wpimc2f
+
+- **@blanco.report**: Blanco utility transition draws $100,000 from general fund, draft minutes say
+
+https://blanco.report/news/blanco-utility-transition-general-fund-transfer-2026?utm_source=bluesky&utm_medium=social&utm_
+  → https://bsky.app/profile/blanco.report/post/3n4frjcwtrcwk
+
 - **@stylelib.org**: Fixnow – A Perfect Plumbing WordPress Theme
 
  https://stylelib.org/?p=205476 
@@ -185,12 +193,3 @@ Because business was very light
 
 Free 2-minute check: https://mabido.com/vis
   → https://bsky.app/profile/mabido.bsky.social/post/3n3owdcmka427
-
-- **@glossreply.bsky.social**: "For estimates call the office Mon-Fri 8 to 4." That's this made-up roofer's old page. No request form.
-Rebuilt: a free roof inspection form on the first screen.
-We'll mock up yours free first:
-glossr
-  → https://bsky.app/profile/glossreply.bsky.social/post/3n3ucswesvk2a
-
-- **@kellyanchovies.com**: He also said a general contractor license is “a license to steal,” if anyone out there is looking for an easy path to becoming a business genius
-  → https://bsky.app/profile/kellyanchovies.com/post/3n3sqlqgkas2l

@@ -1,25 +1,11 @@
 {
   "mastodon": {
     "posted": [
-      "card-cpbj",
-      "card-angi",
-      "card-reviews",
-      "card-rev-plumb",
-      "card-rev-roof",
-      "card-rev-elec",
-      "card-rev-paint",
-      "card-speed",
-      "card-ftc",
-      "card-stars",
-      "card-ai",
-      "card-anon98",
-      "card-missedcall",
-      "card-trade",
-      "carousel-leadsites"
+      "card-cpbj"
     ],
-    "last_iso": "2026-12-09T14:50:33",
+    "last_iso": "2026-12-11T14:56:13",
     "day": {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "count": 1
     }
   },
@@ -27,9 +13,9 @@
     "posted": [
       "carousel-leadsites"
     ],
-    "last_iso": "2026-12-09T14:50:33",
+    "last_iso": "2026-12-11T14:56:13",
     "day": {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "count": 1
     }
   },
@@ -38,11 +24,12 @@
       "card-cpbj",
       "card-angi",
       "card-reviews",
-      "card-rev-plumb"
+      "card-rev-plumb",
+      "card-rev-roof"
     ],
-    "last_iso": "2026-12-09T14:50:33",
+    "last_iso": "2026-12-11T14:56:13",
     "day": {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "count": 1
     }
   }
