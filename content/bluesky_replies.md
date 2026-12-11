@@ -2,6 +2,13 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@stylelib.org**: Fixnow – A Perfect Plumbing WordPress Theme
+
+ https://stylelib.org/?p=205476 
+
+#gas #handyman #painter #plumbing #remodeling #renovation #roofing #themeforest #wordpress #business #plumber #corporate 
+  → https://bsky.app/profile/stylelib.org/post/3n4bldxfxhw2n
+
 - **@klyp.co.uk**: Congratulations on Medium Business of the Year. With building, roofing and plumbing all running, how do you keep up with the calls coming in?
   → https://bsky.app/profile/klyp.co.uk/post/3n47ibeiay22r
 
@@ -187,12 +194,3 @@ glossr
 
 - **@kellyanchovies.com**: He also said a general contractor license is “a license to steal,” if anyone out there is looking for an easy path to becoming a business genius
   → https://bsky.app/profile/kellyanchovies.com/post/3n3sqlqgkas2l
-
-- **@settar-jp.bsky.social**: リフォーム検討者の約3割が「施工品質」や「工事後の対応」に不安を感じています。ビフォーアフターの映像に加えて、施工中の工程や担当者の説明を加えることで、その不確実性を減らし、納得感のある会社選びを支援できるかもしれません。
-
-記事で詳細を見る
-
-#SETTAR
-
-https://settar.jp/renovation-contractor-short-video-marketing-2026/?
-  → https://bsky.app/profile/settar-jp.bsky.social/post/3n3iavekhle6a

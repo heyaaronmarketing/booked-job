@@ -1,17 +1,41 @@
 {
-  "updated": "2026-12-10T03:28",
+  "updated": "2026-12-10T21:22",
   "posts": [
     {
-      "ts": "2026-12-10T03:26:16",
-      "channel": "mastodon",
-      "item": "is-an-ai-chatbot-worth-it-on-your-website",
-      "url": "https://mastodon.social/@bookedjob/117761296089802735"
+      "ts": "2026-12-10T21:19:34",
+      "channel": "tumblr",
+      "item": "bj-slow",
+      "url": null
     },
     {
-      "ts": "2026-12-10T03:26:14",
-      "channel": "telegraph",
-      "item": "is-an-ai-chatbot-worth-it-on-your-website",
-      "url": "https://telegra.ph/Is-a-Website-AI-Chatbot-Worth-"
+      "ts": "2026-12-10T21:19:31",
+      "channel": "bluesky",
+      "item": "bj-reviews",
+      "url": null
+    },
+    {
+      "ts": "2026-12-10T21:19:27",
+      "channel": "tiktok",
+      "item": "pod-ep02-system",
+      "url": null
+    },
+    {
+      "ts": "2026-12-10T21:19:27",
+      "channel": "linkedin",
+      "item": "pod-ep03-lie",
+      "url": null
+    },
+    {
+      "ts": "2026-12-10T21:19:26",
+      "channel": "ig",
+      "item": "bj-rev-plumb",
+      "url": null
+    },
+    {
+      "ts": "2026-12-10T21:18:51",
+      "channel": "facebook",
+      "item": "bj-first10k",
+      "url": null
     }
   ]
 }
