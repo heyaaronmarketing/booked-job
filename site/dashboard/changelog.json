@@ -1,6 +1,30 @@
 {
   "entries": [
     {
+      "ts": "2026-12-12T05:00",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Posted to Mastodon: When to Upgrade From a Spreadsheet to Real Software"
+    },
+    {
+      "ts": "2026-12-12T05:00",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Posted engagement to Bluesky: biz deposit"
+    },
+    {
+      "ts": "2026-12-12T05:00",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Syndicated to Telegraph: When to Upgrade From a Spreadsheet to Real Software"
+    },
+    {
+      "ts": "2026-12-12T05:00",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Syndicated to Blogger (backlink): When to Upgrade From a Spreadsheet to Real Software"
+    },
+    {
       "ts": "2026-12-11T14:56",
       "kind": "site",
       "icon": "🌐",
@@ -1175,30 +1199,6 @@
       "kind": "site",
       "icon": "🌐",
       "text": "Posted engagement to Bluesky: tools lost tape"
-    },
-    {
-      "ts": "2026-11-05T16:08",
-      "kind": "engage",
-      "icon": "💬",
-      "text": "📧 Outreach reply from msprvs1=207699Oqn15na=bounces-385551-1@sparkpostmail1.com: MobileBangs is in your phone contacts"
-    },
-    {
-      "ts": "2026-11-05T16:08",
-      "kind": "site",
-      "icon": "🌐",
-      "text": "Queued engagement to LinkedIn: humor clean shirt"
-    },
-    {
-      "ts": "2026-11-05T16:08",
-      "kind": "site",
-      "icon": "🌐",
-      "text": "Queued engagement to LinkedIn: humor one more"
-    },
-    {
-      "ts": "2026-11-05T16:08",
-      "kind": "site",
-      "icon": "🌐",
-      "text": "Queued engagement to LinkedIn: humor quick job"
     }
   ]
 }

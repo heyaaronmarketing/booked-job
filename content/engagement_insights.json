@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-11T14:43",
+  "generated": "2026-12-12T04:59",
   "min_views_for_rank": 20,
   "channels": {
     "FB Reels": {
       "posts": 25,
-      "views": 4479,
-      "engagements": 5,
-      "er": 0.11
+      "views": 4464,
+      "engagements": 4,
+      "er": 0.09
     },
     "YT Shorts": {
       "posts": 25,
@@ -16,9 +16,9 @@
     },
     "TikTok": {
       "posts": 1,
-      "views": 16,
+      "views": 17,
       "engagements": 3,
-      "er": 18.75
+      "er": 17.65
     }
   },
   "post_count": 51,
@@ -109,15 +109,15 @@
     },
     {
       "channel": "FB Reels",
-      "id": "2589460314908457",
-      "caption": "Why Angi refunds 15-22% of your leads \u2014 the full breakdown's on the pod. Free playbook: https://booked-job.com \ud83d\udc47\n\n\ud83d\udd27 Follow Booked Job. Get f",
-      "views": 256,
-      "reactions": 1,
+      "id": "1884141869195764",
+      "caption": "For most trades, no. Pay-to-play, free leads dry up, reviews get hidden if you don't advertise. Put that energy into Google.\n\n\ud83d\udc47 Yelp: worth ",
+      "views": 239,
+      "reactions": 0,
       "comments": 0,
       "shares": 0,
-      "engagements": 1,
-      "er": 0.39,
-      "date": "2026-11-23"
+      "engagements": 0,
+      "er": 0.0,
+      "date": "2026-12-11"
     }
   ],
   "bottom": [

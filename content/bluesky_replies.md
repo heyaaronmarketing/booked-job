@@ -2,6 +2,22 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@crawlnine.bsky.social**: Try using your business website without a mouse.
+
+- Can you navigate it?
+- Find a service?
+- Submit an enquiry?
+
+Four simple accessibility checks that reveal problems a performance score might miss.
+#
+  → https://bsky.app/profile/crawlnine.bsky.social/post/3n4dhjlxhhi2j
+
+- **@extremecdnliberal.bsky.social**: Former spy chiefs warn #Carney to tread carefully with new FOREIGN SPY SERVICE
+Yeah, because the rest of the world isn’t used to Canada being in the know …
+
+Anyone who’s insecure about this has someth
+  → https://bsky.app/profile/extremecdnliberal.bsky.social/post/3n4hbitl4wk2p
+
 - **@reluctantranger.bsky.social**: Our new (green) home has no gas. My general contractor just couldn't wrap his head around this decision. "But, what about BACK UP???" So many people just don't get it.
   → https://bsky.app/profile/reluctantranger.bsky.social/post/3n4fj3wpimc2f
 
@@ -184,12 +200,3 @@ You know, a lot of times an owner tells me, “We already had somebody set that 
 
 - **@rutherfordsource.bsky.social**: Retrofitting Older Commercial HVAC Systems: What's the ROI on Aging Equipment Upgrades?- https://rutherfordsource.com/retrofitting-older-commercial-hvac-systems-whats-the-roi-on-aging-equipment-upgrad
   → https://bsky.app/profile/rutherfordsource.bsky.social/post/3n2t32mvobn2e
-
-- **@lepslair.com**: Why did the electrician close early on Mondays?
-Because business was very light
-  → https://bsky.app/profile/lepslair.com/post/3n3ufn7iirp26
-
-- **@mabido.bsky.social**: 23,690 roofing contractors with employees in the US (Census, 2021). 45% of US consumers use AI tools for local business recommendations (BrightLocal 2026).
-
-Free 2-minute check: https://mabido.com/vis
-  → https://bsky.app/profile/mabido.bsky.social/post/3n3owdcmka427

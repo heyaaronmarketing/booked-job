@@ -1,59 +1,17 @@
 {
-  "updated": "2026-12-11T14:59",
+  "updated": "2026-12-12T05:03",
   "posts": [
     {
-      "ts": "2026-12-11T14:57:01",
-      "channel": "facebook",
-      "item": "card-rev-roof",
-      "url": null
-    },
-    {
-      "ts": "2026-12-11T14:56:58",
-      "channel": "ig",
-      "item": "carousel-leadsites",
-      "url": null
-    },
-    {
-      "ts": "2026-12-11T14:56:15",
+      "ts": "2026-12-12T05:00:45",
       "channel": "mastodon",
-      "item": "card-cpbj",
-      "url": null
+      "item": "when-to-upgrade-from-a-spreadsheet",
+      "url": "https://mastodon.social/@bookedjob/117772992151743753"
     },
     {
-      "ts": "2026-12-11T14:56:12",
-      "channel": "tumblr",
-      "item": "bj-cpbj",
-      "url": null
-    },
-    {
-      "ts": "2026-12-11T14:56:09",
-      "channel": "bluesky",
-      "item": "bj-trade",
-      "url": null
-    },
-    {
-      "ts": "2026-12-11T14:56:06",
-      "channel": "linkedin",
-      "item": "pod-ep02-system",
-      "url": null
-    },
-    {
-      "ts": "2026-12-11T14:56:05",
-      "channel": "tiktok",
-      "item": "pod-ep02-fake",
-      "url": null
-    },
-    {
-      "ts": "2026-12-11T14:56:03",
-      "channel": "ig",
-      "item": "bj-rev-roof",
-      "url": null
-    },
-    {
-      "ts": "2026-12-11T14:54:51",
-      "channel": "facebook",
-      "item": "bj-yelp",
-      "url": null
+      "ts": "2026-12-12T05:00:41",
+      "channel": "telegraph",
+      "item": "when-to-upgrade-from-a-spreadsheet",
+      "url": "https://telegra.ph/When-to-Upgrade-From-a-Spreadsheet-to"
     }
   ]
 }
