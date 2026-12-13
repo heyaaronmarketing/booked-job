@@ -35,11 +35,12 @@
       "bj-scam",
       "bj-rev-hvac",
       "bj-rev-plumb",
-      "bj-rev-roof"
+      "bj-rev-roof",
+      "bj-rev-elec"
     ],
-    "last_iso": "2026-12-11T14:54:29",
+    "last_iso": "2026-12-12T20:46:27",
     "day": {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "count": 1
     }
   },
@@ -52,11 +53,12 @@
       "pod-ep03-trap",
       "pod-ep03-lie",
       "pod-ep02-system",
-      "pod-ep02-fake"
+      "pod-ep02-fake",
+      "pod-ep02-onetap"
     ],
-    "last_iso": "2026-12-11T14:54:29",
+    "last_iso": "2026-12-12T20:46:27",
     "day": {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "count": 1
     }
   },
@@ -68,11 +70,12 @@
       "pod-ep03-channels",
       "pod-ep03-trap",
       "pod-ep03-lie",
-      "pod-ep02-system"
+      "pod-ep02-system",
+      "pod-ep02-fake"
     ],
-    "last_iso": "2026-12-11T14:54:29",
+    "last_iso": "2026-12-12T20:46:27",
     "day": {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "count": 1
     }
   },
@@ -118,11 +121,12 @@
       "bj-cheapbid",
       "bj-wordpress",
       "bj-first10k",
-      "bj-yelp"
+      "bj-yelp",
+      "bj-anon98"
     ],
-    "last_iso": "2026-12-11T14:54:29",
+    "last_iso": "2026-12-12T20:46:27",
     "day": {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "count": 1
     }
   },
@@ -158,11 +162,12 @@
       "pod-ep01-shared",
       "bj-angi",
       "bj-reviews",
-      "bj-trade"
+      "bj-trade",
+      "bj-slow"
     ],
-    "last_iso": "2026-12-11T14:54:29",
+    "last_iso": "2026-12-12T20:46:27",
     "day": {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "count": 1
     }
   },
@@ -207,11 +212,12 @@
       "bj-reviews",
       "bj-trade",
       "bj-slow",
-      "bj-cpbj"
+      "bj-cpbj",
+      "bj-speed"
     ],
-    "last_iso": "2026-12-11T14:54:29",
+    "last_iso": "2026-12-12T20:46:27",
     "day": {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "count": 1
     }
   }

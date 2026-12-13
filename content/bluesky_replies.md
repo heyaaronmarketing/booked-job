@@ -2,6 +2,19 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@johnmccrory.bsky.social**: Perhaps it's generational, but ever since I graduated from college in the early 90s I've had almost as many years working as a PTer or contractor (15) as I have as an employee (18). I work in marketin
+  → https://bsky.app/profile/johnmccrory.bsky.social/post/3n3uyh2poct25
+
+- **@stocktitan.net**: #IINN #QTEX QTREX Enters Japan Quantum Market Through Commercial Collaboration with AmTechs Corporation
+
+https://www.stocktitan.net/news/IINN/qtrex-enters-japan-quantum-market-through-commercial-colla
+  → https://bsky.app/profile/stocktitan.net/post/3n4ahv4gvys2l
+
+- **@socksthewolf.com**: Dawg, I don’t think external contractors were involved. I think marketing generated the image entirely.
+
+Take a few seconds and think, why would a contractor would break a contract over this? Why does
+  → https://bsky.app/profile/socksthewolf.com/post/3n4g6nzv4ic22
+
 - **@crawlnine.bsky.social**: Try using your business website without a mouse.
 
 - Can you navigate it?
@@ -189,14 +202,3 @@ A
 
 - **@dicksonsource.bsky.social**: Retrofitting Older Commercial HVAC Systems: What's the ROI on Aging Equipment Upgrades? - https://dicksoncountysource.com/retrofitting-older-commercial-hvac-systems-whats-the-roi-on-aging-equipment-up
   → https://bsky.app/profile/dicksonsource.bsky.social/post/3mv6cxwxb3b2o
-
-- **@wilsoncountysource.bsky.social**: Retrofitting Older Commercial HVAC Systems: What's the ROI on Aging Equipment Upgrades? - https://wilsoncountysource.com/retrofitting-older-commercial-hvac-systems-whats-the-roi-on-aging-equipment-upg
-  → https://bsky.app/profile/wilsoncountysource.bsky.social/post/3mv6d2vhchs2b
-
-- **@handle.invalid**: If you own an HVAC, plumbing, or electrical company, when did you last check your Google Business Profile yourself?
-
-You know, a lot of times an owner tells me, “We already had somebody set that up.” 
-  → https://bsky.app/profile/handle.invalid/post/3mx7ssrdqs52g
-
-- **@rutherfordsource.bsky.social**: Retrofitting Older Commercial HVAC Systems: What's the ROI on Aging Equipment Upgrades?- https://rutherfordsource.com/retrofitting-older-commercial-hvac-systems-whats-the-roi-on-aging-equipment-upgrad
-  → https://bsky.app/profile/rutherfordsource.bsky.social/post/3n2t32mvobn2e

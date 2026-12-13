@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T10:59:24Z",
+  "updated": "2026-12-13T02:45:16Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -78,28 +78,28 @@
     "tags": [
       {
         "tag": "#homeimprovement",
-        "uses": 21,
+        "uses": 23,
         "link": "https://mastodon.social/tags/homeimprovement"
       },
       {
-        "tag": "#plumbing",
-        "uses": 10,
-        "link": "https://mastodon.social/tags/plumbing"
-      },
-      {
         "tag": "#hvac",
-        "uses": 9,
+        "uses": 10,
         "link": "https://mastodon.social/tags/hvac"
       },
       {
-        "tag": "#hvacr",
-        "uses": 6,
-        "link": "https://mastodon.social/tags/hvacr"
+        "tag": "#plumbing",
+        "uses": 9,
+        "link": "https://mastodon.social/tags/plumbing"
       },
       {
         "tag": "#contractors",
         "uses": 6,
         "link": "https://mastodon.social/tags/contractors"
+      },
+      {
+        "tag": "#hvacr",
+        "uses": 5,
+        "link": "https://mastodon.social/tags/hvacr"
       },
       {
         "tag": "#PlumbingJonesboroAR",
@@ -108,18 +108,13 @@
       },
       {
         "tag": "#roofing",
-        "uses": 5,
+        "uses": 4,
         "link": "https://mastodon.social/tags/roofing"
       },
       {
         "tag": "#contractor",
         "uses": 1,
         "link": "https://mastodon.social/tags/contractor"
-      },
-      {
-        "tag": "#handyman",
-        "uses": 1,
-        "link": "https://mastodon.social/tags/handyman"
       },
       {
         "tag": "#smallbusinessowners",
@@ -135,12 +130,17 @@
         "tag": "#hvacrepairs",
         "uses": 0,
         "link": "https://mastodon.social/tags/hvacrepairs"
+      },
+      {
+        "tag": "#hvacousticperforatedacoustics",
+        "uses": 0,
+        "link": "https://mastodon.social/tags/hvacousticperforatedacoustics"
       }
     ],
     "accounts": [
       {
         "handle": "@BusinessInsider@flipboard.com",
-        "followers": 470835,
+        "followers": 470836,
         "link": "https://flipboard.com/@BusinessInsider"
       },
       {
@@ -155,7 +155,7 @@
       },
       {
         "handle": "@homeassistant@fosstodon.org",
-        "followers": 23917,
+        "followers": 23932,
         "link": "https://fosstodon.org/@homeassistant"
       },
       {
@@ -194,7 +194,7 @@
     {
       "handle": "@handymanken.bsky.social",
       "display": "Ken",
-      "followers": 10872,
+      "followers": 10874,
       "desc": "A handyman, problem solver, husband, father, grandfather, American, democrat, disappointed person",
       "link": "https://bsky.app/profile/handymanken.bsky.social"
     },
@@ -208,7 +208,7 @@
     {
       "handle": "@hndymn.bsky.social",
       "display": "HandymanNick",
-      "followers": 4437,
+      "followers": 4435,
       "desc": "Married pig faggot growing its hole, spreading some love and ffinding its tribe| 18+ | FF | piss | cum | big toys | big ",
       "link": "https://bsky.app/profile/hndymn.bsky.social"
     },
@@ -229,14 +229,14 @@
     {
       "handle": "@cocksroade.bsky.social",
       "display": "Handyman",
-      "followers": 1913,
+      "followers": 1914,
       "desc": "In Palm Springs  February -March ish Hit me up  if you need a handyman work in the future.    Also  started Loveseat . A",
       "link": "https://bsky.app/profile/cocksroade.bsky.social"
     },
     {
       "handle": "@hvac66.bsky.social",
       "display": "William🇨🇦",
-      "followers": 1628,
+      "followers": 1629,
       "desc": "🇨🇦 🍁Windsor Ontario. Worn out service tech. Proud grandpa and lucky husband. Liberal. Manager. Teacher. Vaxed to the max",
       "link": "https://bsky.app/profile/hvac66.bsky.social"
     },
