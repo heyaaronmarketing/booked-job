@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "ts": "2026-12-13T11:38",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Posted engagement to Bluesky: pricing scope creep"
+    },
+    {
       "ts": "2026-12-12T20:47",
       "kind": "site",
       "icon": "🌐",
@@ -1193,12 +1199,6 @@
       "kind": "site",
       "icon": "🌐",
       "text": "Queued engagement to LinkedIn: humor friday"
-    },
-    {
-      "ts": "2026-11-06T04:44",
-      "kind": "site",
-      "icon": "🌐",
-      "text": "Posted engagement to Bluesky: guy safety"
     }
   ]
 }

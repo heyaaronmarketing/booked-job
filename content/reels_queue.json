@@ -7,17 +7,17 @@
       "video": "site/reels/af-ai-quote.mp4"
     },
     {
+      "id": "pod-clip-onestar",
+      "hook": "The one-star that started a podcast",
+      "description": "Why the guy with 140 reviews beats you even when he's worse — and what to do about it. New episode free/podcast. 🎧 #contractor #reviews #trades @PlayMorePods #PodcastsOnAmazonMusic",
+      "video": "content/podcast/clips/clip3-onestar.mp4"
+    },
+    {
       "id": "speed-to-lead",
       "hook": "Five minutes or you lose the lead",
       "script": "Here's a number that'll sting. A lead you call back in five minutes is twenty times more likely to book than one you call back in thirty. Twenty times. That lead filled out three forms. Whoever calls first, wins. The other guys are letting leads sit in an inbox till lunch. Beat them on speed and you don't have to beat them on price. Call back fast. Follow Booked Job.",
       "description": "Call a lead back in 5 minutes vs 30 and you're 20x more likely to book it. Speed beats price. #contractor #trades #leads",
       "video": "site/reels/speed-to-lead.mp4"
-    },
-    {
-      "id": "pod-clip-onestar",
-      "hook": "The one-star that started a podcast",
-      "description": "Why the guy with 140 reviews beats you even when he's worse — and what to do about it. New episode free/podcast. 🎧 #contractor #reviews #trades @PlayMorePods #PodcastsOnAmazonMusic",
-      "video": "content/podcast/clips/clip3-onestar.mp4"
     },
     {
       "id": "af-ai-apology",
@@ -82,18 +82,6 @@
       "video": "site/reels/af-ai-spiral.mp4"
     },
     {
-      "id": "first-to-answer",
-      "hook": "78% hire whoever answers first",
-      "script": "Here's a number that should scare you. Seventy eight percent of homeowners hire whoever gets back to them first. Not the best price. Not the best reviews. First. That means the shop beating you might just be faster than you. And if you're buying shared leads, four other trucks got that same name and number at the same second you did. You're not in a bidding war, you're in a footrace. Answer first, and you win jobs you didn't earn on price. Follow Booked Job.",
-      "description": "78% hire whoever responds first. How fast do you actually get back? 👇 #speedtolead #contractor #trades"
-    },
-    {
-      "id": "refund-monday",
-      "hook": "20 minutes on Monday buys back real money",
-      "script": "Twenty minutes every Monday. That's it. Pull up every lead you paid for last week and file a refund on the junk ones. Wrong town, wrong trade, dead phone number, same customer billed twice. That's usually all that qualifies, and there's a clock on it, so waiting till the statement looks weird means it's already gone. Most shops never file a single one. They just complain about the bill. Twenty minutes of paperwork is the difference between a channel that pays and one that quietly doesn't. Follow Booked Job.",
-      "description": "Do you actually file lead refunds, or just eat them? 20 minutes a week is real money. 👇 #contractor #leads #smallbusiness"
-    },
-    {
       "id": "website-converting",
       "hook": "98% leave your site without calling",
       "script": "Here's a brutal number. For every hundred people who land on your website, ninety-eight leave without ever calling. Why? No reviews up top, no click-to-call button, and it takes six seconds to load on a phone. The fix isn't a prettier site. It's a phone number they can tap in one thumb and proof you're not going to rip them off. Make it easy to call you. Follow Booked Job.",
@@ -101,10 +89,22 @@
       "video": "site/reels/website-converting.mp4"
     },
     {
+      "id": "first-to-answer",
+      "hook": "78% hire whoever answers first",
+      "script": "Here's a number that should scare you. Seventy eight percent of homeowners hire whoever gets back to them first. Not the best price. Not the best reviews. First. That means the shop beating you might just be faster than you. And if you're buying shared leads, four other trucks got that same name and number at the same second you did. You're not in a bidding war, you're in a footrace. Answer first, and you win jobs you didn't earn on price. Follow Booked Job.",
+      "description": "78% hire whoever responds first. How fast do you actually get back? 👇 #speedtolead #contractor #trades"
+    },
+    {
       "id": "rip-speed-rip",
       "hook": "78% hire the first",
       "description": "78% of homeowners hire whoever responds first — not the cheapest, not the best. If it rings to voicemail, that job's gone. #speedtolead #contractor #trades",
       "video": "site/reels/rip-speed-rip.mp4"
+    },
+    {
+      "id": "refund-monday",
+      "hook": "20 minutes on Monday buys back real money",
+      "script": "Twenty minutes every Monday. That's it. Pull up every lead you paid for last week and file a refund on the junk ones. Wrong town, wrong trade, dead phone number, same customer billed twice. That's usually all that qualifies, and there's a clock on it, so waiting till the statement looks weird means it's already gone. Most shops never file a single one. They just complain about the bill. Twenty minutes of paperwork is the difference between a channel that pays and one that quietly doesn't. Follow Booked Job.",
+      "description": "Do you actually file lead refunds, or just eat them? 20 minutes a week is real money. 👇 #contractor #leads #smallbusiness"
     },
     {
       "id": "af-ai-loop",
@@ -139,6 +139,20 @@
       "description": "Anybody else build the whole system before getting the first lead? 👇 #contractor #smallbusiness #marketing"
     },
     {
+      "id": "chasing-invoices",
+      "hook": "Three months chasing one invoice",
+      "script": "Three months chasing a customer for a four thousand dollar invoice. Sound familiar? Here's the hard truth. You're not a bank. Every week that invoice sits unpaid, it's a loan you didn't agree to give. Set net terms in writing, take a deposit up front, and don't start the next phase until the last one's paid. The nicest thing you can do for your business is get paid on time. Follow Booked Job.",
+      "description": "At what point is a $4k unpaid invoice worth the lien? Asking for me. 👇 #getpaid #contractor #smallbusiness",
+      "video": "site/reels/chasing-invoices.mp4"
+    },
+    {
+      "id": "show-up",
+      "hook": "The trades don't have a wage problem",
+      "script": "Everybody says the trades have a labor shortage. That's not it. Posted for a helper this week. Three no-shows and one guy who quit because I asked him to sweep. The trades don't have a wage problem. They have a show-up problem. The guys who actually show up, on time, ready to work? They're worth double and they know it. If that's you, you'll never be out of work. Follow Booked Job.",
+      "description": "It's not a labor shortage, it's a follow-through shortage. Who's actually reliable and hiring? Drop your city. 👇 #trades #hiring",
+      "video": "site/reels/show-up.mp4"
+    },
+    {
       "id": "explainer-lesson-01",
       "hook": "Nobody taught you marketing",
       "description": "Marketing 101, Lesson 1: what marketing actually is — the 3-minute version. Full course #contractor #trades #marketing101",
@@ -149,20 +163,6 @@
       "hook": "You're renting the phone",
       "script": "Real talk about lead sites. The day you stop paying, the phone stops ringing. That's not a pipeline, that's rent. And you're paying it on a lead four other guys bought at the same time. Compare that to your Google profile and your reviews. Nobody can deactivate those, nobody resells them, and they don't send you an invoice at the end of the month. Buy leads if the math works today. Just build the thing they can't take away while you do it. Follow Booked Job.",
       "description": "Buying leads is rent. What are you building that they can't shut off? 👇 #contractor #leads #localseo"
-    },
-    {
-      "id": "show-up",
-      "hook": "The trades don't have a wage problem",
-      "script": "Everybody says the trades have a labor shortage. That's not it. Posted for a helper this week. Three no-shows and one guy who quit because I asked him to sweep. The trades don't have a wage problem. They have a show-up problem. The guys who actually show up, on time, ready to work? They're worth double and they know it. If that's you, you'll never be out of work. Follow Booked Job.",
-      "description": "It's not a labor shortage, it's a follow-through shortage. Who's actually reliable and hiring? Drop your city. 👇 #trades #hiring",
-      "video": "site/reels/show-up.mp4"
-    },
-    {
-      "id": "chasing-invoices",
-      "hook": "Three months chasing one invoice",
-      "script": "Three months chasing a customer for a four thousand dollar invoice. Sound familiar? Here's the hard truth. You're not a bank. Every week that invoice sits unpaid, it's a loan you didn't agree to give. Set net terms in writing, take a deposit up front, and don't start the next phase until the last one's paid. The nicest thing you can do for your business is get paid on time. Follow Booked Job.",
-      "description": "At what point is a $4k unpaid invoice worth the lien? Asking for me. 👇 #getpaid #contractor #smallbusiness",
-      "video": "site/reels/chasing-invoices.mp4"
     },
     {
       "id": "one-star",
@@ -179,23 +179,11 @@
       "video": "site/reels/low-bid.mp4"
     },
     {
-      "id": "pod-clip-game",
-      "hook": "Porno or Plumbing?",
-      "description": "The dumbest, funniest game on the trades internet. From our new podcast Get Booked, Not F***ed — full episodes free/podcast. 🎧 #contractor #plumbing #trades @PlayMorePods #PodcastsOnAmazonMusic",
-      "video": "content/podcast/clips/clip2-game.mp4"
-    },
-    {
       "id": "gbp-billboard",
       "hook": "Your Google profile is a billboard you're ignoring",
       "script": "You've got a Google Business Profile you set up once in 2019 and never touched. That's a billboard on the busiest road in town, and you left it blank. Post a job photo every week. Answer every review. Keep your hours right. It's free, it's five minutes, and it's the single biggest thing that decides whether you show up when someone searches your trade near me. Follow Booked Job.",
       "description": "Your Google Business Profile is a free billboard. When did you last post on it? 👇 #localSEO #contractor #trades",
       "video": "site/reels/gbp-billboard.mp4"
-    },
-    {
-      "id": "pod-clip-turd",
-      "hook": "New podcast: Get Booked, Not F***ed",
-      "description": "Two old tradesmen and an idiot apprentice talking real shop marketing. Episode 1 is live — listen free, link/podcast. 🎧 #contractor #trades #podcast @PlayMorePods #PodcastsOnAmazonMusic",
-      "video": "content/podcast/clips/clip1-turd.mp4"
     },
     {
       "id": "repeat-customer",
@@ -223,6 +211,18 @@
       "hook": "HVAC spite ad",
       "description": "Our competitor's radio ad — the one we paid to have made. Get Booked, Not F***ed, free/podcast. 🎧 @PlayMorePods #PodcastsOnAmazonMusic",
       "video": "content/podcast/clips/ad-arctic.mp4"
+    },
+    {
+      "id": "pod-clip-game",
+      "hook": "Porno or Plumbing?",
+      "description": "The dumbest, funniest game on the trades internet. From our new podcast Get Booked, Not F***ed — full episodes free/podcast. 🎧 #contractor #plumbing #trades @PlayMorePods #PodcastsOnAmazonMusic",
+      "video": "content/podcast/clips/clip2-game.mp4"
+    },
+    {
+      "id": "pod-clip-turd",
+      "hook": "New podcast: Get Booked, Not F***ed",
+      "description": "Two old tradesmen and an idiot apprentice talking real shop marketing. Episode 1 is live — listen free, link/podcast. 🎧 #contractor #trades #podcast @PlayMorePods #PodcastsOnAmazonMusic",
+      "video": "content/podcast/clips/clip1-turd.mp4"
     },
     {
       "id": "estimate-noshow",
@@ -266,10 +266,11 @@
       "video": "content/podcast/clips/ad-pauls.mp4"
     },
     {
-      "id": "clip-porno2",
-      "hook": "Porno or Plumbing R2",
-      "description": "The dumbest, funniest game on the trades internet — round 2. Full episodes free/podcast. 🎧 @PlayMorePods #PodcastsOnAmazonMusic",
-      "video": "content/podcast/clips/clip-porno2.mp4"
+      "id": "cash-job",
+      "hook": "\"Cash, and skip the paperwork\"",
+      "script": "Customer wants to do it in cash and skip the paperwork. Sounds like a favor. It's a trap. That paperwork, the contract, the invoice, the permit, that's what protects you when they claim you never did the work, or the inspector comes knocking. No paper means no proof. The five percent you save today is the lawsuit you pay for next year. Always paper the job. Follow Booked Job.",
+      "description": "'Cash and skip the paperwork' protects them, not you. How do you say no without losing the job? 👇 #contractor #getpaid #trades",
+      "video": "site/reels/cash-job.mp4"
     },
     {
       "id": "youtube-expert",
@@ -279,6 +280,19 @@
       "video": "site/reels/youtube-expert.mp4"
     },
     {
+      "id": "warranty-expectations",
+      "hook": "Set the warranty before there's a problem",
+      "script": "Biggest fight you'll ever have with a customer is over what's covered, months after the job's done. Kill it before it starts. When you hand over the invoice, walk them through it. Here's what I warranty, here's what I don't, here's how long. Put it in writing. Two minutes at the end of the job saves you a two-hour argument and a bad review later. Clarity up front is free. Follow Booked Job.",
+      "description": "The warranty fight always happens later. Set expectations in writing at the end of the job. #contractor #trades",
+      "video": "site/reels/warranty-expectations.mp4"
+    },
+    {
+      "id": "clip-porno2",
+      "hook": "Porno or Plumbing R2",
+      "description": "The dumbest, funniest game on the trades internet — round 2. Full episodes free/podcast. 🎧 @PlayMorePods #PodcastsOnAmazonMusic",
+      "video": "content/podcast/clips/clip-porno2.mp4"
+    },
+    {
       "id": "pick-two",
       "hook": "Fast, cheap, or perfect — pick two",
       "script": "Customer wants it fast, cheap, and perfect. Here's the line that resets the whole conversation. You can have any two of those. Fast and cheap won't be perfect. Cheap and perfect won't be fast. Fast and perfect won't be cheap. That's not me being difficult. That's just physics. Pick your two and I'll deliver them. Follow Booked Job.",
@@ -286,25 +300,11 @@
       "video": "site/reels/pick-two.mp4"
     },
     {
-      "id": "cash-job",
-      "hook": "\"Cash, and skip the paperwork\"",
-      "script": "Customer wants to do it in cash and skip the paperwork. Sounds like a favor. It's a trap. That paperwork, the contract, the invoice, the permit, that's what protects you when they claim you never did the work, or the inspector comes knocking. No paper means no proof. The five percent you save today is the lawsuit you pay for next year. Always paper the job. Follow Booked Job.",
-      "description": "'Cash and skip the paperwork' protects them, not you. How do you say no without losing the job? 👇 #contractor #getpaid #trades",
-      "video": "site/reels/cash-job.mp4"
-    },
-    {
       "id": "ten-mm",
       "hook": "The 10mm socket conspiracy",
       "script": "Let's talk about the greatest mystery in the trades. The 10mm socket. You buy a set, and within a week the 10 is gone. Not the 8, not the 12. Always the 10. It's the most-used size and it vanishes like it's got somewhere to be. I'm convinced there's a landfill somewhere made entirely of 10mm sockets. Where do they go? Tell me your theory. Follow Booked Job.",
       "description": "Where do all the 10mm sockets GO? Drop your best theory. 👇 #tools #trades #contractorlife",
       "video": "site/reels/ten-mm.mp4"
-    },
-    {
-      "id": "warranty-expectations",
-      "hook": "Set the warranty before there's a problem",
-      "script": "Biggest fight you'll ever have with a customer is over what's covered, months after the job's done. Kill it before it starts. When you hand over the invoice, walk them through it. Here's what I warranty, here's what I don't, here's how long. Put it in writing. Two minutes at the end of the job saves you a two-hour argument and a bad review later. Clarity up front is free. Follow Booked Job.",
-      "description": "The warranty fight always happens later. Set expectations in writing at the end of the job. #contractor #trades",
-      "video": "site/reels/warranty-expectations.mp4"
     },
     {
       "id": "cheaper",
@@ -328,16 +328,23 @@
       "video": "site/reels/quick-favor.mp4"
     },
     {
-      "id": "clip-speed",
-      "hook": "Answer your phone",
-      "description": "You don't lose jobs on price — you lose them on the phone. New episode 'Answer Your Phone' free/podcast. 🎧 @PlayMorePods #PodcastsOnAmazonMusic",
-      "video": "content/podcast/clips/clip-speed.mp4"
-    },
-    {
       "id": "clip-porno3",
       "hook": "Porno or Plumbing R3",
       "description": "Porno or Plumbing, round 3. You decide — adult film, or real jobsite quote?/podcast 🎧 @PlayMorePods #PodcastsOnAmazonMusic",
       "video": "content/podcast/clips/clip-porno3.mp4"
+    },
+    {
+      "id": "charge-the-drive",
+      "hook": "Windshield time is still time",
+      "script": "You're driving an hour each way to a job and only charging for the wrench time. That's two hours a day you're working for free. Fuel, wear on the truck, the time you can't get back. Build a trip charge or a service-area minimum into your pricing. You're not a delivery service. Windshield time is still time, and time is the only thing you actually sell. Follow Booked Job.",
+      "description": "Driving an hour each way for free? Windshield time is still time. Do you charge for it? 👇 #pricing #contractor #getpaid",
+      "video": "site/reels/charge-the-drive.mp4"
+    },
+    {
+      "id": "clip-speed",
+      "hook": "Answer your phone",
+      "description": "You don't lose jobs on price — you lose them on the phone. New episode 'Answer Your Phone' free/podcast. 🎧 @PlayMorePods #PodcastsOnAmazonMusic",
+      "video": "content/podcast/clips/clip-speed.mp4"
     },
     {
       "id": "financing",
@@ -358,13 +365,6 @@
       "script": "Alright, let's start a fight. Milwaukee or DeWalt. Everybody's got a side and nobody's neutral. Red guys swear the torque is unmatched. Yellow guys say theirs never dies. The truth? They're both miles ahead of whatever was in your hand ten years ago. But you already picked a side in your head, didn't you? Tell me which one and why. Follow Booked Job.",
       "description": "Milwaukee or DeWalt. Pick a side. The comments are a war zone. 👇 #tools #contractor #trades",
       "video": "site/reels/milwaukee-dewalt.mp4"
-    },
-    {
-      "id": "charge-the-drive",
-      "hook": "Windshield time is still time",
-      "script": "You're driving an hour each way to a job and only charging for the wrench time. That's two hours a day you're working for free. Fuel, wear on the truck, the time you can't get back. Build a trip charge or a service-area minimum into your pricing. You're not a delivery service. Windshield time is still time, and time is the only thing you actually sell. Follow Booked Job.",
-      "description": "Driving an hour each way for free? Windshield time is still time. Do you charge for it? 👇 #pricing #contractor #getpaid",
-      "video": "site/reels/charge-the-drive.mp4"
     },
     {
       "id": "deposit",

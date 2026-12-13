@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T20:45",
+  "updated": "2026-12-13T11:25",
   "goals": {
     "label": "Month 2 \u2014 Convert the audience we built",
     "end": "2026-08-27",
@@ -137,7 +137,7 @@
   "instagram": {
     "connected": true,
     "followers": 1,
-    "media": 786
+    "media": 789
   },
   "email": {
     "subscribers": 165
@@ -151,9 +151,9 @@
   "search": {
     "google": {
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 7,
       "ctr": 0,
-      "position": 48.6,
+      "position": 54.7,
       "top_queries": [
         {
           "query": "booked",
@@ -166,12 +166,6 @@
           "clicks": 0,
           "impressions": 1,
           "position": 72
-        },
-        {
-          "query": "jobs near me",
-          "clicks": 0,
-          "impressions": 1,
-          "position": 6
         },
         {
           "query": "thumbtack vs angi",
@@ -189,12 +183,12 @@
       "days": 28
     },
     "cloudflare": {
-      "pageviews_daily": 1135,
-      "pageviews_weekly": 6805,
-      "pageviews_monthly": 9453
+      "pageviews_daily": 1241,
+      "pageviews_weekly": 6754,
+      "pageviews_monthly": 10032
     },
     "total_clicks": 0,
-    "total_impressions": 8,
+    "total_impressions": 7,
     "configured": true
   },
   "buffer": {
@@ -209,7 +203,7 @@
     "tiktok": {
       "name": "bookedjob",
       "posts": 56,
-      "views": 17,
+      "views": 18,
       "reactions": 3,
       "comments": 0,
       "engagement_rate": 0
@@ -453,7 +447,7 @@
       "unit": "posts",
       "grade": "B",
       "group": "social",
-      "views": 1777,
+      "views": 1748,
       "followers": 20,
       "likes": 5
     },
@@ -464,7 +458,7 @@
       "unit": "posts",
       "grade": "B",
       "group": "social",
-      "views": 1426,
+      "views": 1212,
       "followers": 1
     },
     {
@@ -505,12 +499,12 @@
     {
       "name": "Bluesky",
       "status": "live",
-      "count": 39,
+      "count": 40,
       "unit": "posts",
-      "followers": 405,
+      "followers": 407,
       "grade": "A",
       "group": "social",
-      "likes": 11
+      "likes": 12
     },
     {
       "name": "Mastodon",
@@ -571,8 +565,8 @@
       "status": "live",
       "count": 85,
       "unit": "videos (Buffer)",
-      "stat": "17 views \u00b7 3 reactions",
-      "views": 17,
+      "stat": "18 views \u00b7 3 reactions",
+      "views": 18,
       "likes": 3,
       "grade": "B",
       "group": "social"
@@ -617,7 +611,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 4
+        "count": 6
       },
       {
         "type": "Polls",
@@ -647,7 +641,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 4
+        "count": 6
       },
       {
         "type": "Long video",
@@ -703,7 +697,7 @@
       {
         "type": "Native video",
         "status": "live",
-        "count": 7
+        "count": 8
       },
       {
         "type": "Articles",
@@ -734,12 +728,12 @@
       {
         "type": "Posts",
         "status": "live",
-        "count": 39
+        "count": 40
       },
       {
         "type": "Video",
         "status": "live",
-        "count": 23
+        "count": 24
       }
     ],
     "Mastodon": [
@@ -798,7 +792,7 @@
       {
         "type": "Video",
         "status": "live",
-        "count": 25
+        "count": 26
       }
     ]
   },
@@ -840,16 +834,16 @@
     }
   ],
   "funnel": {
-    "reach": 35513,
+    "reach": 35102,
     "engagement": 5,
-    "audience": 594,
-    "cr_clicks": 233
+    "audience": 596,
+    "cr_clicks": 235
   },
   "trends": {
-    "audience": 120,
-    "engagement": 1,
-    "email": 106,
-    "reach": -766
+    "audience": 95,
+    "engagement": 0,
+    "email": 86,
+    "reach": -1167
   },
   "mafia": {
     "metrics": [
@@ -860,12 +854,12 @@
       },
       {
         "label": "Total Clicks",
-        "value": 233,
+        "value": 235,
         "grade": "B"
       },
       {
         "label": "Total Posts",
-        "value": 1747,
+        "value": 1748,
         "grade": "A"
       },
       {
@@ -875,7 +869,7 @@
       },
       {
         "label": "Audience Size",
-        "value": 594,
+        "value": 596,
         "grade": "B"
       },
       {
@@ -885,6 +879,6 @@
       }
     ],
     "overall": "B",
-    "summary": "Strong. 594 audience and 233 clicks to Consent Resolve \u2014 this is working. To hit an A: scale the winning channels, push reach (ads + video), and fix the funnel's weakest stage."
+    "summary": "Strong. 596 audience and 235 clicks to Consent Resolve \u2014 this is working. To hit an A: scale the winning channels, push reach (ads + video), and fix the funnel's weakest stage."
   }
 }
