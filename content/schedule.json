@@ -550,7 +550,8 @@
       "slug": "ask-for-reviews-before-the-year-ends",
       "series": "Season Playbook",
       "go_live": "2026-12-14",
-      "status": "pending"
+      "status": "live",
+      "published": "2026-12-14"
     },
     {
       "slug": "ai-google-posts-do-they-actually-rank",

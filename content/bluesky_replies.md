@@ -2,6 +2,11 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@kazwan.bsky.social**: OSL BizPay vs. BVNK (2026): Choosing an Enterprise Stablecoin Payment Provider for Cross-Border...
+
+https://ohsem.me/2026/12/osl-bizpay-vs-bvnk-2026-choosing-an-enterprise-stablecoin-payment-provider-
+  → https://bsky.app/profile/kazwan.bsky.social/post/3n47j7reaog2a
+
 - **@johnmccrory.bsky.social**: Perhaps it's generational, but ever since I graduated from college in the early 90s I've had almost as many years working as a PTer or contractor (15) as I have as an employee (18). I work in marketin
   → https://bsky.app/profile/johnmccrory.bsky.social/post/3n3uyh2poct25
 
@@ -199,6 +204,3 @@ So I fed it his own past emails and had it copy his phrasing, not mine.
 
 A
   → https://bsky.app/profile/premarcu.bsky.social/post/3mzuhohmb6x26
-
-- **@dicksonsource.bsky.social**: Retrofitting Older Commercial HVAC Systems: What's the ROI on Aging Equipment Upgrades? - https://dicksoncountysource.com/retrofitting-older-commercial-hvac-systems-whats-the-roi-on-aging-equipment-up
-  → https://bsky.app/profile/dicksonsource.bsky.social/post/3mv6cxwxb3b2o

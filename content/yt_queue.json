@@ -117,22 +117,6 @@
       "thumbnail": "site/thumbs/bj-ftc-thumb.png"
     },
     {
-      "id": "bj-angi",
-      "hook": "$79 for ONE Angi lead",
-      "title": "$79 for ONE Angi lead #Shorts",
-      "description": "Angi charges $79 for a single lead — then sells it to 5 other guys. You're not buying a lead, you're buying a bidding war against yourself.\n\n👇 What's the worst lead-site bill you've paid?\n\n#angi #leadgen #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
-      "tags": [
-        "angi",
-        "leadgen",
-        "contractorlife",
-        "smallbusiness",
-        "tradeslife",
-        "homeservices"
-      ],
-      "video": "site/reels/bj-angi.mp4",
-      "thumbnail": "site/thumbs/bj-angi-thumb.png"
-    },
-    {
       "id": "bj-rev-roof",
       "hook": "Roofers: 144 to rank",
       "title": "Roofers: 144 to rank #Shorts",
@@ -273,6 +257,22 @@
         "homeservices"
       ],
       "video": "site/reels/bj-track.mp4"
+    },
+    {
+      "id": "bj-angi",
+      "hook": "$79 for ONE Angi lead",
+      "title": "$79 for ONE Angi lead #Shorts",
+      "description": "Angi charges $79 for a single lead — then sells it to 5 other guys. You're not buying a lead, you're buying a bidding war against yourself.\n\n👇 What's the worst lead-site bill you've paid?\n\n#angi #leadgen #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
+      "tags": [
+        "angi",
+        "leadgen",
+        "contractorlife",
+        "smallbusiness",
+        "tradeslife",
+        "homeservices"
+      ],
+      "video": "site/reels/bj-angi.mp4",
+      "thumbnail": "site/thumbs/bj-angi-thumb.png"
     },
     {
       "id": "pod-ep02-howmany",
@@ -554,6 +554,26 @@
       "video": "site/reels/bj-wordpress.mp4"
     },
     {
+      "id": "low-bid",
+      "hook": "The cheapest bid costs the most",
+      "script": "Ever lose a job to a guy half your price? Let him have it. He lowballs the bid to win it, then cuts corners to survive it. The customer pays twice. Once for the cheap job, once for you to fix it. Your price isn't high. It's honest. Don't chase the bottom. Follow Booked Job.",
+      "title": "Why the Cheapest Contractor Bid Costs the Most #shorts",
+      "description": "Stop apologizing for your price. The lowball bid always comes back around — and the customer pays twice.\n\nhttps://booked-job.com/\n\n#shorts #contractor #pricing #trades #smallbusiness",
+      "tags": [
+        "contractor",
+        "trades",
+        "home service business",
+        "plumber",
+        "roofer",
+        "hvac",
+        "electrician",
+        "small business",
+        "contractor pricing",
+        "how to price a job",
+        "bidding"
+      ]
+    },
+    {
       "id": "pod-ep01-cost",
       "hook": "$542 vs $168 — the Angi tax",
       "title": "$542 vs $168 — the Angi tax #Shorts",
@@ -591,26 +611,6 @@
         "marketing"
       ],
       "video": "site/reels/pod-ep02-system.mp4"
-    },
-    {
-      "id": "low-bid",
-      "hook": "The cheapest bid costs the most",
-      "script": "Ever lose a job to a guy half your price? Let him have it. He lowballs the bid to win it, then cuts corners to survive it. The customer pays twice. Once for the cheap job, once for you to fix it. Your price isn't high. It's honest. Don't chase the bottom. Follow Booked Job.",
-      "title": "Why the Cheapest Contractor Bid Costs the Most #shorts",
-      "description": "Stop apologizing for your price. The lowball bid always comes back around — and the customer pays twice.\n\nhttps://booked-job.com/\n\n#shorts #contractor #pricing #trades #smallbusiness",
-      "tags": [
-        "contractor",
-        "trades",
-        "home service business",
-        "plumber",
-        "roofer",
-        "hvac",
-        "electrician",
-        "small business",
-        "contractor pricing",
-        "how to price a job",
-        "bidding"
-      ]
     },
     {
       "id": "bj-slow",
@@ -749,12 +749,6 @@
       "video": "site/reels/pod-ep03-exclusive.mp4"
     },
     {
-      "id": "lesson-website-job",
-      "hook": "Your website has exactly one job",
-      "script": "Your website has one job. Turn a visitor into a phone call. Most fail. The average contractor site converts two to three percent. Make it fast, make it mobile, put a giant tap to call number up top, show proof, and give one clear action. That's it. Follow Booked Job.",
-      "title": "Why 98% Leave Your Website #shorts #smallbusiness"
-    },
-    {
       "id": "pod-ep01-verdict",
       "hook": "When to fire Angi",
       "title": "When to fire Angi #Shorts",
@@ -827,6 +821,12 @@
       "video": "site/reels/bj-favor.mp4"
     },
     {
+      "id": "lesson-website-job",
+      "hook": "Your website has exactly one job",
+      "script": "Your website has one job. Turn a visitor into a phone call. Most fail. The average contractor site converts two to three percent. Make it fast, make it mobile, put a giant tap to call number up top, show proof, and give one clear action. That's it. Follow Booked Job.",
+      "title": "Why 98% Leave Your Website #shorts #smallbusiness"
+    },
+    {
       "id": "markup-vs-margin",
       "hook": "A 50% markup is only a 33% margin",
       "script": "Most contractors don't lose money on the work. They lose it on the estimate. Here's the trap. A fifty percent markup is only a thirty three percent margin. Price off margin, not markup, or you'll work all year and wonder where it went. Follow Booked Job.",
@@ -837,6 +837,12 @@
       "hook": "A third of people now ask AI who to hire",
       "script": "Getting found used to mean Google. Now about a third of people ask an A I tool who to hire. Good news. The same foundation wins both. A strong profile, real reviews, and a clear website that actually answers questions. Build it once, get found everywhere. Follow Booked Job.",
       "title": "Get Found by Google AND AI #shorts #contractor"
+    },
+    {
+      "id": "lesson-five-doors",
+      "hook": "Customers find you through five doors",
+      "script": "Customers come through five doors. Your Google profile, your website, paid ads, lead apps, and reviews. Two of them are free and they come first. If you're living behind just one door, you're one algorithm change from zero calls. Open more doors. Follow Booked Job.",
+      "title": "The 5 Doors Every Customer Comes Through #shorts #trades"
     },
     {
       "id": "pod-ep03-track",
@@ -850,12 +856,6 @@
         "marketing"
       ],
       "video": "site/reels/pod-ep03-track.mp4"
-    },
-    {
-      "id": "lesson-five-doors",
-      "hook": "Customers find you through five doors",
-      "script": "Customers come through five doors. Your Google profile, your website, paid ads, lead apps, and reviews. Two of them are free and they come first. If you're living behind just one door, you're one algorithm change from zero calls. Open more doors. Follow Booked Job.",
-      "title": "The 5 Doors Every Customer Comes Through #shorts #trades"
     },
     {
       "id": "lesson-scorecard",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T17:25:36Z",
+  "updated": "2026-12-14T07:41:54Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -78,17 +78,17 @@
     "tags": [
       {
         "tag": "#homeimprovement",
-        "uses": 24,
+        "uses": 19,
         "link": "https://mastodon.social/tags/homeimprovement"
       },
       {
         "tag": "#hvac",
-        "uses": 10,
+        "uses": 11,
         "link": "https://mastodon.social/tags/hvac"
       },
       {
         "tag": "#plumbing",
-        "uses": 9,
+        "uses": 10,
         "link": "https://mastodon.social/tags/plumbing"
       },
       {
@@ -97,19 +97,24 @@
         "link": "https://mastodon.social/tags/hvacr"
       },
       {
-        "tag": "#contractors",
-        "uses": 6,
-        "link": "https://mastodon.social/tags/contractors"
-      },
-      {
         "tag": "#PlumbingJonesboroAR",
         "uses": 5,
         "link": "https://mastodon.social/tags/PlumbingJonesboroAR"
       },
       {
-        "tag": "#roofing",
+        "tag": "#contractors",
         "uses": 4,
+        "link": "https://mastodon.social/tags/contractors"
+      },
+      {
+        "tag": "#roofing",
+        "uses": 3,
         "link": "https://mastodon.social/tags/roofing"
+      },
+      {
+        "tag": "#Electricians",
+        "uses": 1,
+        "link": "https://mastodon.social/tags/Electricians"
       },
       {
         "tag": "#contractor",
@@ -130,17 +135,12 @@
         "tag": "#hvacrepairs",
         "uses": 0,
         "link": "https://mastodon.social/tags/hvacrepairs"
-      },
-      {
-        "tag": "#hvacousticperforatedacoustics",
-        "uses": 0,
-        "link": "https://mastodon.social/tags/hvacousticperforatedacoustics"
       }
     ],
     "accounts": [
       {
         "handle": "@BusinessInsider@flipboard.com",
-        "followers": 470837,
+        "followers": 470838,
         "link": "https://flipboard.com/@BusinessInsider"
       },
       {
@@ -155,7 +155,7 @@
       },
       {
         "handle": "@homeassistant@fosstodon.org",
-        "followers": 23934,
+        "followers": 23940,
         "link": "https://fosstodon.org/@homeassistant"
       },
       {
@@ -165,17 +165,17 @@
       },
       {
         "handle": "@home-page-newyorktimes@flipboard.com",
-        "followers": 8450,
+        "followers": 8449,
         "link": "https://flipboard.com/@newyorktimes/home-page-91uottdbz"
       },
       {
         "handle": "@BusinessPunk@flipboard.com",
-        "followers": 7260,
+        "followers": 7261,
         "link": "https://flipboard.com/@BusinessPunk"
       },
       {
         "handle": "@business-bloomberg@flipboard.com",
-        "followers": 2352,
+        "followers": 2353,
         "link": "https://flipboard.com/@bloomberg/business-oojh6r0lz"
       },
       {
@@ -194,14 +194,14 @@
     {
       "handle": "@handymanken.bsky.social",
       "display": "Ken",
-      "followers": 10884,
+      "followers": 10886,
       "desc": "A handyman, problem solver, husband, father, grandfather, American, democrat, disappointed person",
       "link": "https://bsky.app/profile/handymanken.bsky.social"
     },
     {
       "handle": "@hungcontractor.bsky.social",
       "display": "Hung contractor",
-      "followers": 8705,
+      "followers": 8706,
       "desc": "…",
       "link": "https://bsky.app/profile/hungcontractor.bsky.social"
     },
@@ -257,14 +257,14 @@
     {
       "handle": "@dndwithplumbing.bsky.social",
       "display": "Dungeons With Plumbing (Runic Press)",
-      "followers": 1076,
+      "followers": 1077,
       "desc": "TTRPG content creator (Danny), a little too obsessed with the details. Part of the Runic Press collective. Wokeness is j",
       "link": "https://bsky.app/profile/dndwithplumbing.bsky.social"
     },
     {
       "handle": "@kirtolson.bsky.social",
       "display": "Kirt Olson | World's Worst Handyman",
-      "followers": 859,
+      "followers": 860,
       "desc": "Making a thrilling stealth-lite comedy game about the World's Worst Handyman.  Baby Lumberjack Founder.  🔧World’s Worst ",
       "link": "https://bsky.app/profile/kirtolson.bsky.social"
     },

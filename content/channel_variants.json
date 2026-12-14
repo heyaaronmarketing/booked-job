@@ -4113,5 +4113,25 @@
   "linkedin": {
    "text": "Your spreadsheet is fine — until the day it costs you a booking. Here are the three triggers that mean it's time to upgrade."
   }
+ },
+ "ask-for-reviews-before-the-year-ends": {
+  "threads": {
+   "text": "December is the easiest month all year to stack reviews. The exact ask is on booked-job.com."
+  },
+  "bluesky": {
+   "text": "December is the easiest month all year to stack reviews. The exact ask is on booked-job.com."
+  },
+  "mastodon": {
+   "text": "December is the easiest month all year to stack reviews. The exact ask is on booked-job.com."
+  },
+  "telegram": {
+   "text": "December is the easiest month all year to stack reviews. The exact ask is on booked-job.com."
+  },
+  "tumblr": {
+   "text": "December is the easiest month all year to stack reviews. The exact ask is on booked-job.com."
+  },
+  "linkedin": {
+   "text": "December is the easiest month all year to stack reviews. The exact ask is on booked-job.com."
+  }
  }
 }
