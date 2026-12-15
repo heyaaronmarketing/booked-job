@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-14T01:41",
+  "generated": "2026-12-14T22:57",
   "min_views_for_rank": 20,
   "channels": {
     "FB Reels": {
       "posts": 25,
-      "views": 4431,
+      "views": 4434,
       "engagements": 4,
       "er": 0.09
     },
@@ -16,9 +16,9 @@
     },
     "TikTok": {
       "posts": 1,
-      "views": 18,
+      "views": 16,
       "engagements": 3,
-      "er": 16.67
+      "er": 18.75
     }
   },
   "post_count": 51,
@@ -111,7 +111,7 @@
       "channel": "FB Reels",
       "id": "1856623532329832",
       "caption": "Shops miss about 1 in 7 calls. That customer isn't leaving a voicemail \u2014 they're dialing the next name on Google before you see the notifica",
-      "views": 223,
+      "views": 225,
       "reactions": 0,
       "comments": 0,
       "shares": 0,

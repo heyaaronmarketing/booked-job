@@ -1,4 +1,17 @@
 {
-  "updated": "2026-12-14T01:45",
-  "posts": []
+  "updated": "2026-12-14T23:01",
+  "posts": [
+    {
+      "ts": "2026-12-14T22:58:43",
+      "channel": "mastodon",
+      "item": "ask-for-reviews-before-the-year-ends",
+      "url": "https://mastodon.social/@bookedjob/117788555522697626"
+    },
+    {
+      "ts": "2026-12-14T22:58:40",
+      "channel": "telegraph",
+      "item": "ask-for-reviews-before-the-year-ends",
+      "url": "https://telegra.ph/Ask-for-Reviews-Before-the-Year-End"
+    }
+  ]
 }

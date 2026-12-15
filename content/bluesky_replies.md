@@ -2,6 +2,11 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@imnotgreat.bsky.social**: What is the weirdest analytical phenomenon you've encountered for the show?
+And
+Do you have any advice/resources for starting an equitable and fair business in the skilled trades? I want to start a co
+  → https://bsky.app/profile/imnotgreat.bsky.social/post/3n4nvt5gdtk2p
+
 - **@kazwan.bsky.social**: OSL BizPay vs. BVNK (2026): Choosing an Enterprise Stablecoin Payment Provider for Cross-Border...
 
 https://ohsem.me/2026/12/osl-bizpay-vs-bvnk-2026-choosing-an-enterprise-stablecoin-payment-provider-
@@ -195,12 +200,3 @@ https://jameswelcomesteamwob7244.myclickfunnels.com/build-your-legacy?utm_source
 
 - **@refigman.bsky.social**: As a small business owner, white male, a college education, skilled in the trades, more than any white male group in the USA, we’re discriminated against the most in an attempt to bring required balan
   → https://bsky.app/profile/refigman.bsky.social/post/3len6bblir22y
-
-- **@premarcu.bsky.social**: Rebuilt a quote-drafting flow for a small trades business.
-
-V1 wrote clean professional quotes. The owner rewrote every one.
-
-So I fed it his own past emails and had it copy his phrasing, not mine.
-
-A
-  → https://bsky.app/profile/premarcu.bsky.social/post/3mzuhohmb6x26

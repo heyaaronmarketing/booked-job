@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T01:45",
+  "generated": "2026-12-14T23:01",
   "period": {
     "start": "2026-07-28",
     "end": "2026-08-27",
@@ -23,7 +23,7 @@
         "cat": "Social",
         "icon": "\ud83d\udce3",
         "label": "Social posts (all channels)",
-        "current": 1,
+        "current": 5,
         "target": 22,
         "status": "red",
         "needs": null
@@ -75,7 +75,7 @@
         "cat": "Social",
         "icon": "\ud83d\udce3",
         "label": "Social posts",
-        "current": 17,
+        "current": 21,
         "target": 150,
         "status": "yellow",
         "needs": null
@@ -105,7 +105,7 @@
         "cat": "Social",
         "icon": "\ud83d\udc65",
         "label": "New followers (all)",
-        "current": 8,
+        "current": 9,
         "target": 120,
         "status": "red",
         "needs": null
@@ -125,7 +125,7 @@
         "cat": "Traffic",
         "icon": "\ud83c\udf10",
         "label": "Website visits",
-        "current": 6452,
+        "current": 7200,
         "target": 300,
         "status": "green",
         "needs": null
@@ -207,7 +207,7 @@
         "cat": "Traffic",
         "icon": "\ud83c\udf10",
         "label": "Website visits",
-        "current": 26733,
+        "current": 27481,
         "target": 1500,
         "status": "green",
         "needs": null
@@ -222,8 +222,8 @@
   "counters": {
     "articles": 157,
     "reels": 57,
-    "social_posts": 1150,
-    "followers": 432,
+    "social_posts": 1154,
+    "followers": 433,
     "engagement": 5,
     "yt_views": 2631,
     "yt_shorts": 73,
@@ -254,8 +254,8 @@
     },
     {
       "title": "\ud83d\udc65 New followers (all) behind this week",
-      "why": "8/120 \u2014 112 short of pace.",
-      "prompt": "We're behind on new followers (all) this week (8/120). Refill the social queues / add more variant cards."
+      "why": "9/120 \u2014 111 short of pace.",
+      "prompt": "We're behind on new followers (all) this week (9/120). Refill the social queues / add more variant cards."
     },
     {
       "title": "\ud83d\udd25 Engagement actions behind this week",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T07:41:54Z",
+  "updated": "2026-12-15T04:57:16Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -78,17 +78,17 @@
     "tags": [
       {
         "tag": "#homeimprovement",
-        "uses": 19,
+        "uses": 17,
         "link": "https://mastodon.social/tags/homeimprovement"
       },
       {
         "tag": "#hvac",
-        "uses": 11,
+        "uses": 14,
         "link": "https://mastodon.social/tags/hvac"
       },
       {
         "tag": "#plumbing",
-        "uses": 10,
+        "uses": 9,
         "link": "https://mastodon.social/tags/plumbing"
       },
       {
@@ -98,17 +98,17 @@
       },
       {
         "tag": "#PlumbingJonesboroAR",
-        "uses": 5,
+        "uses": 6,
         "link": "https://mastodon.social/tags/PlumbingJonesboroAR"
       },
       {
         "tag": "#contractors",
-        "uses": 4,
+        "uses": 6,
         "link": "https://mastodon.social/tags/contractors"
       },
       {
         "tag": "#roofing",
-        "uses": 3,
+        "uses": 4,
         "link": "https://mastodon.social/tags/roofing"
       },
       {
@@ -122,14 +122,14 @@
         "link": "https://mastodon.social/tags/contractor"
       },
       {
-        "tag": "#smallbusinessowners",
-        "uses": 1,
-        "link": "https://mastodon.social/tags/smallbusinessowners"
-      },
-      {
         "tag": "#HVACTips",
         "uses": 0,
         "link": "https://mastodon.social/tags/HVACTips"
+      },
+      {
+        "tag": "#hvacousticperforatedacoustics",
+        "uses": 0,
+        "link": "https://mastodon.social/tags/hvacousticperforatedacoustics"
       },
       {
         "tag": "#hvacrepairs",
@@ -140,7 +140,7 @@
     "accounts": [
       {
         "handle": "@BusinessInsider@flipboard.com",
-        "followers": 470838,
+        "followers": 470840,
         "link": "https://flipboard.com/@BusinessInsider"
       },
       {
@@ -155,7 +155,7 @@
       },
       {
         "handle": "@homeassistant@fosstodon.org",
-        "followers": 23940,
+        "followers": 23951,
         "link": "https://fosstodon.org/@homeassistant"
       },
       {
@@ -165,7 +165,7 @@
       },
       {
         "handle": "@home-page-newyorktimes@flipboard.com",
-        "followers": 8449,
+        "followers": 8450,
         "link": "https://flipboard.com/@newyorktimes/home-page-91uottdbz"
       },
       {
@@ -194,28 +194,28 @@
     {
       "handle": "@handymanken.bsky.social",
       "display": "Ken",
-      "followers": 10886,
+      "followers": 10887,
       "desc": "A handyman, problem solver, husband, father, grandfather, American, democrat, disappointed person",
       "link": "https://bsky.app/profile/handymanken.bsky.social"
     },
     {
       "handle": "@hungcontractor.bsky.social",
       "display": "Hung contractor",
-      "followers": 8706,
+      "followers": 8705,
       "desc": "…",
       "link": "https://bsky.app/profile/hungcontractor.bsky.social"
     },
     {
       "handle": "@hndymn.bsky.social",
       "display": "HandymanNick",
-      "followers": 4436,
+      "followers": 4442,
       "desc": "Married pig faggot growing its hole, spreading some love and ffinding its tribe| 18+ | FF | piss | cum | big toys | big ",
       "link": "https://bsky.app/profile/hndymn.bsky.social"
     },
     {
       "handle": "@sbaer28.bsky.social",
       "display": "S Baer",
-      "followers": 3822,
+      "followers": 3821,
       "desc": "Mom | competitive intelligence consultant | lover of farmers and small business owners | dog, cat, rabbit, and snake own",
       "link": "https://bsky.app/profile/sbaer28.bsky.social"
     },
@@ -229,7 +229,7 @@
     {
       "handle": "@cocksroade.bsky.social",
       "display": "Handyman",
-      "followers": 1914,
+      "followers": 1917,
       "desc": "In Palm Springs  February -March ish Hit me up  if you need a handyman work in the future.    Also  started Loveseat . A",
       "link": "https://bsky.app/profile/cocksroade.bsky.social"
     },
@@ -250,14 +250,14 @@
     {
       "handle": "@girdley.bsky.social",
       "display": "Michael Girdley",
-      "followers": 1186,
+      "followers": 1187,
       "desc": "I share 25 years of direct business knowledge and life advice. $100M (and counting) HoldCo owner. Fireworks, software, s",
       "link": "https://bsky.app/profile/girdley.bsky.social"
     },
     {
       "handle": "@dndwithplumbing.bsky.social",
       "display": "Dungeons With Plumbing (Runic Press)",
-      "followers": 1077,
+      "followers": 1078,
       "desc": "TTRPG content creator (Danny), a little too obsessed with the details. Part of the Runic Press collective. Wokeness is j",
       "link": "https://bsky.app/profile/dndwithplumbing.bsky.social"
     },
