@@ -2,6 +2,16 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@alproconstruction.bsky.social**: Planning work in Oakland, NJ? Al-Pro Construction LLC, a general contractor, reviews drainage, grade, soil, access, and existing construction before estimating. Contact us to discuss the right work se
+  → https://bsky.app/profile/alproconstruction.bsky.social/post/3n4qg27bjn62x
+
+- **@kazwan.bsky.social**: Remodel or Expand? Cornerstone Contracting Explores the Importance of Thoughtful Home Design in Colorado Springs
+
+Col...
+
+https://ohsem.me/2026/12/remodel-or-expand-cornerstone-contracting-explores-th
+  → https://bsky.app/profile/kazwan.bsky.social/post/3n4rescqmun2v
+
 - **@websitebuilders.bsky.social**: Your landscaping/roofing/plumbing business is leaving money on the table. No website = no calls from Google. We build done-for-you sites + SEO + AI chatbots that answer calls 24/7. Local service owner
   → https://bsky.app/profile/websitebuilders.bsky.social/post/3n4o5gz33nd25
 
@@ -190,11 +200,3 @@ Trained Talking Heads? There seems to be an excess there.
 
 The U.S. economy already needs hundreds of thousands of skilled trades 
   → https://bsky.app/profile/jbiznews.bsky.social/post/3n3xetzaoey27
-
-- **@newisty.com**: SpaceX president Gwynne Shotwell says skilled trades workers at the company…
-
-https://newisty.com/blog/spacex-president-gwynne-shotwell-says-skilled-trades-workers-at-the-company-earn-more-than-starti
-  → https://bsky.app/profile/newisty.com/post/3n3xrt5i6wl2z
-
-- **@carterenterprise.bsky.social**: Those AI SEO steps are worth testing in the field. When you test them for a local business, who does AI name near you for the service they sell?
-  → https://bsky.app/profile/carterenterprise.bsky.social/post/3n3n5it22vk2n
