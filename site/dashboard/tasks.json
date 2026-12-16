@@ -55,13 +55,31 @@
       "id": "bluesky-q0",
       "platform": "Bluesky",
       "emoji": "🦋",
+      "task": "Reply to @alproconstruction.bsky.social: “Planning work in Oakland, NJ? Al-Pro Construction LLC, a general contractor, reviews drain…”",
+      "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
+      "link": "https://bsky.app/profile/alproconstruction.bsky.social/post/3n4qg27bjn62x",
+      "est": "2 min"
+    },
+    {
+      "id": "bluesky-q1",
+      "platform": "Bluesky",
+      "emoji": "🦋",
+      "task": "Reply to @kazwan.bsky.social: “Remodel or Expand? Cornerstone Contracting Explores the Importance of Thoughtful Home Desi…”",
+      "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
+      "link": "https://bsky.app/profile/kazwan.bsky.social/post/3n4rescqmun2v",
+      "est": "2 min"
+    },
+    {
+      "id": "bluesky-q2",
+      "platform": "Bluesky",
+      "emoji": "🦋",
       "task": "Reply to @websitebuilders.bsky.social: “Your landscaping/roofing/plumbing business is leaving money on the table. No website = no …”",
       "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
       "link": "https://bsky.app/profile/websitebuilders.bsky.social/post/3n4o5gz33nd25",
       "est": "2 min"
     },
     {
-      "id": "bluesky-q1",
+      "id": "bluesky-q3",
       "platform": "Bluesky",
       "emoji": "🦋",
       "task": "Reply to @websitebuilders.bsky.social: “Your landscaping/roofing/HVAC business gets 3-5 calls a week from your website. We build d…”",
@@ -70,30 +88,12 @@
       "est": "2 min"
     },
     {
-      "id": "bluesky-q2",
+      "id": "bluesky-q4",
       "platform": "Bluesky",
       "emoji": "🦋",
       "task": "Reply to @imnotgreat.bsky.social: “What is the weirdest analytical phenomenon you've encountered for the show? And Do you hav…”",
       "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
       "link": "https://bsky.app/profile/imnotgreat.bsky.social/post/3n4nvt5gdtk2p",
-      "est": "2 min"
-    },
-    {
-      "id": "bluesky-q3",
-      "platform": "Bluesky",
-      "emoji": "🦋",
-      "task": "Reply to @kazwan.bsky.social: “OSL BizPay vs. BVNK (2026): Choosing an Enterprise Stablecoin Payment Provider for Cross-B…”",
-      "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
-      "link": "https://bsky.app/profile/kazwan.bsky.social/post/3n47j7reaog2a",
-      "est": "2 min"
-    },
-    {
-      "id": "bluesky-q4",
-      "platform": "Bluesky",
-      "emoji": "🦋",
-      "task": "Reply to @johnmccrory.bsky.social: “Perhaps it's generational, but ever since I graduated from college in the early 90s I've h…”",
-      "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
-      "link": "https://bsky.app/profile/johnmccrory.bsky.social/post/3n3uyh2poct25",
       "est": "2 min"
     },
     {

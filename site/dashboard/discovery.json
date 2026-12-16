@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T12:16:44Z",
+  "updated": "2026-12-16T21:39:38Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -78,7 +78,7 @@
     "tags": [
       {
         "tag": "#homeimprovement",
-        "uses": 23,
+        "uses": 25,
         "link": "https://mastodon.social/tags/homeimprovement"
       },
       {
@@ -87,19 +87,19 @@
         "link": "https://mastodon.social/tags/hvac"
       },
       {
-        "tag": "#PlumbingJonesboroAR",
-        "uses": 9,
-        "link": "https://mastodon.social/tags/PlumbingJonesboroAR"
-      },
-      {
         "tag": "#contractors",
-        "uses": 8,
+        "uses": 11,
         "link": "https://mastodon.social/tags/contractors"
       },
       {
         "tag": "#plumbing",
-        "uses": 7,
+        "uses": 9,
         "link": "https://mastodon.social/tags/plumbing"
+      },
+      {
+        "tag": "#PlumbingJonesboroAR",
+        "uses": 9,
+        "link": "https://mastodon.social/tags/PlumbingJonesboroAR"
       },
       {
         "tag": "#hvacr",
@@ -108,8 +108,18 @@
       },
       {
         "tag": "#roofing",
-        "uses": 5,
+        "uses": 6,
         "link": "https://mastodon.social/tags/roofing"
+      },
+      {
+        "tag": "#roofingcontractor",
+        "uses": 1,
+        "link": "https://mastodon.social/tags/roofingcontractor"
+      },
+      {
+        "tag": "#RoofingServices",
+        "uses": 1,
+        "link": "https://mastodon.social/tags/RoofingServices"
       },
       {
         "tag": "#Electricians",
@@ -125,22 +135,12 @@
         "tag": "#HVACTips",
         "uses": 0,
         "link": "https://mastodon.social/tags/HVACTips"
-      },
-      {
-        "tag": "#hvacousticperforatedacoustics",
-        "uses": 0,
-        "link": "https://mastodon.social/tags/hvacousticperforatedacoustics"
-      },
-      {
-        "tag": "#hvacrepairs",
-        "uses": 0,
-        "link": "https://mastodon.social/tags/hvacrepairs"
       }
     ],
     "accounts": [
       {
         "handle": "@BusinessInsider@flipboard.com",
-        "followers": 471065,
+        "followers": 471066,
         "link": "https://flipboard.com/@BusinessInsider"
       },
       {
@@ -155,7 +155,7 @@
       },
       {
         "handle": "@homeassistant@fosstodon.org",
-        "followers": 23981,
+        "followers": 24016,
         "link": "https://fosstodon.org/@homeassistant"
       },
       {
@@ -165,17 +165,17 @@
       },
       {
         "handle": "@home-page-newyorktimes@flipboard.com",
-        "followers": 8450,
+        "followers": 8451,
         "link": "https://flipboard.com/@newyorktimes/home-page-91uottdbz"
       },
       {
         "handle": "@BusinessPunk@flipboard.com",
-        "followers": 7261,
+        "followers": 7262,
         "link": "https://flipboard.com/@BusinessPunk"
       },
       {
         "handle": "@business-bloomberg@flipboard.com",
-        "followers": 2355,
+        "followers": 2356,
         "link": "https://flipboard.com/@bloomberg/business-oojh6r0lz"
       },
       {
@@ -194,14 +194,14 @@
     {
       "handle": "@handymanken.bsky.social",
       "display": "Ken",
-      "followers": 10887,
+      "followers": 10888,
       "desc": "A handyman, problem solver, husband, father, grandfather, American, democrat, disappointed person",
       "link": "https://bsky.app/profile/handymanken.bsky.social"
     },
     {
       "handle": "@hungcontractor.bsky.social",
       "display": "Hung contractor",
-      "followers": 8707,
+      "followers": 8708,
       "desc": "…",
       "link": "https://bsky.app/profile/hungcontractor.bsky.social"
     },
@@ -236,7 +236,7 @@
     {
       "handle": "@hvac66.bsky.social",
       "display": "William🇨🇦",
-      "followers": 1630,
+      "followers": 1631,
       "desc": "🇨🇦 🍁Windsor Ontario. Worn out service tech. Proud grandpa and lucky husband. Liberal. Manager. Teacher. Vaxed to the max",
       "link": "https://bsky.app/profile/hvac66.bsky.social"
     },

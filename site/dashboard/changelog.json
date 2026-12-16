@@ -1,6 +1,30 @@
 {
   "entries": [
     {
+      "ts": "2026-12-16T15:53",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Posted to Mastodon: Do AI Google Business Posts Actually Rank? Not Really"
+    },
+    {
+      "ts": "2026-12-16T15:53",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Posted engagement to Bluesky: homeowner permit"
+    },
+    {
+      "ts": "2026-12-16T15:53",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Syndicated to Telegraph: Do AI Google Business Posts Actually Rank? Not Really"
+    },
+    {
+      "ts": "2026-12-16T15:53",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Syndicated to Blogger (backlink): Do AI Google Business Posts Actually Rank? Not Really"
+    },
+    {
       "ts": "2026-12-16T06:19",
       "kind": "site",
       "icon": "🌐",
@@ -1175,30 +1199,6 @@
       "kind": "site",
       "icon": "🌐",
       "text": "Posted engagement to Bluesky: biz gbp stale"
-    },
-    {
-      "ts": "2026-11-06T20:44",
-      "kind": "site",
-      "icon": "🌐",
-      "text": "Posted engagement to Bluesky: biz truck payment"
-    },
-    {
-      "ts": "2026-11-06T17:38",
-      "kind": "site",
-      "icon": "🌐",
-      "text": "Queued engagement to LinkedIn: labor show up"
-    },
-    {
-      "ts": "2026-11-06T17:38",
-      "kind": "site",
-      "icon": "🌐",
-      "text": "Queued engagement to LinkedIn: guy measures"
-    },
-    {
-      "ts": "2026-11-06T17:38",
-      "kind": "site",
-      "icon": "🌐",
-      "text": "Queued engagement to LinkedIn: guy radio"
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-16T06:16",
+  "generated": "2026-12-16T15:39",
   "min_views_for_rank": 20,
   "channels": {
     "FB Reels": {
       "posts": 25,
-      "views": 4410,
+      "views": 4930,
       "engagements": 4,
-      "er": 0.09
+      "er": 0.08
     },
     "YT Shorts": {
       "posts": 25,
@@ -109,9 +109,9 @@
     },
     {
       "channel": "FB Reels",
-      "id": "941094222327121",
-      "caption": "After every big storm the roofing scammers roll in \u2014 free inspection, out-of-state plates, sign today, insurance games. Real roofers don't c",
-      "views": 223,
+      "id": "1192088193273540",
+      "caption": "That free HVAC check isn't free \u2014 it's a sales funnel. The tech is paid to find $4,000 of problems on a system that's fine. Honest work cost",
+      "views": 644,
       "reactions": 0,
       "comments": 0,
       "shares": 0,
@@ -121,18 +121,6 @@
     }
   ],
   "bottom": [
-    {
-      "channel": "FB Reels",
-      "id": "1422052419697247",
-      "caption": "Angi charges $79 for a single lead \u2014 then sells it to 5 other guys. You're not buying a lead, you're buying a bidding war against yourself.\n",
-      "views": 124,
-      "reactions": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagements": 0,
-      "er": 0.0,
-      "date": "2026-11-25"
-    },
     {
       "channel": "FB Reels",
       "id": "1851275622678354",
@@ -216,6 +204,18 @@
       "engagements": 0,
       "er": 0.0,
       "date": "2026-12-04"
+    },
+    {
+      "channel": "FB Reels",
+      "id": "3662099347282817",
+      "caption": "If a marketing company guarantees you #1 on Google \u2014 hang up. Google says nobody can promise that. Guaranteed rankings is the tell.\n\n\ud83d\udc47 Got a",
+      "views": 33,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagements": 0,
+      "er": 0.0,
+      "date": "2026-12-05"
     }
   ],
   "note": "ER = (reactions+comments+shares)/views, %. 'top' = hooks that earned a reaction when seen; feed these patterns into new posts. Everything near 0 = reach without resonance (content problem)."

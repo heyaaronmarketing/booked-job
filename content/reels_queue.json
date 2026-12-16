@@ -146,6 +146,13 @@
       "video": "site/reels/chasing-invoices.mp4"
     },
     {
+      "id": "repeat-customer",
+      "hook": "Keeping a customer beats finding one",
+      "script": "It costs about five times more to find a new customer than to keep one you already have. So why do most shops finish a job and vanish? Send a thank-you. Set a reminder to check in before their next service season. A ten-second text six months later turns a one-time job into a customer for life. The work gets you paid once. The relationship gets you paid for years. Follow Booked Job.",
+      "description": "New customers cost 5x more than keeping old ones. What's your follow-up look like? 👇 #retention #contractor #smallbusiness",
+      "video": "site/reels/repeat-customer.mp4"
+    },
+    {
       "id": "show-up",
       "hook": "The trades don't have a wage problem",
       "script": "Everybody says the trades have a labor shortage. That's not it. Posted for a helper this week. Three no-shows and one guy who quit because I asked him to sweep. The trades don't have a wage problem. They have a show-up problem. The guys who actually show up, on time, ready to work? They're worth double and they know it. If that's you, you'll never be out of work. Follow Booked Job.",
@@ -153,18 +160,18 @@
       "video": "site/reels/show-up.mp4"
     },
     {
+      "id": "low-bid",
+      "hook": "The cheapest bid costs the most",
+      "script": "Ever lose a job to a guy half your price? Let him have it. Here's what happens next. He lowballs the bid to win it, then cuts corners to survive it. The customer pays twice. Once for the cheap job, once for you to fix it. Your price isn't high. It's honest. Don't chase the bottom. Follow Booked Job.",
+      "description": "Stop apologizing for your price. The lowball always comes back around. #contractor #pricing #trades",
+      "video": "site/reels/low-bid.mp4"
+    },
+    {
       "id": "one-star",
       "hook": "How you answer a 1-star matters more",
       "script": "You got a one-star review. It stings. But here's the thing. Every future customer is going to read your reply, not just the complaint. Answer it calm, professional, and offer to make it right. Do that and the one-star actually builds trust, because it proves you don't run when things go sideways. The review isn't the reputation. Your response is. Follow Booked Job.",
       "description": "Future customers read your REPLY to the 1-star, not just the complaint. #reputation #contractor #trades",
       "video": "site/reels/one-star.mp4"
-    },
-    {
-      "id": "repeat-customer",
-      "hook": "Keeping a customer beats finding one",
-      "script": "It costs about five times more to find a new customer than to keep one you already have. So why do most shops finish a job and vanish? Send a thank-you. Set a reminder to check in before their next service season. A ten-second text six months later turns a one-time job into a customer for life. The work gets you paid once. The relationship gets you paid for years. Follow Booked Job.",
-      "description": "New customers cost 5x more than keeping old ones. What's your follow-up look like? 👇 #retention #contractor #smallbusiness",
-      "video": "site/reels/repeat-customer.mp4"
     },
     {
       "id": "referrals",
@@ -186,13 +193,6 @@
       "description": "Buying leads is rent. What are you building that they can't shut off? 👇 #contractor #leads #localseo"
     },
     {
-      "id": "low-bid",
-      "hook": "The cheapest bid costs the most",
-      "script": "Ever lose a job to a guy half your price? Let him have it. Here's what happens next. He lowballs the bid to win it, then cuts corners to survive it. The customer pays twice. Once for the cheap job, once for you to fix it. Your price isn't high. It's honest. Don't chase the bottom. Follow Booked Job.",
-      "description": "Stop apologizing for your price. The lowball always comes back around. #contractor #pricing #trades",
-      "video": "site/reels/low-bid.mp4"
-    },
-    {
       "id": "gbp-billboard",
       "hook": "Your Google profile is a billboard you're ignoring",
       "script": "You've got a Google Business Profile you set up once in 2019 and never touched. That's a billboard on the busiest road in town, and you left it blank. Post a job photo every week. Answer every review. Keep your hours right. It's free, it's five minutes, and it's the single biggest thing that decides whether you show up when someone searches your trade near me. Follow Booked Job.",
@@ -207,22 +207,10 @@
       "video": "site/reels/slow-season.mp4"
     },
     {
-      "id": "pod-clip-turd",
-      "hook": "New podcast: Get Booked, Not F***ed",
-      "description": "Two old tradesmen and an idiot apprentice talking real shop marketing. Episode 1 is live — listen free, link/podcast. 🎧 #contractor #trades #podcast @PlayMorePods #PodcastsOnAmazonMusic",
-      "video": "content/podcast/clips/clip1-turd.mp4"
-    },
-    {
       "id": "ad-arctic",
       "hook": "HVAC spite ad",
       "description": "Our competitor's radio ad — the one we paid to have made. Get Booked, Not F***ed, free/podcast. 🎧 @PlayMorePods #PodcastsOnAmazonMusic",
       "video": "content/podcast/clips/ad-arctic.mp4"
-    },
-    {
-      "id": "pod-clip-game",
-      "hook": "Porno or Plumbing?",
-      "description": "The dumbest, funniest game on the trades internet. From our new podcast Get Booked, Not F***ed — full episodes free/podcast. 🎧 #contractor #plumbing #trades @PlayMorePods #PodcastsOnAmazonMusic",
-      "video": "content/podcast/clips/clip2-game.mp4"
     },
     {
       "id": "estimate-noshow",
@@ -230,6 +218,25 @@
       "script": "You drove forty minutes for an estimate and they weren't even home. Sound familiar? Here's the filter. Before you book the estimate, ask two questions. What's the timeline, and is this in the budget you had in mind? The serious customers answer easy. The tire-kickers get weird. That two-minute phone call just saved you a tank of gas and half a Saturday. Qualify before you drive. Follow Booked Job.",
       "description": "Qualify on the phone before you drive out. Two questions filter the tire-kickers. #contractor #sales #trades",
       "video": "site/reels/estimate-noshow.mp4"
+    },
+    {
+      "id": "dont-discount",
+      "hook": "Don't drop the price — add value",
+      "script": "Customer's on the fence about the price. Do not discount. The second you drop your number, you just told them your first one was made up. Instead, add value. Throw in the extra year of warranty, the follow-up visit, the priority scheduling. Same price, more reasons to say yes. Discounting trains customers to haggle. Adding value trains them to trust you. Follow Booked Job.",
+      "description": "Discounting says your first price was fake. Add value instead. How do you hold your number? 👇 #pricing #contractor #sales",
+      "video": "site/reels/dont-discount.mp4"
+    },
+    {
+      "id": "pod-clip-turd",
+      "hook": "New podcast: Get Booked, Not F***ed",
+      "description": "Two old tradesmen and an idiot apprentice talking real shop marketing. Episode 1 is live — listen free, link/podcast. 🎧 #contractor #trades #podcast @PlayMorePods #PodcastsOnAmazonMusic",
+      "video": "content/podcast/clips/clip1-turd.mp4"
+    },
+    {
+      "id": "pod-clip-game",
+      "hook": "Porno or Plumbing?",
+      "description": "The dumbest, funniest game on the trades internet. From our new podcast Get Booked, Not F***ed — full episodes free/podcast. 🎧 #contractor #plumbing #trades @PlayMorePods #PodcastsOnAmazonMusic",
+      "video": "content/podcast/clips/clip2-game.mp4"
     },
     {
       "id": "diagnostic-fee",
@@ -253,13 +260,6 @@
       "video": "site/reels/money-leaks.mp4"
     },
     {
-      "id": "dont-discount",
-      "hook": "Don't drop the price — add value",
-      "script": "Customer's on the fence about the price. Do not discount. The second you drop your number, you just told them your first one was made up. Instead, add value. Throw in the extra year of warranty, the follow-up visit, the priority scheduling. Same price, more reasons to say yes. Discounting trains customers to haggle. Adding value trains them to trust you. Follow Booked Job.",
-      "description": "Discounting says your first price was fake. Add value instead. How do you hold your number? 👇 #pricing #contractor #sales",
-      "video": "site/reels/dont-discount.mp4"
-    },
-    {
       "id": "ad-pauls",
       "hook": "The spite ad that opens the show",
       "description": "We hated our competitor, so we paid to have his radio ad made. Pure vendetta. From Get Booked, Not F***ed — free/podcast. 🎧 @PlayMorePods #PodcastsOnAmazonMusic",
@@ -273,18 +273,25 @@
       "video": "site/reels/youtube-expert.mp4"
     },
     {
-      "id": "pick-two",
-      "hook": "Fast, cheap, or perfect — pick two",
-      "script": "Customer wants it fast, cheap, and perfect. Here's the line that resets the whole conversation. You can have any two of those. Fast and cheap won't be perfect. Cheap and perfect won't be fast. Fast and perfect won't be cheap. That's not me being difficult. That's just physics. Pick your two and I'll deliver them. Follow Booked Job.",
-      "description": "Fast, cheap, perfect — pick two. Which two do your customers pick? 👇 #pricing #contractor #trades",
-      "video": "site/reels/pick-two.mp4"
-    },
-    {
       "id": "cash-job",
       "hook": "\"Cash, and skip the paperwork\"",
       "script": "Customer wants to do it in cash and skip the paperwork. Sounds like a favor. It's a trap. That paperwork, the contract, the invoice, the permit, that's what protects you when they claim you never did the work, or the inspector comes knocking. No paper means no proof. The five percent you save today is the lawsuit you pay for next year. Always paper the job. Follow Booked Job.",
       "description": "'Cash and skip the paperwork' protects them, not you. How do you say no without losing the job? 👇 #contractor #getpaid #trades",
       "video": "site/reels/cash-job.mp4"
+    },
+    {
+      "id": "financing",
+      "hook": "Offer a payment plan, close more jobs",
+      "script": "You lose big jobs not because the price is wrong, but because the customer can't write one big check today. Offer financing. A five thousand dollar job becomes a hundred bucks a month, and suddenly it's a yes. The financing company takes a small cut, you get paid in full up front, and the homeowner does the repair they were putting off. It's not about being cheap. It's about being possible. Follow Booked Job.",
+      "description": "You're losing jobs to the size of the check, not the price. Do you offer financing? 👇 #contractor #sales #trades",
+      "video": "site/reels/financing.mp4"
+    },
+    {
+      "id": "pick-two",
+      "hook": "Fast, cheap, or perfect — pick two",
+      "script": "Customer wants it fast, cheap, and perfect. Here's the line that resets the whole conversation. You can have any two of those. Fast and cheap won't be perfect. Cheap and perfect won't be fast. Fast and perfect won't be cheap. That's not me being difficult. That's just physics. Pick your two and I'll deliver them. Follow Booked Job.",
+      "description": "Fast, cheap, perfect — pick two. Which two do your customers pick? 👇 #pricing #contractor #trades",
+      "video": "site/reels/pick-two.mp4"
     },
     {
       "id": "warranty-expectations",
@@ -321,12 +328,6 @@
       "video": "site/reels/neighbor-guy.mp4"
     },
     {
-      "id": "clip-porno3",
-      "hook": "Porno or Plumbing R3",
-      "description": "Porno or Plumbing, round 3. You decide — adult film, or real jobsite quote?/podcast 🎧 @PlayMorePods #PodcastsOnAmazonMusic",
-      "video": "content/podcast/clips/clip-porno3.mp4"
-    },
-    {
       "id": "quick-favor",
       "hook": "The 5-minute favor that isn't",
       "script": "While I'm here, can you just take a quick look at this? Eight words that have cost contractors billions. There's no quick look on a paying job. You look, you touch it, you own it. Be helpful, but put it on the invoice. Your time is the product. Follow Booked Job for more.",
@@ -341,17 +342,16 @@
       "video": "site/reels/charge-the-drive.mp4"
     },
     {
+      "id": "clip-porno3",
+      "hook": "Porno or Plumbing R3",
+      "description": "Porno or Plumbing, round 3. You decide — adult film, or real jobsite quote?/podcast 🎧 @PlayMorePods #PodcastsOnAmazonMusic",
+      "video": "content/podcast/clips/clip-porno3.mp4"
+    },
+    {
       "id": "clip-speed",
       "hook": "Answer your phone",
       "description": "You don't lose jobs on price — you lose them on the phone. New episode 'Answer Your Phone' free/podcast. 🎧 @PlayMorePods #PodcastsOnAmazonMusic",
       "video": "content/podcast/clips/clip-speed.mp4"
-    },
-    {
-      "id": "financing",
-      "hook": "Offer a payment plan, close more jobs",
-      "script": "You lose big jobs not because the price is wrong, but because the customer can't write one big check today. Offer financing. A five thousand dollar job becomes a hundred bucks a month, and suddenly it's a yes. The financing company takes a small cut, you get paid in full up front, and the homeowner does the repair they were putting off. It's not about being cheap. It's about being possible. Follow Booked Job.",
-      "description": "You're losing jobs to the size of the check, not the price. Do you offer financing? 👇 #contractor #sales #trades",
-      "video": "site/reels/financing.mp4"
     },
     {
       "id": "ad-summit",

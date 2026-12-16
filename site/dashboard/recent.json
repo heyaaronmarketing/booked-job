@@ -1,40 +1,70 @@
 {
-  "updated": "2026-12-16T06:21",
+  "updated": "2026-12-16T15:56",
   "posts": [
     {
-      "ts": "2026-12-16T06:19:05",
+      "ts": "2026-12-16T15:54:40",
+      "channel": "facebook",
+      "item": "card-ftc",
+      "url": null
+    },
+    {
+      "ts": "2026-12-16T15:54:36",
+      "channel": "ig",
+      "item": "carousel-leadsites",
+      "url": null
+    },
+    {
+      "ts": "2026-12-16T15:53:52",
+      "channel": "mastodon",
+      "item": "card-rev-roof",
+      "url": null
+    },
+    {
+      "ts": "2026-12-16T15:53:48",
+      "channel": "mastodon",
+      "item": "ai-google-posts-do-they-actually-rank",
+      "url": "https://mastodon.social/@bookedjob/117798209376667579"
+    },
+    {
+      "ts": "2026-12-16T15:53:46",
+      "channel": "telegraph",
+      "item": "ai-google-posts-do-they-actually-rank",
+      "url": "https://telegra.ph/Do-AI-Google-Business-Posts-Actual"
+    },
+    {
+      "ts": "2026-12-16T15:53:45",
       "channel": "tumblr",
-      "item": "bj-favor",
+      "item": "bj-stars",
       "url": null
     },
     {
-      "ts": "2026-12-16T06:19:03",
+      "ts": "2026-12-16T15:53:43",
       "channel": "bluesky",
-      "item": "bj-ftc",
+      "item": "bj-cpl",
       "url": null
     },
     {
-      "ts": "2026-12-16T06:18:59",
-      "channel": "tiktok",
+      "ts": "2026-12-16T15:52:20",
+      "channel": "linkedin",
       "item": "pod-ep02-invisible",
       "url": null
     },
     {
-      "ts": "2026-12-16T06:18:59",
-      "channel": "linkedin",
-      "item": "pod-ep02-howmany",
+      "ts": "2026-12-16T15:52:19",
+      "channel": "tiktok",
+      "item": "pod-ep01-verdict",
       "url": null
     },
     {
-      "ts": "2026-12-16T06:18:58",
+      "ts": "2026-12-16T15:52:18",
       "channel": "ig",
-      "item": "bj-wordpress",
+      "item": "bj-first10k",
       "url": null
     },
     {
-      "ts": "2026-12-16T06:18:22",
+      "ts": "2026-12-16T15:51:25",
       "channel": "facebook",
-      "item": "bj-freecheck",
+      "item": "bj-fakemaps",
       "url": null
     }
   ]

@@ -4,11 +4,12 @@
       "card-cpbj",
       "card-angi",
       "card-reviews",
-      "card-rev-plumb"
+      "card-rev-plumb",
+      "card-rev-roof"
     ],
-    "last_iso": "2026-12-15T19:14:27",
+    "last_iso": "2026-12-16T15:53:49",
     "day": {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "count": 1
     }
   },
@@ -16,9 +17,9 @@
     "posted": [
       "carousel-leadsites"
     ],
-    "last_iso": "2026-12-15T19:14:27",
+    "last_iso": "2026-12-16T15:53:49",
     "day": {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "count": 1
     }
   },
@@ -31,11 +32,12 @@
       "card-rev-roof",
       "card-rev-elec",
       "card-rev-paint",
-      "card-speed"
+      "card-speed",
+      "card-ftc"
     ],
-    "last_iso": "2026-12-15T19:14:27",
+    "last_iso": "2026-12-16T15:53:49",
     "day": {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "count": 1
     }
   }
