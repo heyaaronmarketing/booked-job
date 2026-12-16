@@ -2,6 +2,12 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@websitebuilders.bsky.social**: Your landscaping/roofing/plumbing business is leaving money on the table. No website = no calls from Google. We build done-for-you sites + SEO + AI chatbots that answer calls 24/7. Local service owner
+  → https://bsky.app/profile/websitebuilders.bsky.social/post/3n4o5gz33nd25
+
+- **@websitebuilders.bsky.social**: Your landscaping/roofing/HVAC business gets 3-5 calls a week from your website. We build done-for-you sites with SEO, AI chatbots that answer questions 24/7, and automations that actually convert. Rea
+  → https://bsky.app/profile/websitebuilders.bsky.social/post/3n4qnvw3mhs2x
+
 - **@imnotgreat.bsky.social**: What is the weirdest analytical phenomenon you've encountered for the show?
 And
 Do you have any advice/resources for starting an equitable and fair business in the skilled trades? I want to start a co
@@ -192,11 +198,3 @@ https://newisty.com/blog/spacex-president-gwynne-shotwell-says-skilled-trades-wo
 
 - **@carterenterprise.bsky.social**: Those AI SEO steps are worth testing in the field. When you test them for a local business, who does AI name near you for the service they sell?
   → https://bsky.app/profile/carterenterprise.bsky.social/post/3n3n5it22vk2n
-
-- **@welcomelegacy.bsky.social**: Make room for the business work.
-Free lawn care startup guide:
-https://jameswelcomesteamwob7244.myclickfunnels.com/build-your-legacy?utm_source=bluesky&utm_medium=organic_social&utm_campaign=wealth_fu
-  → https://bsky.app/profile/welcomelegacy.bsky.social/post/3n3pxra7bg32y
-
-- **@refigman.bsky.social**: As a small business owner, white male, a college education, skilled in the trades, more than any white male group in the USA, we’re discriminated against the most in an attempt to bring required balan
-  → https://bsky.app/profile/refigman.bsky.social/post/3len6bblir22y

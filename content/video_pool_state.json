@@ -37,11 +37,12 @@
       "bj-rev-plumb",
       "bj-rev-roof",
       "bj-rev-elec",
-      "bj-rev-paint"
+      "bj-rev-paint",
+      "bj-cheapbid"
     ],
-    "last_iso": "2026-12-13T11:36:54",
+    "last_iso": "2026-12-15T19:13:13",
     "day": {
-      "date": "2026-12-13",
+      "date": "2026-12-15",
       "count": 1
     }
   },
@@ -56,11 +57,12 @@
       "pod-ep02-system",
       "pod-ep02-fake",
       "pod-ep02-onetap",
-      "pod-ep02-peak"
+      "pod-ep02-peak",
+      "pod-ep02-howmany"
     ],
-    "last_iso": "2026-12-13T11:36:54",
+    "last_iso": "2026-12-15T19:13:13",
     "day": {
-      "date": "2026-12-13",
+      "date": "2026-12-15",
       "count": 1
     }
   },
@@ -74,11 +76,12 @@
       "pod-ep03-lie",
       "pod-ep02-system",
       "pod-ep02-fake",
-      "pod-ep02-onetap"
+      "pod-ep02-onetap",
+      "pod-ep02-peak"
     ],
-    "last_iso": "2026-12-13T11:36:54",
+    "last_iso": "2026-12-15T19:13:13",
     "day": {
-      "date": "2026-12-13",
+      "date": "2026-12-15",
       "count": 1
     }
   },
@@ -126,11 +129,12 @@
       "bj-first10k",
       "bj-yelp",
       "bj-anon98",
-      "bj-missedcall"
+      "bj-missedcall",
+      "bj-stormchaser"
     ],
-    "last_iso": "2026-12-13T11:36:54",
+    "last_iso": "2026-12-15T19:13:13",
     "day": {
-      "date": "2026-12-13",
+      "date": "2026-12-15",
       "count": 1
     }
   },
@@ -168,11 +172,12 @@
       "bj-reviews",
       "bj-trade",
       "bj-slow",
-      "bj-cpbj"
+      "bj-cpbj",
+      "bj-speed"
     ],
-    "last_iso": "2026-12-13T11:36:54",
+    "last_iso": "2026-12-15T19:13:13",
     "day": {
-      "date": "2026-12-13",
+      "date": "2026-12-15",
       "count": 1
     }
   },
@@ -219,11 +224,12 @@
       "bj-slow",
       "bj-cpbj",
       "bj-speed",
-      "bj-ftc"
+      "bj-ftc",
+      "bj-cpl"
     ],
-    "last_iso": "2026-12-13T11:36:54",
+    "last_iso": "2026-12-15T19:13:13",
     "day": {
-      "date": "2026-12-13",
+      "date": "2026-12-15",
       "count": 1
     }
   }

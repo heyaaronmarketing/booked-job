@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T04:57:16Z",
+  "updated": "2026-12-16T01:01:54Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -78,7 +78,7 @@
     "tags": [
       {
         "tag": "#homeimprovement",
-        "uses": 17,
+        "uses": 22,
         "link": "https://mastodon.social/tags/homeimprovement"
       },
       {
@@ -88,8 +88,18 @@
       },
       {
         "tag": "#plumbing",
-        "uses": 9,
+        "uses": 7,
         "link": "https://mastodon.social/tags/plumbing"
+      },
+      {
+        "tag": "#PlumbingJonesboroAR",
+        "uses": 7,
+        "link": "https://mastodon.social/tags/PlumbingJonesboroAR"
+      },
+      {
+        "tag": "#contractors",
+        "uses": 7,
+        "link": "https://mastodon.social/tags/contractors"
       },
       {
         "tag": "#hvacr",
@@ -97,18 +107,8 @@
         "link": "https://mastodon.social/tags/hvacr"
       },
       {
-        "tag": "#PlumbingJonesboroAR",
-        "uses": 6,
-        "link": "https://mastodon.social/tags/PlumbingJonesboroAR"
-      },
-      {
-        "tag": "#contractors",
-        "uses": 6,
-        "link": "https://mastodon.social/tags/contractors"
-      },
-      {
         "tag": "#roofing",
-        "uses": 4,
+        "uses": 5,
         "link": "https://mastodon.social/tags/roofing"
       },
       {
@@ -140,7 +140,7 @@
     "accounts": [
       {
         "handle": "@BusinessInsider@flipboard.com",
-        "followers": 470840,
+        "followers": 471064,
         "link": "https://flipboard.com/@BusinessInsider"
       },
       {
@@ -150,22 +150,22 @@
       },
       {
         "handle": "@officialhomeofhorror@threads.net",
-        "followers": 34050,
+        "followers": 34049,
         "link": "https://threads.net/@officialhomeofhorror/"
       },
       {
         "handle": "@homeassistant@fosstodon.org",
-        "followers": 23951,
+        "followers": 23979,
         "link": "https://fosstodon.org/@homeassistant"
       },
       {
         "handle": "@homeimprovement@lemmy.world",
-        "followers": 10849,
+        "followers": 10848,
         "link": "https://lemmy.world/c/homeimprovement"
       },
       {
         "handle": "@home-page-newyorktimes@flipboard.com",
-        "followers": 8450,
+        "followers": 8451,
         "link": "https://flipboard.com/@newyorktimes/home-page-91uottdbz"
       },
       {
@@ -175,7 +175,7 @@
       },
       {
         "handle": "@business-bloomberg@flipboard.com",
-        "followers": 2353,
+        "followers": 2354,
         "link": "https://flipboard.com/@bloomberg/business-oojh6r0lz"
       },
       {
@@ -201,7 +201,7 @@
     {
       "handle": "@hungcontractor.bsky.social",
       "display": "Hung contractor",
-      "followers": 8705,
+      "followers": 8707,
       "desc": "…",
       "link": "https://bsky.app/profile/hungcontractor.bsky.social"
     },
@@ -236,7 +236,7 @@
     {
       "handle": "@hvac66.bsky.social",
       "display": "William🇨🇦",
-      "followers": 1629,
+      "followers": 1630,
       "desc": "🇨🇦 🍁Windsor Ontario. Worn out service tech. Proud grandpa and lucky husband. Liberal. Manager. Teacher. Vaxed to the max",
       "link": "https://bsky.app/profile/hvac66.bsky.social"
     },
