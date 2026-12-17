@@ -2,6 +2,13 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@thebossross.bsky.social**: The plumber at the door. I open wearing a mask & tell him he doesn't need to worry, I'm not ill.
+Immediately his reply: "So why are you wearing it?"
+
+I want to say: This is none of your business.
+Inst
+  → https://bsky.app/profile/thebossross.bsky.social/post/3n4tvyyju7s2a
+
 - **@clientswing.bsky.social**: Everyone says "exclusive." Why is ClientSwing different? We don't sell leads, so we gain nothing by handing your homeowner to someone else. Ads for 1 contractor per trade, per area.
 
 clientswing.com
@@ -194,8 +201,3 @@ https://youtu.be/
 
 This electrician was inside a panel when a homeowner called about dead outlets. AVA, his virtual receptionist, answered and started booking the job. 
   → https://bsky.app/profile/fixfoxai.bsky.social/post/3n3fcivbouj2l
-
-- **@electriccaraust.bsky.social**: 🚙⚡ Can an electric ute really cut it as a working vehicle?
-After 1 yr ownership, an Electrician tells it like it is!
-Real-world range, carrying heavy equipment, charging in remote areas & running cost
-  → https://bsky.app/profile/electriccaraust.bsky.social/post/3n3ycichwuk2n
