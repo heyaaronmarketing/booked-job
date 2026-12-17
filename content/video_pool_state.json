@@ -65,12 +65,13 @@
       "pod-ep02-invisible",
       "pod-ep01-verdict",
       "pod-ep01-speed",
-      "pod-ep01-starter"
+      "pod-ep01-starter",
+      "pod-ep01-ftc"
     ],
-    "last_iso": "2026-12-17T10:39:39",
+    "last_iso": "2026-12-17T15:18:58",
     "day": {
       "date": "2026-12-17",
-      "count": 1
+      "count": 2
     }
   },
   "linkedin": {
@@ -88,12 +89,13 @@
       "pod-ep02-howmany",
       "pod-ep02-invisible",
       "pod-ep01-verdict",
-      "pod-ep01-speed"
+      "pod-ep01-speed",
+      "pod-ep01-starter"
     ],
-    "last_iso": "2026-12-17T10:39:39",
+    "last_iso": "2026-12-17T15:18:58",
     "day": {
       "date": "2026-12-17",
-      "count": 1
+      "count": 2
     }
   },
   "facebook": {
@@ -191,12 +193,13 @@
       "bj-ftc",
       "bj-cpl",
       "bj-favor",
-      "bj-stars"
+      "bj-stars",
+      "bj-ai"
     ],
-    "last_iso": "2026-12-17T10:39:39",
+    "last_iso": "2026-12-17T15:18:58",
     "day": {
       "date": "2026-12-17",
-      "count": 1
+      "count": 2
     }
   },
   "telegram": {
@@ -247,12 +250,13 @@
       "bj-favor",
       "bj-stars",
       "bj-ai",
-      "bj-scam"
+      "bj-scam",
+      "bj-rev-hvac"
     ],
-    "last_iso": "2026-12-17T10:39:39",
+    "last_iso": "2026-12-17T15:18:58",
     "day": {
       "date": "2026-12-17",
-      "count": 1
+      "count": 2
     }
   }
 }
