@@ -1,70 +1,34 @@
 {
-  "updated": "2026-12-16T15:56",
+  "updated": "2026-12-16T20:19",
   "posts": [
     {
-      "ts": "2026-12-16T15:54:40",
-      "channel": "facebook",
-      "item": "card-ftc",
-      "url": null
-    },
-    {
-      "ts": "2026-12-16T15:54:36",
-      "channel": "ig",
-      "item": "carousel-leadsites",
-      "url": null
-    },
-    {
-      "ts": "2026-12-16T15:53:52",
+      "ts": "2026-12-16T20:17:08",
       "channel": "mastodon",
-      "item": "card-rev-roof",
+      "item": "card-rev-elec",
       "url": null
     },
     {
-      "ts": "2026-12-16T15:53:48",
-      "channel": "mastodon",
-      "item": "ai-google-posts-do-they-actually-rank",
-      "url": "https://mastodon.social/@bookedjob/117798209376667579"
-    },
-    {
-      "ts": "2026-12-16T15:53:46",
-      "channel": "telegraph",
-      "item": "ai-google-posts-do-they-actually-rank",
-      "url": "https://telegra.ph/Do-AI-Google-Business-Posts-Actual"
-    },
-    {
-      "ts": "2026-12-16T15:53:45",
+      "ts": "2026-12-16T20:17:05",
       "channel": "tumblr",
-      "item": "bj-stars",
+      "item": "bj-ai",
       "url": null
     },
     {
-      "ts": "2026-12-16T15:53:43",
+      "ts": "2026-12-16T20:17:02",
       "channel": "bluesky",
-      "item": "bj-cpl",
+      "item": "bj-favor",
       "url": null
     },
     {
-      "ts": "2026-12-16T15:52:20",
+      "ts": "2026-12-16T20:16:59",
       "channel": "linkedin",
-      "item": "pod-ep02-invisible",
-      "url": null
-    },
-    {
-      "ts": "2026-12-16T15:52:19",
-      "channel": "tiktok",
       "item": "pod-ep01-verdict",
       "url": null
     },
     {
-      "ts": "2026-12-16T15:52:18",
-      "channel": "ig",
-      "item": "bj-first10k",
-      "url": null
-    },
-    {
-      "ts": "2026-12-16T15:51:25",
-      "channel": "facebook",
-      "item": "bj-fakemaps",
+      "ts": "2026-12-16T20:16:58",
+      "channel": "tiktok",
+      "item": "pod-ep01-speed",
       "url": null
     }
   ]

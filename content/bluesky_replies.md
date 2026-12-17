@@ -2,6 +2,28 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@truenews1.bsky.social**: Own a cleaning, landscaping or trades business? Dozens of new government contracts open every week. See them every morning on the True News Bid Board, free when you subscribe to the briefing.
+
+#Contra
+  → https://bsky.app/profile/truenews1.bsky.social/post/3n4sr2bgeqj2e
+
+- **@zencan.bsky.social**: Does he want to own a business that trades and redeems tokens for cash? Because the FIRST thing UBI provides, it’s in the name even, is income.
+
+He has some big brain dumbass ideas about stuff.
+  → https://bsky.app/profile/zencan.bsky.social/post/3n4srjivsfs2x
+
+- **@refigman.bsky.social**: As a small business owner, white male, a college education, skilled in the trades, more than any white male group in the USA, we’re discriminated against the most in an attempt to bring required balan
+  → https://bsky.app/profile/refigman.bsky.social/post/3len6bblir22y
+
+- **@premarcu.bsky.social**: Rebuilt a quote-drafting flow for a small trades business.
+
+V1 wrote clean professional quotes. The owner rewrote every one.
+
+So I fed it his own past emails and had it copy his phrasing, not mine.
+
+A
+  → https://bsky.app/profile/premarcu.bsky.social/post/3mzuhohmb6x26
+
 - **@alproconstruction.bsky.social**: Planning work in Oakland, NJ? Al-Pro Construction LLC, a general contractor, reviews drainage, grade, soil, access, and existing construction before estimating. Contact us to discuss the right work se
   → https://bsky.app/profile/alproconstruction.bsky.social/post/3n4qg27bjn62x
 
@@ -181,22 +203,3 @@ Ottawa is committing nearly $6 billion to skilled trades training while offering
 
 #constructor #handyman #mechanic #remodeling #renovation #sitetemplates #themeforest #architecture #business #pl
   → https://bsky.app/profile/stylelib.org/post/3n3tu56ohlm2n
-
-- **@gohirevirtual.bsky.social**: Plumbing owners: if you could hand off one behind-the-scenes task tomorrow, what would it be? Scheduling, email, records, or customer follow-ups? A Virtual Assistant can take on all of them. gohirevir
-  → https://bsky.app/profile/gohirevirtual.bsky.social/post/3n3uyvqjwyf26
-
-- **@stylelib.org**: Hmend – Home Maintenance  Repair Service HTML Template
-
- https://stylelib.org/?p=196964 
-
-#handyman #home #painting #renovation #service #sitetemplates #themeforest #business #plumber #corporate #main
-  → https://bsky.app/profile/stylelib.org/post/3n3wbat6q4s2y
-
-- **@sundayk.bsky.social**: Indeed, it seems that skilled trades are in great shortage. 
-Trained Talking Heads? There seems to be an excess there.
-  → https://bsky.app/profile/sundayk.bsky.social/post/3n3xal4szjs2g
-
-- **@jbiznews.bsky.social**: Welders vs. rocket scientists? SpaceX president says the company’s skilled tradespeople earn more money than starting engineers
-
-The U.S. economy already needs hundreds of thousands of skilled trades 
-  → https://bsky.app/profile/jbiznews.bsky.social/post/3n3xetzaoey27

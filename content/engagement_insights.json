@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-16T15:39",
+  "generated": "2026-12-16T20:15",
   "min_views_for_rank": 20,
   "channels": {
     "FB Reels": {
       "posts": 25,
-      "views": 4930,
-      "engagements": 4,
-      "er": 0.08
+      "views": 4857,
+      "engagements": 3,
+      "er": 0.06
     },
     "YT Shorts": {
       "posts": 25,
@@ -97,21 +97,21 @@
     },
     {
       "channel": "FB Reels",
-      "id": "1009662104891298",
-      "caption": "You need 519 Google reviews to rank #1 in HVAC. Most shops have 12. The guy beating you didn't do better work \u2014 he just asked.\n\n\ud83d\udc47 Drop your ",
-      "views": 253,
-      "reactions": 1,
+      "id": "1712785090475572",
+      "caption": "Shady lead companies clone your Maps listing, grab your calls, and sell your customers back to you. Search your own name \u2014 if there are two ",
+      "views": 107,
+      "reactions": 0,
       "comments": 0,
       "shares": 0,
-      "engagements": 1,
-      "er": 0.4,
-      "date": "2026-11-25"
+      "engagements": 0,
+      "er": 0.0,
+      "date": "2026-12-16"
     },
     {
       "channel": "FB Reels",
       "id": "1192088193273540",
       "caption": "That free HVAC check isn't free \u2014 it's a sales funnel. The tech is paid to find $4,000 of problems on a system that's fine. Honest work cost",
-      "views": 644,
+      "views": 717,
       "reactions": 0,
       "comments": 0,
       "shares": 0,

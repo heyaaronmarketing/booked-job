@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T15:39",
+  "updated": "2026-12-16T20:15",
   "goals": {
     "label": "Month 2 \u2014 Convert the audience we built",
     "end": "2026-08-27",
@@ -137,7 +137,7 @@
   "instagram": {
     "connected": true,
     "followers": 1,
-    "media": 796
+    "media": 799
   },
   "email": {
     "subscribers": 165
@@ -178,8 +178,8 @@
     },
     "cloudflare": {
       "pageviews_daily": 997,
-      "pageviews_weekly": 7559,
-      "pageviews_monthly": 13080
+      "pageviews_weekly": 7695,
+      "pageviews_monthly": 13216
     },
     "total_clicks": 0,
     "total_impressions": 5,
@@ -196,7 +196,7 @@
     },
     "tiktok": {
       "name": "bookedjob",
-      "posts": 44,
+      "posts": 43,
       "views": 13,
       "reactions": 3,
       "comments": 0,
@@ -469,7 +469,7 @@
     {
       "name": "Blogger",
       "status": "live",
-      "count": 160,
+      "count": 161,
       "unit": "posts",
       "grade": "B",
       "group": "content"
@@ -485,7 +485,7 @@
     {
       "name": "Telegraph",
       "status": "live",
-      "count": 160,
+      "count": 161,
       "unit": "posts",
       "grade": "B",
       "group": "content"
@@ -493,9 +493,9 @@
     {
       "name": "Bluesky",
       "status": "live",
-      "count": 45,
+      "count": 46,
       "unit": "posts",
-      "followers": 414,
+      "followers": 415,
       "grade": "A",
       "group": "social",
       "likes": 13
@@ -503,7 +503,7 @@
     {
       "name": "Mastodon",
       "status": "live",
-      "count": 160,
+      "count": 161,
       "unit": "posts",
       "followers": 0,
       "grade": "F",
@@ -605,7 +605,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 12
+        "count": 10
       },
       {
         "type": "Polls",
@@ -635,7 +635,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 12
+        "count": 10
       },
       {
         "type": "Long video",
@@ -691,7 +691,7 @@
       {
         "type": "Native video",
         "status": "live",
-        "count": 11
+        "count": 12
       },
       {
         "type": "Articles",
@@ -722,19 +722,19 @@
       {
         "type": "Posts",
         "status": "live",
-        "count": 45
+        "count": 46
       },
       {
         "type": "Video",
         "status": "live",
-        "count": 27
+        "count": 28
       }
     ],
     "Mastodon": [
       {
         "type": "Posts",
         "status": "live",
-        "count": 160
+        "count": 161
       },
       {
         "type": "Video",
@@ -786,7 +786,7 @@
       {
         "type": "Video",
         "status": "live",
-        "count": 29
+        "count": 30
       }
     ]
   },
@@ -830,11 +830,11 @@
   "funnel": {
     "reach": 33746,
     "engagement": 4,
-    "audience": 603,
-    "cr_clicks": 243
+    "audience": 604,
+    "cr_clicks": 248
   },
   "trends": {
-    "audience": 9,
+    "audience": 10,
     "engagement": -1,
     "email": 0,
     "reach": -2299
@@ -848,12 +848,12 @@
       },
       {
         "label": "Total Clicks",
-        "value": 243,
+        "value": 248,
         "grade": "B"
       },
       {
         "label": "Total Posts",
-        "value": 1758,
+        "value": 1762,
         "grade": "A"
       },
       {
@@ -863,7 +863,7 @@
       },
       {
         "label": "Audience Size",
-        "value": 603,
+        "value": 604,
         "grade": "B"
       },
       {
@@ -873,6 +873,6 @@
       }
     ],
     "overall": "B",
-    "summary": "Strong. 603 audience and 243 clicks to Consent Resolve \u2014 this is working. To hit an A: scale the winning channels, push reach (ads + video), and fix the funnel's weakest stage."
+    "summary": "Strong. 604 audience and 248 clicks to Consent Resolve \u2014 this is working. To hit an A: scale the winning channels, push reach (ads + video), and fix the funnel's weakest stage."
   }
 }
