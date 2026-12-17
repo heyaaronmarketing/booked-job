@@ -2,6 +2,21 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@clientswing.bsky.social**: Everyone says "exclusive." Why is ClientSwing different? We don't sell leads, so we gain nothing by handing your homeowner to someone else. Ads for 1 contractor per trade, per area.
+
+clientswing.com
+  → https://bsky.app/profile/clientswing.bsky.social/post/3n4l5voze3a2f
+
+- **@we-run-ads.bsky.social**: Roofing owners: who actually wins the job?
+
+Not the best-reviewed roofer. Not the cheapest. Over 40% of roofing leads go to the FIRST contractor who responds.
+
+Fix: an instant reply the second a homeo
+  → https://bsky.app/profile/we-run-ads.bsky.social/post/3n4py34wtck2h
+
+- **@rexautomaton.bsky.social**: Why hasn't this roofer grown in ten years? Every estimate goes through the owner. An auto text says "we got your request." Ours keeps talking until the estimate is booked. For an HVAC contractor: afte
+  → https://bsky.app/profile/rexautomaton.bsky.social/post/3n4sccogxca2s
+
 - **@truenews1.bsky.social**: Own a cleaning, landscaping or trades business? Dozens of new government contracts open every week. See them every morning on the True News Bid Board, free when you subscribe to the briefing.
 
 #Contra
@@ -184,22 +199,3 @@ This electrician was inside a panel when a homeowner called about dead outlets. 
 After 1 yr ownership, an Electrician tells it like it is!
 Real-world range, carrying heavy equipment, charging in remote areas & running cost
   → https://bsky.app/profile/electriccaraust.bsky.social/post/3n3ycichwuk2n
-
-- **@searchers.com**: Found this one in western Wisconsin: a heating and cooling company that has been open since 1935.
-
-$4.8M sales, $1M SDE, 15 full-time staff. Asking $2.4M with real estate.
-
-It still makes its own shee
-  → https://bsky.app/profile/searchers.com/post/3n3zj4vfl5p2r
-
-- **@alonghurst.bsky.social**: Canada’s budget 2026 invests billions in the trades, but what about nurses and care workers?
-
-Ottawa is committing nearly $6 billion to skilled trades training while offering comparatively little supp
-  → https://bsky.app/profile/alonghurst.bsky.social/post/3n3zqy2yvn22n
-
-- **@stylelib.org**: Wood Workshop – Carpenter and Craftman HTML Template
-
- https://stylelib.org/?p=285775 
-
-#constructor #handyman #mechanic #remodeling #renovation #sitetemplates #themeforest #architecture #business #pl
-  → https://bsky.app/profile/stylelib.org/post/3n3tu56ohlm2n
