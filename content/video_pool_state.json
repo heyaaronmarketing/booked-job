@@ -41,12 +41,13 @@
       "bj-cheapbid",
       "bj-wordpress",
       "bj-first10k",
-      "bj-yelp"
+      "bj-yelp",
+      "bj-anon98"
     ],
-    "last_iso": "2026-12-17T10:39:39",
+    "last_iso": "2026-12-17T19:36:39",
     "day": {
       "date": "2026-12-17",
-      "count": 1
+      "count": 2
     }
   },
   "tiktok": {
@@ -66,12 +67,13 @@
       "pod-ep01-verdict",
       "pod-ep01-speed",
       "pod-ep01-starter",
-      "pod-ep01-ftc"
+      "pod-ep01-ftc",
+      "pod-ep01-refunds"
     ],
-    "last_iso": "2026-12-17T15:18:58",
+    "last_iso": "2026-12-17T19:36:39",
     "day": {
       "date": "2026-12-17",
-      "count": 2
+      "count": 3
     }
   },
   "linkedin": {
@@ -90,12 +92,13 @@
       "pod-ep02-invisible",
       "pod-ep01-verdict",
       "pod-ep01-speed",
-      "pod-ep01-starter"
+      "pod-ep01-starter",
+      "pod-ep01-ftc"
     ],
-    "last_iso": "2026-12-17T15:18:58",
+    "last_iso": "2026-12-17T19:36:39",
     "day": {
       "date": "2026-12-17",
-      "count": 2
+      "count": 3
     }
   },
   "facebook": {
@@ -146,12 +149,13 @@
       "bj-stormchaser",
       "bj-freecheck",
       "bj-fakemaps",
-      "bj-agency12k"
+      "bj-agency12k",
+      "bj-reviews50"
     ],
-    "last_iso": "2026-12-17T10:39:39",
+    "last_iso": "2026-12-17T19:36:39",
     "day": {
       "date": "2026-12-17",
-      "count": 1
+      "count": 2
     }
   },
   "pinterest": {
@@ -194,12 +198,13 @@
       "bj-cpl",
       "bj-favor",
       "bj-stars",
-      "bj-ai"
+      "bj-ai",
+      "bj-scam"
     ],
-    "last_iso": "2026-12-17T15:18:58",
+    "last_iso": "2026-12-17T19:36:39",
     "day": {
       "date": "2026-12-17",
-      "count": 2
+      "count": 3
     }
   },
   "telegram": {
@@ -251,12 +256,13 @@
       "bj-stars",
       "bj-ai",
       "bj-scam",
-      "bj-rev-hvac"
+      "bj-rev-hvac",
+      "bj-rev-plumb"
     ],
-    "last_iso": "2026-12-17T15:18:58",
+    "last_iso": "2026-12-17T19:36:39",
     "day": {
       "date": "2026-12-17",
-      "count": 2
+      "count": 3
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T21:07:28Z",
+  "updated": "2026-12-18T01:24:45Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -78,18 +78,13 @@
     "tags": [
       {
         "tag": "#homeimprovement",
-        "uses": 27,
+        "uses": 23,
         "link": "https://mastodon.social/tags/homeimprovement"
       },
       {
         "tag": "#hvac",
-        "uses": 15,
+        "uses": 16,
         "link": "https://mastodon.social/tags/hvac"
-      },
-      {
-        "tag": "#plumbing",
-        "uses": 12,
-        "link": "https://mastodon.social/tags/plumbing"
       },
       {
         "tag": "#contractors",
@@ -97,19 +92,24 @@
         "link": "https://mastodon.social/tags/contractors"
       },
       {
+        "tag": "#plumbing",
+        "uses": 10,
+        "link": "https://mastodon.social/tags/plumbing"
+      },
+      {
         "tag": "#PlumbingJonesboroAR",
-        "uses": 8,
+        "uses": 6,
         "link": "https://mastodon.social/tags/PlumbingJonesboroAR"
       },
       {
-        "tag": "#hvacr",
-        "uses": 7,
-        "link": "https://mastodon.social/tags/hvacr"
+        "tag": "#roofing",
+        "uses": 6,
+        "link": "https://mastodon.social/tags/roofing"
       },
       {
-        "tag": "#roofing",
-        "uses": 7,
-        "link": "https://mastodon.social/tags/roofing"
+        "tag": "#hvacr",
+        "uses": 5,
+        "link": "https://mastodon.social/tags/hvacr"
       },
       {
         "tag": "#PlumbingUpgrades",
@@ -140,7 +140,7 @@
     "accounts": [
       {
         "handle": "@BusinessInsider@flipboard.com",
-        "followers": 471199,
+        "followers": 471198,
         "link": "https://flipboard.com/@BusinessInsider"
       },
       {
@@ -155,7 +155,7 @@
       },
       {
         "handle": "@homeassistant@fosstodon.org",
-        "followers": 24029,
+        "followers": 24030,
         "link": "https://fosstodon.org/@homeassistant"
       },
       {
@@ -165,17 +165,17 @@
       },
       {
         "handle": "@home-page-newyorktimes@flipboard.com",
-        "followers": 8451,
+        "followers": 8450,
         "link": "https://flipboard.com/@newyorktimes/home-page-91uottdbz"
       },
       {
         "handle": "@BusinessPunk@flipboard.com",
-        "followers": 7262,
+        "followers": 7263,
         "link": "https://flipboard.com/@BusinessPunk"
       },
       {
         "handle": "@business-bloomberg@flipboard.com",
-        "followers": 2356,
+        "followers": 2357,
         "link": "https://flipboard.com/@bloomberg/business-oojh6r0lz"
       },
       {
@@ -185,7 +185,7 @@
       },
       {
         "handle": "@Noshir",
-        "followers": 736,
+        "followers": 737,
         "link": "https://mastodon.social/@Noshir"
       }
     ]

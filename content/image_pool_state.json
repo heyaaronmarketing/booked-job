@@ -8,12 +8,13 @@
       "card-rev-roof",
       "card-rev-elec",
       "card-rev-paint",
-      "card-speed"
+      "card-speed",
+      "card-ftc"
     ],
-    "last_iso": "2026-12-17T15:19:09",
+    "last_iso": "2026-12-17T19:38:00",
     "day": {
       "date": "2026-12-17",
-      "count": 2
+      "count": 3
     }
   },
   "ig": {
@@ -37,12 +38,13 @@
       "card-rev-paint",
       "card-speed",
       "card-ftc",
-      "card-stars"
+      "card-stars",
+      "card-ai"
     ],
-    "last_iso": "2026-12-17T10:40:47",
+    "last_iso": "2026-12-17T19:38:00",
     "day": {
       "date": "2026-12-17",
-      "count": 1
+      "count": 2
     }
   }
 }
