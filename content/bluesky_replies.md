@@ -2,6 +2,19 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@carterenterprise.bsky.social**: Those AI SEO steps are worth testing in the field. When you test them for a local business, who does AI name near you for the service they sell?
+  → https://bsky.app/profile/carterenterprise.bsky.social/post/3n3n5it22vk2n
+
+- **@welcomelegacy.bsky.social**: Make room for the business work.
+Free lawn care startup guide:
+https://jameswelcomesteamwob7244.myclickfunnels.com/build-your-legacy?utm_source=bluesky&utm_medium=organic_social&utm_campaign=wealth_fu
+  → https://bsky.app/profile/welcomelegacy.bsky.social/post/3n3pxra7bg32y
+
+- **@stocktitan.net**: #PACB PacBio Announces Appointments of Brian Donnelly as Chief Business Officer and Neil Ward as Senior Vice President, Global S…
+
+https://www.stocktitan.net/news/PACB/pac-bio-announces-appointments-o
+  → https://bsky.app/profile/stocktitan.net/post/3n44aersanh2g
+
 - **@thebossross.bsky.social**: The plumber at the door. I open wearing a mask & tell him he doesn't need to worry, I'm not ill.
 Immediately his reply: "So why are you wearing it?"
 
@@ -186,18 +199,3 @@ Then a competitor reports it, Google edits or suspends the listing, and years of
 
 https://www.youtube.com/sho
   → https://bsky.app/profile/caseysseo.bsky.social/post/3n33jo3obkg2i
-
-- **@quiborafortrades.bsky.social**: Wire down at 11:38pm: the electrician's website gives its own safety instruction first.
-
-https://www.quibora.com/request-demo/?utm_source=bluesky&utm_medium=social&utm_campaign=set1&utm_content=s1-001
-  → https://bsky.app/profile/quiborafortrades.bsky.social/post/3n35ysqhdxu2a
-
-- **@caseysseo.bsky.social**: Searching for an electrician near Lookout Mountain? Golden locals check the map pack first. Your Google Business Profile needs to match the work you actually do. #CaseysSEO #MapPack
-
-https://youtu.be/
-  → https://bsky.app/profile/caseysseo.bsky.social/post/3n3akbs65bt2z
-
-- **@fixfoxai.bsky.social**: If you own an electrical company, listen to this.
-
-This electrician was inside a panel when a homeowner called about dead outlets. AVA, his virtual receptionist, answered and started booking the job. 
-  → https://bsky.app/profile/fixfoxai.bsky.social/post/3n3fcivbouj2l

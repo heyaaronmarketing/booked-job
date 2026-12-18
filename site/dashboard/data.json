@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T02:02",
+  "updated": "2026-12-18T08:56",
   "goals": {
     "label": "Month 2 \u2014 Convert the audience we built",
     "end": "2026-08-27",
@@ -178,8 +178,8 @@
     },
     "cloudflare": {
       "pageviews_daily": 632,
-      "pageviews_weekly": 7068,
-      "pageviews_monthly": 14086
+      "pageviews_weekly": 7265,
+      "pageviews_monthly": 14283
     },
     "total_clicks": 0,
     "total_impressions": 4,
@@ -196,7 +196,7 @@
     },
     "tiktok": {
       "name": "bookedjob",
-      "posts": 46,
+      "posts": 45,
       "views": 14,
       "reactions": 3,
       "comments": 0,
@@ -421,7 +421,7 @@
     {
       "name": "Blog",
       "status": "live",
-      "count": 161,
+      "count": 162,
       "unit": "articles",
       "grade": "B",
       "group": "content"
@@ -493,9 +493,9 @@
     {
       "name": "Bluesky",
       "status": "live",
-      "count": 51,
+      "count": 52,
       "unit": "posts",
-      "followers": 418,
+      "followers": 419,
       "grade": "A",
       "group": "social",
       "likes": 14
@@ -605,7 +605,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 16
+        "count": 18
       },
       {
         "type": "Polls",
@@ -635,7 +635,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 16
+        "count": 18
       },
       {
         "type": "Long video",
@@ -722,7 +722,7 @@
       {
         "type": "Posts",
         "status": "live",
-        "count": 51
+        "count": 52
       },
       {
         "type": "Video",
@@ -830,11 +830,11 @@
   "funnel": {
     "reach": 33674,
     "engagement": 4,
-    "audience": 607,
-    "cr_clicks": 256
+    "audience": 608,
+    "cr_clicks": 258
   },
   "trends": {
-    "audience": 12,
+    "audience": 13,
     "engagement": -1,
     "email": 0,
     "reach": -1893
@@ -848,12 +848,12 @@
       },
       {
         "label": "Total Clicks",
-        "value": 256,
+        "value": 258,
         "grade": "B"
       },
       {
         "label": "Total Posts",
-        "value": 1767,
+        "value": 1769,
         "grade": "A"
       },
       {
@@ -863,7 +863,7 @@
       },
       {
         "label": "Audience Size",
-        "value": 607,
+        "value": 608,
         "grade": "B"
       },
       {
@@ -873,6 +873,6 @@
       }
     ],
     "overall": "B",
-    "summary": "Strong. 607 audience and 256 clicks to Consent Resolve \u2014 this is working. To hit an A: scale the winning channels, push reach (ads + video), and fix the funnel's weakest stage."
+    "summary": "Strong. 608 audience and 258 clicks to Consent Resolve \u2014 this is working. To hit an A: scale the winning channels, push reach (ads + video), and fix the funnel's weakest stage."
   }
 }
