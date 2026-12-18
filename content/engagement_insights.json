@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-18T13:41",
+  "generated": "2026-12-18T17:35",
   "min_views_for_rank": 20,
   "channels": {
     "FB Reels": {
       "posts": 25,
-      "views": 4509,
+      "views": 4654,
       "engagements": 3,
-      "er": 0.07
+      "er": 0.06
     },
     "YT Shorts": {
       "posts": 25,
@@ -99,7 +99,7 @@
       "channel": "FB Reels",
       "id": "2084008205638357",
       "caption": "Most contractors set up their Google Business Profile once and never touch it. Post weekly, answer every review, load photos, list every ser",
-      "views": 40,
+      "views": 185,
       "reactions": 0,
       "comments": 0,
       "shares": 0,

@@ -2,6 +2,11 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@babayaga25.bsky.social**: Sure. But you could say that about any company in a high demand field.
+
+"Don't use this service because the business might become a monopoly eventually" isn't going to seriously dissuade anyone in dem
+  → https://bsky.app/profile/babayaga25.bsky.social/post/3n4xp2264ws22
+
 - **@suncontract.org**: What do a solar roof, a battery in the garage and a buyer for your surplus power have in common? Us. ☀️
 One platform to buy and sell renewable energy directly: an open marketplace and smart energy sha
   → https://bsky.app/profile/suncontract.org/post/3n4wq4t6rps2x
@@ -197,6 +202,3 @@ So The FAA Fiasco Is Like The Reflecting Pool Fiasco. The Wrong Contractor For T
 
 https://examscholar.com/real-estate/what-to-do-after-passing-the-real-estate-exam/?sp
   → https://bsky.app/profile/examscholar.com/post/3n2jsoixzh22v
-
-- **@danneidle.bsky.social**: But for anyone running a business, be they a plumber or a large multinational, tax complexity has a cost. HMRC has estimated the annual admin cost for taxpayers at £15.4bn/year
-  → https://bsky.app/profile/danneidle.bsky.social/post/3n3qvr4z7ao23

@@ -11,12 +11,13 @@
       "card-speed",
       "card-ftc",
       "card-stars",
-      "card-ai"
+      "card-ai",
+      "card-anon98"
     ],
-    "last_iso": "2026-12-18T13:53:10",
+    "last_iso": "2026-12-18T17:49:08",
     "day": {
       "date": "2026-12-18",
-      "count": 2
+      "count": 3
     }
   },
   "ig": {
@@ -42,12 +43,13 @@
       "card-ftc",
       "card-stars",
       "card-ai",
-      "card-anon98"
+      "card-anon98",
+      "card-missedcall"
     ],
-    "last_iso": "2026-12-18T09:09:21",
+    "last_iso": "2026-12-18T17:49:08",
     "day": {
       "date": "2026-12-18",
-      "count": 1
+      "count": 2
     }
   }
 }
