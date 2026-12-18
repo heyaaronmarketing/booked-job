@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T01:24:45Z",
+  "updated": "2026-12-18T08:02:21Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -88,7 +88,7 @@
       },
       {
         "tag": "#contractors",
-        "uses": 12,
+        "uses": 14,
         "link": "https://mastodon.social/tags/contractors"
       },
       {
@@ -140,7 +140,7 @@
     "accounts": [
       {
         "handle": "@BusinessInsider@flipboard.com",
-        "followers": 471198,
+        "followers": 471199,
         "link": "https://flipboard.com/@BusinessInsider"
       },
       {
@@ -175,7 +175,7 @@
       },
       {
         "handle": "@business-bloomberg@flipboard.com",
-        "followers": 2357,
+        "followers": 2358,
         "link": "https://flipboard.com/@bloomberg/business-oojh6r0lz"
       },
       {
@@ -194,14 +194,14 @@
     {
       "handle": "@handymanken.bsky.social",
       "display": "Ken",
-      "followers": 10890,
+      "followers": 10891,
       "desc": "A handyman, problem solver, husband, father, grandfather, American, democrat, disappointed person",
       "link": "https://bsky.app/profile/handymanken.bsky.social"
     },
     {
       "handle": "@hungcontractor.bsky.social",
       "display": "Hung contractor",
-      "followers": 8708,
+      "followers": 8709,
       "desc": "…",
       "link": "https://bsky.app/profile/hungcontractor.bsky.social"
     },
@@ -229,7 +229,7 @@
     {
       "handle": "@cocksroade.bsky.social",
       "display": "Handyman",
-      "followers": 1918,
+      "followers": 1920,
       "desc": "In Palm Springs  February -March ish Hit me up  if you need a handyman work in the future.    Also  started Loveseat . A",
       "link": "https://bsky.app/profile/cocksroade.bsky.social"
     },
@@ -257,7 +257,7 @@
     {
       "handle": "@dndwithplumbing.bsky.social",
       "display": "Dungeons With Plumbing (Runic Press)",
-      "followers": 1078,
+      "followers": 1079,
       "desc": "TTRPG content creator (Danny), a little too obsessed with the details. Part of the Runic Press collective. Wokeness is j",
       "link": "https://bsky.app/profile/dndwithplumbing.bsky.social"
     },

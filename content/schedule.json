@@ -564,7 +564,8 @@
       "slug": "what-field-service-software-actually-saves-you",
       "series": "The Software Desk",
       "go_live": "2026-12-18",
-      "status": "pending"
+      "status": "live",
+      "published": "2026-12-18"
     },
     {
       "slug": "holiday-downtime-website-fixes",

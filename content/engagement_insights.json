@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-17T19:24",
+  "generated": "2026-12-18T02:02",
   "min_views_for_rank": 20,
   "channels": {
     "FB Reels": {
       "posts": 25,
-      "views": 4688,
+      "views": 4678,
       "engagements": 3,
       "er": 0.06
     },
@@ -16,9 +16,9 @@
     },
     "TikTok": {
       "posts": 1,
-      "views": 13,
+      "views": 14,
       "engagements": 3,
-      "er": 23.08
+      "er": 21.43
     }
   },
   "post_count": 51,
@@ -97,6 +97,18 @@
     },
     {
       "channel": "FB Reels",
+      "id": "1491833065659196",
+      "caption": "Text every happy customer the day after with a direct link. Ask in person before you pull off the drive. People say yes when you make it eas",
+      "views": 228,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagements": 0,
+      "er": 0.0,
+      "date": "2026-12-18"
+    },
+    {
+      "channel": "FB Reels",
       "id": "1712785090475572",
       "caption": "Shady lead companies clone your Maps listing, grab your calls, and sell your customers back to you. Search your own name \u2014 if there are two ",
       "views": 166,
@@ -106,33 +118,9 @@
       "engagements": 0,
       "er": 0.0,
       "date": "2026-12-16"
-    },
-    {
-      "channel": "FB Reels",
-      "id": "1192088193273540",
-      "caption": "That free HVAC check isn't free \u2014 it's a sales funnel. The tech is paid to find $4,000 of problems on a system that's fine. Honest work cost",
-      "views": 747,
-      "reactions": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagements": 0,
-      "er": 0.0,
-      "date": "2026-12-16"
     }
   ],
   "bottom": [
-    {
-      "channel": "FB Reels",
-      "id": "1170522612007818",
-      "caption": "Demand triples Feb\u2192July then falls off a cliff. Everybody markets in July when it's easy. The winners market in February.\n\n\ud83d\udc47 Who's already d",
-      "views": 238,
-      "reactions": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagements": 0,
-      "er": 0.0,
-      "date": "2026-11-26"
-    },
     {
       "channel": "FB Reels",
       "id": "1795032361791268",
@@ -210,6 +198,18 @@
       "id": "1773264373736351",
       "caption": "Roofers \u2014 just 144 reviews to rank #1 on Google. One season of asking. Your competition isn't. Go take the top spot.\n\n\ud83d\udc47 Roofers \u2014 you asking",
       "views": 94,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagements": 0,
+      "er": 0.0,
+      "date": "2026-12-06"
+    },
+    {
+      "channel": "FB Reels",
+      "id": "1171645612091794",
+      "caption": "Electricians \u2014 only 64 reviews to rank #1 on Google. Lowest bar in the trades. So why aren't you at the top?\n\n\ud83d\udc47 Electricians \u2014 how many revi",
+      "views": 174,
       "reactions": 0,
       "comments": 0,
       "shares": 0,
