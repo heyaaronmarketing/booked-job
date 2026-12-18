@@ -70,12 +70,13 @@
       "pod-ep01-starter",
       "pod-ep01-ftc",
       "pod-ep01-refunds",
-      "pod-ep01-cost"
+      "pod-ep01-cost",
+      "pod-ep01-wrongnum"
     ],
-    "last_iso": "2026-12-18T09:07:59",
+    "last_iso": "2026-12-18T13:53:01",
     "day": {
       "date": "2026-12-18",
-      "count": 1
+      "count": 2
     }
   },
   "linkedin": {
@@ -96,12 +97,13 @@
       "pod-ep01-speed",
       "pod-ep01-starter",
       "pod-ep01-ftc",
-      "pod-ep01-refunds"
+      "pod-ep01-refunds",
+      "pod-ep01-cost"
     ],
-    "last_iso": "2026-12-18T09:07:59",
+    "last_iso": "2026-12-18T13:53:01",
     "day": {
       "date": "2026-12-18",
-      "count": 1
+      "count": 2
     }
   },
   "facebook": {
@@ -204,12 +206,13 @@
       "bj-stars",
       "bj-ai",
       "bj-scam",
-      "bj-rev-hvac"
+      "bj-rev-hvac",
+      "bj-rev-plumb"
     ],
-    "last_iso": "2026-12-18T09:07:59",
+    "last_iso": "2026-12-18T13:53:01",
     "day": {
       "date": "2026-12-18",
-      "count": 1
+      "count": 2
     }
   },
   "telegram": {
@@ -263,12 +266,13 @@
       "bj-scam",
       "bj-rev-hvac",
       "bj-rev-plumb",
-      "bj-rev-roof"
+      "bj-rev-roof",
+      "bj-rev-elec"
     ],
-    "last_iso": "2026-12-18T09:07:59",
+    "last_iso": "2026-12-18T13:53:01",
     "day": {
       "date": "2026-12-18",
-      "count": 1
+      "count": 2
     }
   }
 }

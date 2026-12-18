@@ -10,12 +10,13 @@
       "card-rev-paint",
       "card-speed",
       "card-ftc",
-      "card-stars"
+      "card-stars",
+      "card-ai"
     ],
-    "last_iso": "2026-12-18T09:09:21",
+    "last_iso": "2026-12-18T13:53:10",
     "day": {
       "date": "2026-12-18",
-      "count": 1
+      "count": 2
     }
   },
   "ig": {

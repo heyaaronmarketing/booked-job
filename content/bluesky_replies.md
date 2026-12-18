@@ -2,6 +2,20 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@suncontract.org**: What do a solar roof, a battery in the garage and a buyer for your surplus power have in common? Us. ☀️
+One platform to buy and sell renewable energy directly: an open marketplace and smart energy sha
+  → https://bsky.app/profile/suncontract.org/post/3n4wq4t6rps2x
+
+- **@kazwan.bsky.social**: E-Home Household Service Holdings Limited (Nasda...
+
+https://ohsem.me/2026/12/e-home-household-service-holdings-limited-nasdaq-ejh-announces-subsidiary-signs-three-year-rmb1-5-billion-whole-home-smart
+  → https://bsky.app/profile/kazwan.bsky.social/post/3n4x24nreto2p
+
+- **@getpinnacleai.bsky.social**: You're on a roof, a new customer calls, and your phone rings out. What happens next?
+
+https://getpinnacle.ai/blog/speed-to-lead-plan-home-service-business
+  → https://bsky.app/profile/getpinnacleai.bsky.social/post/3n4xafhomxs2h
+
 - **@carterenterprise.bsky.social**: Those AI SEO steps are worth testing in the field. When you test them for a local business, who does AI name near you for the service they sell?
   → https://bsky.app/profile/carterenterprise.bsky.social/post/3n3n5it22vk2n
 
@@ -186,16 +200,3 @@ https://examscholar.com/real-estate/what-to-do-after-passing-the-real-estate-exa
 
 - **@danneidle.bsky.social**: But for anyone running a business, be they a plumber or a large multinational, tax complexity has a cost. HMRC has estimated the annual admin cost for taxpayers at £15.4bn/year
   → https://bsky.app/profile/danneidle.bsky.social/post/3n3qvr4z7ao23
-
-- **@sakibquraisheseo.bsky.social**: Adding 'Best Plumber Dallas' to your Google Business name might bump you up for a while.
-
-Then a competitor reports it, Google edits or suspends the listing, and years of rankings go with it. Keywords
-  → https://bsky.app/profile/sakibquraisheseo.bsky.social/post/3n3rnip4nrl2t
-
-- **@carterenterprise.bsky.social**: Two towns over is the part that matters. A plumber can own the block around the shop and still miss half the calls. When you check a business like that, do you test from the towns where the calls come
-  → https://bsky.app/profile/carterenterprise.bsky.social/post/3n44bq64fwc22
-
-- **@caseysseo.bsky.social**: Electrician near 10th St in Greeley? Your Google Business Profile should match the work and areas you actually cover. Call 719-639-8238. caseysseo.com #LocalSEO #GreeleyCO
-
-https://www.youtube.com/sho
-  → https://bsky.app/profile/caseysseo.bsky.social/post/3n33jo3obkg2i

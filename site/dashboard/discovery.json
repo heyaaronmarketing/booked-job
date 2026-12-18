@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T14:56:34Z",
+  "updated": "2026-12-18T19:41:35Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -83,12 +83,12 @@
       },
       {
         "tag": "#hvac",
-        "uses": 16,
+        "uses": 17,
         "link": "https://mastodon.social/tags/hvac"
       },
       {
         "tag": "#contractors",
-        "uses": 15,
+        "uses": 16,
         "link": "https://mastodon.social/tags/contractors"
       },
       {
@@ -102,14 +102,14 @@
         "link": "https://mastodon.social/tags/PlumbingJonesboroAR"
       },
       {
+        "tag": "#roofing",
+        "uses": 7,
+        "link": "https://mastodon.social/tags/roofing"
+      },
+      {
         "tag": "#hvacr",
         "uses": 6,
         "link": "https://mastodon.social/tags/hvacr"
-      },
-      {
-        "tag": "#roofing",
-        "uses": 6,
-        "link": "https://mastodon.social/tags/roofing"
       },
       {
         "tag": "#PlumbingUpgrades",
@@ -140,12 +140,12 @@
     "accounts": [
       {
         "handle": "@BusinessInsider@flipboard.com",
-        "followers": 471199,
+        "followers": 471200,
         "link": "https://flipboard.com/@BusinessInsider"
       },
       {
         "handle": "@FamilyHandyman@flipboard.com",
-        "followers": 36857,
+        "followers": 37007,
         "link": "https://flipboard.com/@FamilyHandyman"
       },
       {
@@ -155,7 +155,7 @@
       },
       {
         "handle": "@homeassistant@fosstodon.org",
-        "followers": 24032,
+        "followers": 24033,
         "link": "https://fosstodon.org/@homeassistant"
       },
       {
@@ -208,7 +208,7 @@
     {
       "handle": "@hndymn.bsky.social",
       "display": "HandymanNick",
-      "followers": 4444,
+      "followers": 4445,
       "desc": "Married pig faggot growing its hole, spreading some love and ffinding its tribe| 18+ | FF | piss | cum | big toys | big ",
       "link": "https://bsky.app/profile/hndymn.bsky.social"
     },
@@ -229,14 +229,14 @@
     {
       "handle": "@cocksroade.bsky.social",
       "display": "Handyman",
-      "followers": 1920,
+      "followers": 1921,
       "desc": "In Palm Springs  February -March ish Hit me up  if you need a handyman work in the future.    Also  started Loveseat . A",
       "link": "https://bsky.app/profile/cocksroade.bsky.social"
     },
     {
       "handle": "@hvac66.bsky.social",
       "display": "William🇨🇦",
-      "followers": 1633,
+      "followers": 1634,
       "desc": "🇨🇦 🍁Windsor Ontario. Worn out service tech. Proud grandpa and lucky husband. Liberal. Manager. Teacher. Vaxed to the max",
       "link": "https://bsky.app/profile/hvac66.bsky.social"
     },

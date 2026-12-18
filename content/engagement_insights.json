@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-18T08:56",
+  "generated": "2026-12-18T13:41",
   "min_views_for_rank": 20,
   "channels": {
     "FB Reels": {
       "posts": 25,
-      "views": 4681,
+      "views": 4509,
       "engagements": 3,
-      "er": 0.06
+      "er": 0.07
     },
     "YT Shorts": {
       "posts": 25,
@@ -97,9 +97,9 @@
     },
     {
       "channel": "FB Reels",
-      "id": "1491833065659196",
-      "caption": "Text every happy customer the day after with a direct link. Ask in person before you pull off the drive. People say yes when you make it eas",
-      "views": 229,
+      "id": "2084008205638357",
+      "caption": "Most contractors set up their Google Business Profile once and never touch it. Post weekly, answer every review, load photos, list every ser",
+      "views": 40,
       "reactions": 0,
       "comments": 0,
       "shares": 0,
@@ -109,30 +109,18 @@
     },
     {
       "channel": "FB Reels",
-      "id": "1712785090475572",
-      "caption": "Shady lead companies clone your Maps listing, grab your calls, and sell your customers back to you. Search your own name \u2014 if there are two ",
-      "views": 166,
+      "id": "1491833065659196",
+      "caption": "Text every happy customer the day after with a direct link. Ask in person before you pull off the drive. People say yes when you make it eas",
+      "views": 229,
       "reactions": 0,
       "comments": 0,
       "shares": 0,
       "engagements": 0,
       "er": 0.0,
-      "date": "2026-12-16"
+      "date": "2026-12-18"
     }
   ],
   "bottom": [
-    {
-      "channel": "FB Reels",
-      "id": "1795032361791268",
-      "caption": "A booked job from Angi runs you $542. The same job from a Google ad? $168. Stop renting your business from a website.\n\n\ud83d\udc47 Worst you've paid a",
-      "views": 212,
-      "reactions": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagements": 0,
-      "er": 0.0,
-      "date": "2026-11-27"
-    },
     {
       "channel": "FB Reels",
       "id": "1161003503000881",
@@ -216,6 +204,18 @@
       "engagements": 0,
       "er": 0.0,
       "date": "2026-12-06"
+    },
+    {
+      "channel": "FB Reels",
+      "id": "4649354675353085",
+      "caption": "Painters \u2014 109 reviews to rank #1 on Google. Every finished job is a review you forgot to ask for. Snap a photo, ask on the spot.\n\n\ud83d\udc47 Painter",
+      "views": 153,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagements": 0,
+      "er": 0.0,
+      "date": "2026-12-07"
     }
   ],
   "note": "ER = (reactions+comments+shares)/views, %. 'top' = hooks that earned a reaction when seen; feed these patterns into new posts. Everything near 0 = reach without resonance (content problem)."

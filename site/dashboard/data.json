@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T08:56",
+  "updated": "2026-12-18T13:41",
   "goals": {
     "label": "Month 2 \u2014 Convert the audience we built",
     "end": "2026-08-27",
@@ -41,9 +41,9 @@
       {
         "label": "FB engagement",
         "icon": "\ud83d\udd25",
-        "current": 4,
+        "current": 3,
         "target": 60,
-        "pct": 7,
+        "pct": 5,
         "on_track": false
       },
       {
@@ -111,7 +111,7 @@
   },
   "content": {
     "posts_published": 73,
-    "reactions": 4,
+    "reactions": 3,
     "comments": 0,
     "shares": 0,
     "reels_published": 57,
@@ -137,7 +137,7 @@
   "instagram": {
     "connected": true,
     "followers": 1,
-    "media": 803
+    "media": 806
   },
   "email": {
     "subscribers": 165
@@ -178,8 +178,8 @@
     },
     "cloudflare": {
       "pageviews_daily": 632,
-      "pageviews_weekly": 7265,
-      "pageviews_monthly": 14283
+      "pageviews_weekly": 7728,
+      "pageviews_monthly": 14746
     },
     "total_clicks": 0,
     "total_impressions": 4,
@@ -443,7 +443,7 @@
       "group": "social",
       "views": 1752,
       "followers": 20,
-      "likes": 4
+      "likes": 3
     },
     {
       "name": "Instagram",
@@ -452,7 +452,7 @@
       "unit": "posts",
       "grade": "B",
       "group": "social",
-      "views": 466,
+      "views": 472,
       "followers": 1
     },
     {
@@ -469,7 +469,7 @@
     {
       "name": "Blogger",
       "status": "live",
-      "count": 161,
+      "count": 162,
       "unit": "posts",
       "grade": "B",
       "group": "content"
@@ -485,7 +485,7 @@
     {
       "name": "Telegraph",
       "status": "live",
-      "count": 161,
+      "count": 162,
       "unit": "posts",
       "grade": "B",
       "group": "content"
@@ -493,17 +493,17 @@
     {
       "name": "Bluesky",
       "status": "live",
-      "count": 52,
+      "count": 53,
       "unit": "posts",
-      "followers": 419,
+      "followers": 421,
       "grade": "A",
       "group": "social",
-      "likes": 14
+      "likes": 24
     },
     {
       "name": "Mastodon",
       "status": "live",
-      "count": 161,
+      "count": 162,
       "unit": "posts",
       "followers": 0,
       "grade": "F",
@@ -605,7 +605,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 18
+        "count": 20
       },
       {
         "type": "Polls",
@@ -635,7 +635,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 18
+        "count": 20
       },
       {
         "type": "Long video",
@@ -691,7 +691,7 @@
       {
         "type": "Native video",
         "status": "live",
-        "count": 16
+        "count": 17
       },
       {
         "type": "Articles",
@@ -722,19 +722,19 @@
       {
         "type": "Posts",
         "status": "live",
-        "count": 52
+        "count": 53
       },
       {
         "type": "Video",
         "status": "live",
-        "count": 32
+        "count": 33
       }
     ],
     "Mastodon": [
       {
         "type": "Posts",
         "status": "live",
-        "count": 161
+        "count": 162
       },
       {
         "type": "Video",
@@ -786,7 +786,7 @@
       {
         "type": "Video",
         "status": "live",
-        "count": 34
+        "count": 35
       }
     ]
   },
@@ -828,16 +828,16 @@
     }
   ],
   "funnel": {
-    "reach": 33674,
-    "engagement": 4,
-    "audience": 608,
+    "reach": 33687,
+    "engagement": 3,
+    "audience": 610,
     "cr_clicks": 258
   },
   "trends": {
-    "audience": 13,
-    "engagement": -1,
+    "audience": 15,
+    "engagement": -2,
     "email": 0,
-    "reach": -1893
+    "reach": -1880
   },
   "mafia": {
     "metrics": [
@@ -853,7 +853,7 @@
       },
       {
         "label": "Total Posts",
-        "value": 1769,
+        "value": 1773,
         "grade": "A"
       },
       {
@@ -863,16 +863,16 @@
       },
       {
         "label": "Audience Size",
-        "value": 608,
+        "value": 610,
         "grade": "B"
       },
       {
         "label": "Engagement",
-        "value": 4,
+        "value": 3,
         "grade": "F"
       }
     ],
     "overall": "B",
-    "summary": "Strong. 608 audience and 258 clicks to Consent Resolve \u2014 this is working. To hit an A: scale the winning channels, push reach (ads + video), and fix the funnel's weakest stage."
+    "summary": "Strong. 610 audience and 258 clicks to Consent Resolve \u2014 this is working. To hit an A: scale the winning channels, push reach (ads + video), and fix the funnel's weakest stage."
   }
 }

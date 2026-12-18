@@ -1,70 +1,34 @@
 {
-  "updated": "2026-12-18T09:12",
+  "updated": "2026-12-18T13:55",
   "posts": [
     {
-      "ts": "2026-12-18T09:10:19",
-      "channel": "facebook",
-      "item": "card-anon98",
-      "url": null
-    },
-    {
-      "ts": "2026-12-18T09:10:16",
-      "channel": "ig",
-      "item": "carousel-leadsites",
-      "url": null
-    },
-    {
-      "ts": "2026-12-18T09:09:29",
+      "ts": "2026-12-18T13:53:14",
       "channel": "mastodon",
-      "item": "card-stars",
+      "item": "card-ai",
       "url": null
     },
     {
-      "ts": "2026-12-18T09:09:21",
-      "channel": "mastodon",
-      "item": "what-field-service-software-actually-saves-you",
-      "url": "https://mastodon.social/@bookedjob/117807943584424688"
-    },
-    {
-      "ts": "2026-12-18T09:09:17",
-      "channel": "telegraph",
-      "item": "what-field-service-software-actually-saves-you",
-      "url": "https://telegra.ph/What-Field-Service-Software-Actually-Saves-You-12-18"
-    },
-    {
-      "ts": "2026-12-18T09:09:15",
+      "ts": "2026-12-18T13:53:09",
       "channel": "tumblr",
-      "item": "bj-rev-roof",
+      "item": "bj-rev-elec",
       "url": null
     },
     {
-      "ts": "2026-12-18T09:09:12",
+      "ts": "2026-12-18T13:53:06",
       "channel": "bluesky",
-      "item": "bj-rev-hvac",
+      "item": "bj-rev-plumb",
       "url": null
     },
     {
-      "ts": "2026-12-18T09:09:09",
+      "ts": "2026-12-18T13:53:03",
       "channel": "linkedin",
-      "item": "pod-ep01-refunds",
-      "url": null
-    },
-    {
-      "ts": "2026-12-18T09:09:08",
-      "channel": "tiktok",
       "item": "pod-ep01-cost",
       "url": null
     },
     {
-      "ts": "2026-12-18T09:09:06",
-      "channel": "ig",
-      "item": "bj-missedcall",
-      "url": null
-    },
-    {
-      "ts": "2026-12-18T09:08:25",
-      "channel": "facebook",
-      "item": "bj-gbp",
+      "ts": "2026-12-18T13:53:02",
+      "channel": "tiktok",
+      "item": "pod-ep01-wrongnum",
       "url": null
     }
   ]

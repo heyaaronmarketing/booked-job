@@ -167,6 +167,19 @@
       "video": "site/reels/referrals.mp4"
     },
     {
+      "id": "gbp-billboard",
+      "hook": "Your Google profile is a billboard you're ignoring",
+      "script": "You've got a Google Business Profile you set up once in 2019 and never touched. That's a billboard on the busiest road in town, and you left it blank. Post a job photo every week. Answer every review. Keep your hours right. It's free, it's five minutes, and it's the single biggest thing that decides whether you show up when someone searches your trade near me. Follow Booked Job.",
+      "description": "Your Google Business Profile is a free billboard. When did you last post on it? 👇 #localSEO #contractor #trades",
+      "video": "site/reels/gbp-billboard.mp4"
+    },
+    {
+      "id": "pod-clip-turd",
+      "hook": "New podcast: Get Booked, Not F***ed",
+      "description": "Two old tradesmen and an idiot apprentice talking real shop marketing. Episode 1 is live — listen free, link/podcast. 🎧 #contractor #trades #podcast @PlayMorePods #PodcastsOnAmazonMusic",
+      "video": "content/podcast/clips/clip1-turd.mp4"
+    },
+    {
       "id": "low-bid",
       "hook": "The cheapest bid costs the most",
       "script": "Ever lose a job to a guy half your price? Let him have it. Here's what happens next. He lowballs the bid to win it, then cuts corners to survive it. The customer pays twice. Once for the cheap job, once for you to fix it. Your price isn't high. It's honest. Don't chase the bottom. Follow Booked Job.",
@@ -186,13 +199,6 @@
       "description": "Buying leads is rent. What are you building that they can't shut off? 👇 #contractor #leads #localseo"
     },
     {
-      "id": "gbp-billboard",
-      "hook": "Your Google profile is a billboard you're ignoring",
-      "script": "You've got a Google Business Profile you set up once in 2019 and never touched. That's a billboard on the busiest road in town, and you left it blank. Post a job photo every week. Answer every review. Keep your hours right. It's free, it's five minutes, and it's the single biggest thing that decides whether you show up when someone searches your trade near me. Follow Booked Job.",
-      "description": "Your Google Business Profile is a free billboard. When did you last post on it? 👇 #localSEO #contractor #trades",
-      "video": "site/reels/gbp-billboard.mp4"
-    },
-    {
       "id": "estimate-noshow",
       "hook": "Stop giving free estimates to tire-kickers",
       "script": "You drove forty minutes for an estimate and they weren't even home. Sound familiar? Here's the filter. Before you book the estimate, ask two questions. What's the timeline, and is this in the budget you had in mind? The serious customers answer easy. The tire-kickers get weird. That two-minute phone call just saved you a tank of gas and half a Saturday. Qualify before you drive. Follow Booked Job.",
@@ -200,10 +206,11 @@
       "video": "site/reels/estimate-noshow.mp4"
     },
     {
-      "id": "pod-clip-turd",
-      "hook": "New podcast: Get Booked, Not F***ed",
-      "description": "Two old tradesmen and an idiot apprentice talking real shop marketing. Episode 1 is live — listen free, link/podcast. 🎧 #contractor #trades #podcast @PlayMorePods #PodcastsOnAmazonMusic",
-      "video": "content/podcast/clips/clip1-turd.mp4"
+      "id": "slow-season",
+      "hook": "Slow season starts in summer",
+      "script": "Here's the trap. The phone's ringing now, so you stop marketing. Then January hits and it's dead silent. The work you book in winter was sold in summer. The time to fill the pipe is when you're busy, not when you're broke. Market in your good months. Coast through your slow ones. Follow Booked Job.",
+      "description": "The busy season is exactly when you should be marketing. Most shops learn this in January. #contractor #smallbusiness",
+      "video": "site/reels/slow-season.mp4"
     },
     {
       "id": "show-up",
@@ -233,6 +240,13 @@
       "video": "site/reels/money-leaks.mp4"
     },
     {
+      "id": "youtube-expert",
+      "hook": "\"I watched a video, it looked easy\"",
+      "script": "Customer tells you, I watched a video, it looked easy. Here's what I've learned to say. It did look easy. That's exactly why I have a job. The video didn't show the corroded fitting behind the wall, the code violation, or the part that's discontinued. You're not paying me to do the easy version. You're paying me so the easy version doesn't turn into a flood at 2 a.m. Follow Booked Job.",
+      "description": "It looked easy in the video. That's the whole business model. 😅 #plumbing #electrician #contractor #trades",
+      "video": "site/reels/youtube-expert.mp4"
+    },
+    {
       "id": "pick-two",
       "hook": "Fast, cheap, or perfect — pick two",
       "script": "Customer wants it fast, cheap, and perfect. Here's the line that resets the whole conversation. You can have any two of those. Fast and cheap won't be perfect. Cheap and perfect won't be fast. Fast and perfect won't be cheap. That's not me being difficult. That's just physics. Pick your two and I'll deliver them. Follow Booked Job.",
@@ -260,18 +274,11 @@
       "video": "site/reels/last-guy.mp4"
     },
     {
-      "id": "slow-season",
-      "hook": "Slow season starts in summer",
-      "script": "Here's the trap. The phone's ringing now, so you stop marketing. Then January hits and it's dead silent. The work you book in winter was sold in summer. The time to fill the pipe is when you're busy, not when you're broke. Market in your good months. Coast through your slow ones. Follow Booked Job.",
-      "description": "The busy season is exactly when you should be marketing. Most shops learn this in January. #contractor #smallbusiness",
-      "video": "site/reels/slow-season.mp4"
-    },
-    {
-      "id": "youtube-expert",
-      "hook": "\"I watched a video, it looked easy\"",
-      "script": "Customer tells you, I watched a video, it looked easy. Here's what I've learned to say. It did look easy. That's exactly why I have a job. The video didn't show the corroded fitting behind the wall, the code violation, or the part that's discontinued. You're not paying me to do the easy version. You're paying me so the easy version doesn't turn into a flood at 2 a.m. Follow Booked Job.",
-      "description": "It looked easy in the video. That's the whole business model. 😅 #plumbing #electrician #contractor #trades",
-      "video": "site/reels/youtube-expert.mp4"
+      "id": "cheaper",
+      "hook": "\"Can you do it cheaper?\"",
+      "script": "Customer asks, can you do it cheaper? Here's the answer that stops it cold. Sure. I can use cheaper parts, skip the permit, and rush the job. Or I can do it right, once, and you never think about it again. Which one do you actually want? Cheaper isn't a price. It's a decision about who fixes it next year. Follow Booked Job for more.",
+      "description": "The one-line answer to 'can you do it cheaper?' What's yours? 👇 #pricing #contractor #trades",
+      "video": "site/reels/cheaper.mp4"
     },
     {
       "id": "warranty-expectations",
@@ -287,24 +294,10 @@
       "video": "content/podcast/clips/ad-pauls.mp4"
     },
     {
-      "id": "quick-favor",
-      "hook": "The 5-minute favor that isn't",
-      "script": "While I'm here, can you just take a quick look at this? Eight words that have cost contractors billions. There's no quick look on a paying job. You look, you touch it, you own it. Be helpful, but put it on the invoice. Your time is the product. Follow Booked Job for more.",
-      "description": "'While you're here…' — name a more expensive sentence. 👇 #trades #contractor #getpaid",
-      "video": "site/reels/quick-favor.mp4"
-    },
-    {
       "id": "clip-porno2",
       "hook": "Porno or Plumbing R2",
       "description": "The dumbest, funniest game on the trades internet — round 2. Full episodes free/podcast. 🎧 @PlayMorePods #PodcastsOnAmazonMusic",
       "video": "content/podcast/clips/clip-porno2.mp4"
-    },
-    {
-      "id": "cheaper",
-      "hook": "\"Can you do it cheaper?\"",
-      "script": "Customer asks, can you do it cheaper? Here's the answer that stops it cold. Sure. I can use cheaper parts, skip the permit, and rush the job. Or I can do it right, once, and you never think about it again. Which one do you actually want? Cheaper isn't a price. It's a decision about who fixes it next year. Follow Booked Job for more.",
-      "description": "The one-line answer to 'can you do it cheaper?' What's yours? 👇 #pricing #contractor #trades",
-      "video": "site/reels/cheaper.mp4"
     },
     {
       "id": "neighbor-guy",
@@ -312,6 +305,19 @@
       "script": "My neighbor's guy does it for half. Okay. Then call your neighbor's guy. Nine times out of ten they don't, because the half-price guy can't get to it for three weeks, or he already burned that bridge. Your price reflects that you show up, you're licensed, and you'll answer the phone if something goes wrong. Half-price gets you half of all that. Follow Booked Job.",
       "description": "'My neighbor's guy does it for half' — great, go call him. How do you handle it? 👇 #pricing #contractor #trades",
       "video": "site/reels/neighbor-guy.mp4"
+    },
+    {
+      "id": "clip-speed",
+      "hook": "Answer your phone",
+      "description": "You don't lose jobs on price — you lose them on the phone. New episode 'Answer Your Phone' free/podcast. 🎧 @PlayMorePods #PodcastsOnAmazonMusic",
+      "video": "content/podcast/clips/clip-speed.mp4"
+    },
+    {
+      "id": "quick-favor",
+      "hook": "The 5-minute favor that isn't",
+      "script": "While I'm here, can you just take a quick look at this? Eight words that have cost contractors billions. There's no quick look on a paying job. You look, you touch it, you own it. Be helpful, but put it on the invoice. Your time is the product. Follow Booked Job for more.",
+      "description": "'While you're here…' — name a more expensive sentence. 👇 #trades #contractor #getpaid",
+      "video": "site/reels/quick-favor.mp4"
     },
     {
       "id": "cash-job",
@@ -346,12 +352,6 @@
       "hook": "Porno or Plumbing R3",
       "description": "Porno or Plumbing, round 3. You decide — adult film, or real jobsite quote?/podcast 🎧 @PlayMorePods #PodcastsOnAmazonMusic",
       "video": "content/podcast/clips/clip-porno3.mp4"
-    },
-    {
-      "id": "clip-speed",
-      "hook": "Answer your phone",
-      "description": "You don't lose jobs on price — you lose them on the phone. New episode 'Answer Your Phone' free/podcast. 🎧 @PlayMorePods #PodcastsOnAmazonMusic",
-      "video": "content/podcast/clips/clip-speed.mp4"
     },
     {
       "id": "ad-summit",
