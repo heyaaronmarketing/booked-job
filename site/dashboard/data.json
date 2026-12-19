@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T09:49",
+  "updated": "2026-12-19T13:44",
   "goals": {
     "label": "Month 2 \u2014 Convert the audience we built",
     "end": "2026-08-27",
@@ -137,7 +137,7 @@
   "instagram": {
     "connected": true,
     "followers": 1,
-    "media": 807
+    "media": 810
   },
   "email": {
     "subscribers": 165
@@ -172,8 +172,8 @@
     },
     "cloudflare": {
       "pageviews_daily": 1087,
-      "pageviews_weekly": 7364,
-      "pageviews_monthly": 15517
+      "pageviews_weekly": 7464,
+      "pageviews_monthly": 15617
     },
     "total_clicks": 0,
     "total_impressions": 3,
@@ -487,9 +487,9 @@
     {
       "name": "Bluesky",
       "status": "live",
-      "count": 57,
+      "count": 1,
       "unit": "posts",
-      "followers": 420,
+      "followers": 421,
       "grade": "A",
       "group": "social",
       "likes": 26
@@ -599,7 +599,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 8
+        "count": 6
       },
       {
         "type": "Polls",
@@ -629,7 +629,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 8
+        "count": 6
       },
       {
         "type": "Long video",
@@ -685,7 +685,7 @@
       {
         "type": "Native video",
         "status": "live",
-        "count": 19
+        "count": 20
       },
       {
         "type": "Articles",
@@ -716,12 +716,12 @@
       {
         "type": "Posts",
         "status": "live",
-        "count": 57
+        "count": 1
       },
       {
         "type": "Video",
         "status": "live",
-        "count": 35
+        "count": 36
       }
     ],
     "Mastodon": [
@@ -780,7 +780,7 @@
       {
         "type": "Video",
         "status": "live",
-        "count": 37
+        "count": 38
       }
     ]
   },
@@ -824,11 +824,11 @@
   "funnel": {
     "reach": 33600,
     "engagement": 3,
-    "audience": 609,
+    "audience": 610,
     "cr_clicks": 260
   },
   "trends": {
-    "audience": 15,
+    "audience": 16,
     "engagement": -2,
     "email": 0,
     "reach": -1913
@@ -847,7 +847,7 @@
       },
       {
         "label": "Total Posts",
-        "value": 1777,
+        "value": 1721,
         "grade": "A"
       },
       {
@@ -857,7 +857,7 @@
       },
       {
         "label": "Audience Size",
-        "value": 609,
+        "value": 610,
         "grade": "B"
       },
       {
@@ -867,6 +867,6 @@
       }
     ],
     "overall": "B",
-    "summary": "Strong. 609 audience and 260 clicks to Consent Resolve \u2014 this is working. To hit an A: scale the winning channels, push reach (ads + video), and fix the funnel's weakest stage."
+    "summary": "Strong. 610 audience and 260 clicks to Consent Resolve \u2014 this is working. To hit an A: scale the winning channels, push reach (ads + video), and fix the funnel's weakest stage."
   }
 }

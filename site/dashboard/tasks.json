@@ -55,13 +55,31 @@
       "id": "bluesky-q0",
       "platform": "Bluesky",
       "emoji": "🦋",
+      "task": "Reply to @websitebuilders.bsky.social: “Your landscaping/roofing/plumbing business is leaving money on the table. No website = no …”",
+      "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
+      "link": "https://bsky.app/profile/websitebuilders.bsky.social/post/3n4o5gz33nd25",
+      "est": "2 min"
+    },
+    {
+      "id": "bluesky-q1",
+      "platform": "Bluesky",
+      "emoji": "🦋",
+      "task": "Reply to @websitebuilders.bsky.social: “Your landscaping/roofing/HVAC business gets 3-5 calls a week from your website. We build d…”",
+      "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
+      "link": "https://bsky.app/profile/websitebuilders.bsky.social/post/3n4qnvw3mhs2x",
+      "est": "2 min"
+    },
+    {
+      "id": "bluesky-q2",
+      "platform": "Bluesky",
+      "emoji": "🦋",
       "task": "Reply to @advomrkt.bsky.social: “A trusted general contractor is what Millbrae homeowners compare before a renovation. Are …”",
       "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
       "link": "https://bsky.app/profile/advomrkt.bsky.social/post/3n4xqdppcwk22",
       "est": "2 min"
     },
     {
-      "id": "bluesky-q1",
+      "id": "bluesky-q3",
       "platform": "Bluesky",
       "emoji": "🦋",
       "task": "Reply to @czrisher.bsky.social: “Who shall doubt \"the secret hid Under Cheops' pyramid\" Was that the contractor did   Cheop…”",
@@ -70,30 +88,12 @@
       "est": "2 min"
     },
     {
-      "id": "bluesky-q2",
+      "id": "bluesky-q4",
       "platform": "Bluesky",
       "emoji": "🦋",
       "task": "Reply to @wilsoncountysource.bsky.social: “Retrofitting Older Commercial HVAC Systems: What's the ROI on Aging Equipment Upgrades? - …”",
       "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
       "link": "https://bsky.app/profile/wilsoncountysource.bsky.social/post/3mv6d2vhchs2b",
-      "est": "2 min"
-    },
-    {
-      "id": "bluesky-q3",
-      "platform": "Bluesky",
-      "emoji": "🦋",
-      "task": "Reply to @handle.invalid: “If you own an HVAC, plumbing, or electrical company, when did you last check your Google B…”",
-      "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
-      "link": "https://bsky.app/profile/handle.invalid/post/3mx7ssrdqs52g",
-      "est": "2 min"
-    },
-    {
-      "id": "bluesky-q4",
-      "platform": "Bluesky",
-      "emoji": "🦋",
-      "task": "Reply to @rutherfordsource.bsky.social: “Retrofitting Older Commercial HVAC Systems: What's the ROI on Aging Equipment Upgrades?- h…”",
-      "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
-      "link": "https://bsky.app/profile/rutherfordsource.bsky.social/post/3n2t32mvobn2e",
       "est": "2 min"
     },
     {

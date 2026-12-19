@@ -2,6 +2,21 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@clientswing.bsky.social**: Everyone says "exclusive." Why is ClientSwing different? We don't sell leads, so we gain nothing by handing your homeowner to someone else. Ads for 1 contractor per trade, per area.
+
+clientswing.com
+  → https://bsky.app/profile/clientswing.bsky.social/post/3n4l5voze3a2f
+
+- **@we-run-ads.bsky.social**: Roofing owners: who actually wins the job?
+
+Not the best-reviewed roofer. Not the cheapest. Over 40% of roofing leads go to the FIRST contractor who responds.
+
+Fix: an instant reply the second a homeo
+  → https://bsky.app/profile/we-run-ads.bsky.social/post/3n4py34wtck2h
+
+- **@rexautomaton.bsky.social**: Why hasn't this roofer grown in ten years? Every estimate goes through the owner. An auto text says "we got your request." Ours keeps talking until the estimate is booked. For an HVAC contractor: afte
+  → https://bsky.app/profile/rexautomaton.bsky.social/post/3n4sccogxca2s
+
 - **@websitebuilders.bsky.social**: Your landscaping/roofing/plumbing business is leaving money on the table. No website = no calls from Google. We build done-for-you sites + SEO + AI chatbots that answer calls 24/7. Local service owner
   → https://bsky.app/profile/websitebuilders.bsky.social/post/3n4o5gz33nd25
 
@@ -173,15 +188,3 @@ AI answers draw on your website, your Google listing and what other sites say ab
 
 https://www.stocktitan.net/news/UTI/universal-technical-institute-inc-to-open-skilled-trades-campus-in-1qpfbw3
   → https://bsky.app/profile/stocktitan.net/post/3n4ulmpycf22r
-
-- **@katerosebee.bsky.social**: The drone tech industry here exists within the same conflicts any rural area weathers in the modern age:
-Which industries can consistently expand our ailing tax base, support any higher tech, skilled 
-  → https://bsky.app/profile/katerosebee.bsky.social/post/3n4vozq55722c
-
-- **@thomsontraining.bsky.social**: Is Network Cabling an Underrated Skilled Trade? Explore Its Career Opportunities
-
-Network cabling plays an important role in keeping businesses, industries, and communication systems connected. Yet, i
-  → https://bsky.app/profile/thomsontraining.bsky.social/post/3n4xj3ypgus2z
-
-- **@josh.hawn.xyz**: Why the finish trade-off? Labor cost and speed. Multi-coat plastering and solid millwork demand scarce skilled trades and long drying times. Drywall and hollow-core doors install fast at a fraction of
-  → https://bsky.app/profile/josh.hawn.xyz/post/3n4xrm4nfn22j

@@ -75,12 +75,13 @@
       "pod-ep01-cost",
       "pod-ep01-wrongnum",
       "pod-ep01-shared",
-      "bj-angi"
+      "bj-angi",
+      "bj-reviews"
     ],
-    "last_iso": "2026-12-19T10:01:02",
+    "last_iso": "2026-12-19T13:55:58",
     "day": {
       "date": "2026-12-19",
-      "count": 1
+      "count": 2
     }
   },
   "linkedin": {
@@ -104,12 +105,13 @@
       "pod-ep01-refunds",
       "pod-ep01-cost",
       "pod-ep01-wrongnum",
-      "pod-ep01-shared"
+      "pod-ep01-shared",
+      "bj-angi"
     ],
-    "last_iso": "2026-12-19T10:01:02",
+    "last_iso": "2026-12-19T13:55:58",
     "day": {
       "date": "2026-12-19",
-      "count": 1
+      "count": 2
     }
   },
   "facebook": {
@@ -217,12 +219,13 @@
       "bj-rev-hvac",
       "bj-rev-plumb",
       "bj-rev-roof",
-      "bj-rev-elec"
+      "bj-rev-elec",
+      "bj-rev-paint"
     ],
-    "last_iso": "2026-12-19T10:01:02",
+    "last_iso": "2026-12-19T13:55:58",
     "day": {
       "date": "2026-12-19",
-      "count": 1
+      "count": 2
     }
   },
   "telegram": {
@@ -279,12 +282,13 @@
       "bj-rev-roof",
       "bj-rev-elec",
       "bj-rev-paint",
-      "bj-cheapbid"
+      "bj-cheapbid",
+      "bj-wordpress"
     ],
-    "last_iso": "2026-12-19T10:01:02",
+    "last_iso": "2026-12-19T13:55:58",
     "day": {
       "date": "2026-12-19",
-      "count": 1
+      "count": 2
     }
   }
 }
