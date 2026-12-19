@@ -2,6 +2,12 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@websitebuilders.bsky.social**: Your landscaping/roofing/plumbing business is leaving money on the table. No website = no calls from Google. We build done-for-you sites + SEO + AI chatbots that answer calls 24/7. Local service owner
+  → https://bsky.app/profile/websitebuilders.bsky.social/post/3n4o5gz33nd25
+
+- **@websitebuilders.bsky.social**: Your landscaping/roofing/HVAC business gets 3-5 calls a week from your website. We build done-for-you sites with SEO, AI chatbots that answer questions 24/7, and automations that actually convert. Rea
+  → https://bsky.app/profile/websitebuilders.bsky.social/post/3n4qnvw3mhs2x
+
 - **@advomrkt.bsky.social**: A trusted general contractor is what Millbrae homeowners compare before a renovation. Are kitchen and bathroom enquiries tracked separately, so ready projects get followed up first? ADVO helps contrac
   → https://bsky.app/profile/advomrkt.bsky.social/post/3n4xqdppcwk22
 
@@ -179,15 +185,3 @@ Network cabling plays an important role in keeping businesses, industries, and c
 
 - **@josh.hawn.xyz**: Why the finish trade-off? Labor cost and speed. Multi-coat plastering and solid millwork demand scarce skilled trades and long drying times. Drywall and hollow-core doors install fast at a fraction of
   → https://bsky.app/profile/josh.hawn.xyz/post/3n4xrm4nfn22j
-
-- **@citizenptnewspa.bsky.social**: Port expansion in Philadelphia could unlock a treasure trove of skilled-trade jobs, but will local residents get the chance to seize these opportunities? 
-
-Click to read more!
-
-#PhiladelphiaCity #PA #
-  → https://bsky.app/profile/citizenptnewspa.bsky.social/post/3n4ya5j3pjr2b
-
-- **@kazwan.bsky.social**: BSH Home Appliances, Hong Kong Finance, QV Skincare, and Omnichat Showcased Agentic AI via...
-
-https://ohsem.me/2026/12/bsh-home-appliances-hong-kong-finance-qv-skincare-and-omnichat-showcased-agentic
-  → https://bsky.app/profile/kazwan.bsky.social/post/3n4qthiqs2g2i

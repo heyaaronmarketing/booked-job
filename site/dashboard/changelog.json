@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "ts": "2026-12-19T10:02",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Posted engagement to Bluesky: pricing pick two"
+    },
+    {
       "ts": "2026-12-19T04:40",
       "kind": "site",
       "icon": "🌐",
@@ -1193,12 +1199,6 @@
       "kind": "site",
       "icon": "🌐",
       "text": "Queued engagement to LinkedIn: lastguy caulk"
-    },
-    {
-      "ts": "2026-11-08T01:12",
-      "kind": "site",
-      "icon": "🌐",
-      "text": "Posted engagement to Bluesky: pricing low bid"
     }
   ]
 }
