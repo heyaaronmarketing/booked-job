@@ -2,6 +2,55 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@lostr2.bsky.social**: My general contractor says I'm not very nice and I'm lowering morale for his team.
+
+His team who chose not to clean up after themselves. Made ARTISTIC DESIGN CHANGES on their own without telling me. H
+  → https://bsky.app/profile/lostr2.bsky.social/post/3n4xgsvm4os2w
+
+- **@templatewright.bsky.social**: Agricultural contractors: is the job sheet filled in on the day?
+
+Written terms, machinery checks, rebated fuel and pesticide records. Agricultural Contractor Business Pack. £9.99. templatewright.co.u
+  → https://bsky.app/profile/templatewright.bsky.social/post/3n4zftcoyuz2w
+
+- **@carterenterprise.bsky.social**: Those AI SEO steps are worth testing in the field. When you test them for a local business, who does AI name near you for the service they sell?
+  → https://bsky.app/profile/carterenterprise.bsky.social/post/3n3n5it22vk2n
+
+- **@welcomelegacy.bsky.social**: Make room for the business work.
+Free lawn care startup guide:
+https://jameswelcomesteamwob7244.myclickfunnels.com/build-your-legacy?utm_source=bluesky&utm_medium=organic_social&utm_campaign=wealth_fu
+  → https://bsky.app/profile/welcomelegacy.bsky.social/post/3n3pxra7bg32y
+
+- **@stocktitan.net**: #PACB PacBio Announces Appointments of Brian Donnelly as Chief Business Officer and Neil Ward as Senior Vice President, Global S…
+
+https://www.stocktitan.net/news/PACB/pac-bio-announces-appointments-o
+  → https://bsky.app/profile/stocktitan.net/post/3n44aersanh2g
+
+- **@kazwan.bsky.social**: OSL BizPay vs. BVNK (2026): Choosing an Enterprise Stablecoin Payment Provider for Cross-Border...
+
+https://ohsem.me/2026/12/osl-bizpay-vs-bvnk-2026-choosing-an-enterprise-stablecoin-payment-provider-
+  → https://bsky.app/profile/kazwan.bsky.social/post/3n47j7reaog2a
+
+- **@crawlnine.bsky.social**: Try using your business website without a mouse.
+
+- Can you navigate it?
+- Find a service?
+- Submit an enquiry?
+
+Four simple accessibility checks that reveal problems a performance score might miss.
+#
+  → https://bsky.app/profile/crawlnine.bsky.social/post/3n4dhjlxhhi2j
+
+- **@extremecdnliberal.bsky.social**: Former spy chiefs warn #Carney to tread carefully with new FOREIGN SPY SERVICE
+Yeah, because the rest of the world isn’t used to Canada being in the know …
+
+Anyone who’s insecure about this has someth
+  → https://bsky.app/profile/extremecdnliberal.bsky.social/post/3n4hbitl4wk2p
+
+- **@babayaga25.bsky.social**: Sure. But you could say that about any company in a high demand field.
+
+"Don't use this service because the business might become a monopoly eventually" isn't going to seriously dissuade anyone in dem
+  → https://bsky.app/profile/babayaga25.bsky.social/post/3n4xp2264ws22
+
 - **@clientswing.bsky.social**: Everyone says "exclusive." Why is ClientSwing different? We don't sell leads, so we gain nothing by handing your homeowner to someone else. Ads for 1 contractor per trade, per area.
 
 clientswing.com
@@ -142,49 +191,3 @@ https://www.quibora.com/request-demo/?utm_source=bluesky&utm_medium=social&utm_c
 
 For more and more buyers, that answer is the shortlist. Checking a handful of real customer questions every month show
   → https://bsky.app/profile/sakibquraisheseo.bsky.social/post/3n4ibp2jfri2l
-
-- **@stylelib.org**: Fouens – Carpet Cleaning WordPress Theme
-
- https://stylelib.org/?p=208599 
-
-#cleaning #cleaningcompany #electrician #handyman #themeforest #wordpress #business #plumber #corporate #maintenance
-  → https://bsky.app/profile/stylelib.org/post/3n4ilybi35n25
-
-- **@stylelib.org**: Renovation – Repair Service, Home Maintenance Elementor WP Theme
-
- https://stylelib.org/?p=95931 
-
-#constructor #electrician #renovation #service #themeforest #wordpress #business #building #company #
-  → https://bsky.app/profile/stylelib.org/post/3n4isoucbod2m
-
-- **@stylelib.org**: The Qlean – Housekeeping  Cleaning Company WordPress Theme
-
- https://stylelib.org/?p=95925 
-
-#cleaning #electrician #handyman #plumbing #renovation #service #themeforest #themerex #wordpress #agency #
-  → https://bsky.app/profile/stylelib.org/post/3n4meonv2hf2w
-
-- **@rootkeep.family**: Who owns what in your family business? In RootKeep’s Companies module, keep shareholders, roles, assets and open questions together.
-
-The Murphys are fictional. AI illustration and real demo screens.
-
-  → https://bsky.app/profile/rootkeep.family/post/3n4mrsqiv22l5
-
-- **@flagstaffspotlight.bsky.social**: What does one business per category mean on our Flagstaff card? Only 1 plumber, 1 cleaner, 1 electrician. No competitor next to your ad.
-  → https://bsky.app/profile/flagstaffspotlight.bsky.social/post/3n4o5katqgz2l
-
-- **@localify.uk**: If someone asked ChatGPT for a good roofer, electrician or solicitor near you, would it name your business?
-
-AI answers draw on your website, your Google listing and what other sites say about you. Wh
-  → https://bsky.app/profile/localify.uk/post/3n4pi5wlb5c2h
-
-- **@managednerds.tech**: Same "electrician near me" search in Martinez and North Augusta: two different lists. Distance you can't change. Your Business Profile, service areas and matching listings you can: https://www.managed
-  → https://bsky.app/profile/managednerds.tech/post/3n4qiuslvr52i
-
-- **@marks121.bsky.social**: Planning student transportation for a school field trip? Explore safe and reliable bus rental considerations:
-  → https://bsky.app/profile/marks121.bsky.social/post/3n4tyyyjtdo2h
-
-- **@stocktitan.net**: #UTI Universal Technical Institute, Inc. to Open Skilled Trades Campus in Columbus, Ohio
-
-https://www.stocktitan.net/news/UTI/universal-technical-institute-inc-to-open-skilled-trades-campus-in-1qpfbw3
-  → https://bsky.app/profile/stocktitan.net/post/3n4ulmpycf22r

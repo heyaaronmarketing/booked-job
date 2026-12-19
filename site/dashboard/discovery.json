@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:44:40Z",
+  "updated": "2026-12-19T22:56:57Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -77,14 +77,14 @@
   "mastodon": {
     "tags": [
       {
+        "tag": "#homeimprovement",
+        "uses": 20,
+        "link": "https://mastodon.social/tags/homeimprovement"
+      },
+      {
         "tag": "#contractors",
         "uses": 19,
         "link": "https://mastodon.social/tags/contractors"
-      },
-      {
-        "tag": "#homeimprovement",
-        "uses": 19,
-        "link": "https://mastodon.social/tags/homeimprovement"
       },
       {
         "tag": "#hvac",
@@ -165,7 +165,7 @@
       },
       {
         "handle": "@home-page-newyorktimes@flipboard.com",
-        "followers": 8449,
+        "followers": 8448,
         "link": "https://flipboard.com/@newyorktimes/home-page-91uottdbz"
       },
       {
@@ -194,21 +194,21 @@
     {
       "handle": "@handymanken.bsky.social",
       "display": "Ken",
-      "followers": 10891,
+      "followers": 10892,
       "desc": "A handyman, problem solver, husband, father, grandfather, American, democrat, disappointed person",
       "link": "https://bsky.app/profile/handymanken.bsky.social"
     },
     {
       "handle": "@hungcontractor.bsky.social",
       "display": "Hung contractor",
-      "followers": 8708,
+      "followers": 8707,
       "desc": "…",
       "link": "https://bsky.app/profile/hungcontractor.bsky.social"
     },
     {
       "handle": "@hndymn.bsky.social",
       "display": "HandymanNick",
-      "followers": 4446,
+      "followers": 4445,
       "desc": "Married pig faggot growing its hole, spreading some love and ffinding its tribe| 18+ | FF | piss | cum | big toys | big ",
       "link": "https://bsky.app/profile/hndymn.bsky.social"
     },

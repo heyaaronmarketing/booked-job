@@ -14,12 +14,13 @@
       "card-ai",
       "card-anon98",
       "card-missedcall",
-      "card-trade"
+      "card-trade",
+      "carousel-leadsites"
     ],
-    "last_iso": "2026-12-19T13:56:06",
+    "last_iso": "2026-12-19T17:09:20",
     "day": {
       "date": "2026-12-19",
-      "count": 2
+      "count": 3
     }
   },
   "ig": {
@@ -47,12 +48,13 @@
       "card-ai",
       "card-anon98",
       "card-missedcall",
-      "card-trade"
+      "card-trade",
+      "carousel-leadsites"
     ],
-    "last_iso": "2026-12-19T10:02:12",
+    "last_iso": "2026-12-19T17:09:20",
     "day": {
       "date": "2026-12-19",
-      "count": 1
+      "count": 2
     }
   }
 }
