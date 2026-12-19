@@ -2,6 +2,18 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@advomrkt.bsky.social**: A trusted general contractor is what Millbrae homeowners compare before a renovation. Are kitchen and bathroom enquiries tracked separately, so ready projects get followed up first? ADVO helps contrac
+  → https://bsky.app/profile/advomrkt.bsky.social/post/3n4xqdppcwk22
+
+- **@czrisher.bsky.social**: Who shall doubt "the secret hid
+Under Cheops' pyramid"
+Was that the contractor did
+  Cheops out of several millions?
+Or that Joseph's sudden rise
+To Comptroller of Supplies
+Was a fraud of monstrous si
+  → https://bsky.app/profile/czrisher.bsky.social/post/3n4y2wod7ec2e
+
 - **@wilsoncountysource.bsky.social**: Retrofitting Older Commercial HVAC Systems: What's the ROI on Aging Equipment Upgrades? - https://wilsoncountysource.com/retrofitting-older-commercial-hvac-systems-whats-the-roi-on-aging-equipment-upg
   → https://bsky.app/profile/wilsoncountysource.bsky.social/post/3mv6d2vhchs2b
 
@@ -179,16 +191,3 @@ Click to read more!
 
 https://ohsem.me/2026/12/bsh-home-appliances-hong-kong-finance-qv-skincare-and-omnichat-showcased-agentic
   → https://bsky.app/profile/kazwan.bsky.social/post/3n4qthiqs2g2i
-
-- **@lostr2.bsky.social**: I have a LOT of reasons to be upset, depressed, defeated, exhausted, and generally over everything.
-
-But I saw a cat today! So like. How bad can things be? A CAT!!
-
-Was it in person? No.
-Was it online
-  → https://bsky.app/profile/lostr2.bsky.social/post/3n4sl4cgbe22g
-
-- **@lostr2.bsky.social**: My general contractor says I'm not very nice and I'm lowering morale for his team.
-
-His team who chose not to clean up after themselves. Made ARTISTIC DESIGN CHANGES on their own without telling me. H
-  → https://bsky.app/profile/lostr2.bsky.social/post/3n4xgsvm4os2w
