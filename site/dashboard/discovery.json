@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T23:35:31Z",
+  "updated": "2026-12-19T04:56:34Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -77,23 +77,23 @@
   "mastodon": {
     "tags": [
       {
+        "tag": "#contractors",
+        "uses": 18,
+        "link": "https://mastodon.social/tags/contractors"
+      },
+      {
         "tag": "#homeimprovement",
-        "uses": 24,
+        "uses": 18,
         "link": "https://mastodon.social/tags/homeimprovement"
       },
       {
         "tag": "#hvac",
-        "uses": 17,
+        "uses": 16,
         "link": "https://mastodon.social/tags/hvac"
       },
       {
-        "tag": "#contractors",
-        "uses": 16,
-        "link": "https://mastodon.social/tags/contractors"
-      },
-      {
         "tag": "#plumbing",
-        "uses": 11,
+        "uses": 10,
         "link": "https://mastodon.social/tags/plumbing"
       },
       {
@@ -103,12 +103,12 @@
       },
       {
         "tag": "#roofing",
-        "uses": 7,
+        "uses": 6,
         "link": "https://mastodon.social/tags/roofing"
       },
       {
         "tag": "#hvacr",
-        "uses": 6,
+        "uses": 5,
         "link": "https://mastodon.social/tags/hvacr"
       },
       {
@@ -140,7 +140,7 @@
     "accounts": [
       {
         "handle": "@BusinessInsider@flipboard.com",
-        "followers": 471200,
+        "followers": 471273,
         "link": "https://flipboard.com/@BusinessInsider"
       },
       {
@@ -194,14 +194,14 @@
     {
       "handle": "@handymanken.bsky.social",
       "display": "Ken",
-      "followers": 10891,
+      "followers": 10892,
       "desc": "A handyman, problem solver, husband, father, grandfather, American, democrat, disappointed person",
       "link": "https://bsky.app/profile/handymanken.bsky.social"
     },
     {
       "handle": "@hungcontractor.bsky.social",
       "display": "Hung contractor",
-      "followers": 8709,
+      "followers": 8708,
       "desc": "…",
       "link": "https://bsky.app/profile/hungcontractor.bsky.social"
     },
@@ -236,7 +236,7 @@
     {
       "handle": "@hvac66.bsky.social",
       "display": "William🇨🇦",
-      "followers": 1634,
+      "followers": 1633,
       "desc": "🇨🇦 🍁Windsor Ontario. Worn out service tech. Proud grandpa and lucky husband. Liberal. Manager. Teacher. Vaxed to the max",
       "link": "https://bsky.app/profile/hvac66.bsky.social"
     },

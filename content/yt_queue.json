@@ -749,18 +749,17 @@
       "video": "site/reels/pod-ep03-exclusive.mp4"
     },
     {
-      "id": "bj-favor",
-      "hook": "'While you're here…'",
-      "title": "'While you're here…' #Shorts",
-      "description": "Name a more expensive sentence than 'while you're here, can you just take a quick look?' That look is free. Your drive back isn't.\n\n👇 Worst 'while you're here' you've caught?\n\n#contractorhumor #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
+      "id": "pod-ep03-verdict",
+      "hook": "The 2 numbers every contractor tracks",
+      "title": "The 2 numbers every contractor tracks #Shorts",
+      "description": "The 2 numbers every contractor tracks\n\nFull episode + free playbook: https://booked-job.com #Shorts",
       "tags": [
-        "contractorhumor",
-        "contractorlife",
-        "smallbusiness",
-        "tradeslife",
-        "homeservices"
+        "contractor",
+        "homeservices",
+        "leadgeneration",
+        "marketing"
       ],
-      "video": "site/reels/bj-favor.mp4"
+      "video": "site/reels/pod-ep03-verdict.mp4"
     },
     {
       "id": "lesson-map-pack",
@@ -808,23 +807,24 @@
       "video": "site/reels/pod-ep02-peak.mp4"
     },
     {
-      "id": "pod-ep03-verdict",
-      "hook": "The 2 numbers every contractor tracks",
-      "title": "The 2 numbers every contractor tracks #Shorts",
-      "description": "The 2 numbers every contractor tracks\n\nFull episode + free playbook: https://booked-job.com #Shorts",
-      "tags": [
-        "contractor",
-        "homeservices",
-        "leadgeneration",
-        "marketing"
-      ],
-      "video": "site/reels/pod-ep03-verdict.mp4"
-    },
-    {
       "id": "lesson-website-job",
       "hook": "Your website has exactly one job",
       "script": "Your website has one job. Turn a visitor into a phone call. Most fail. The average contractor site converts two to three percent. Make it fast, make it mobile, put a giant tap to call number up top, show proof, and give one clear action. That's it. Follow Booked Job.",
       "title": "Why 98% Leave Your Website #shorts #smallbusiness"
+    },
+    {
+      "id": "bj-favor",
+      "hook": "'While you're here…'",
+      "title": "'While you're here…' #Shorts",
+      "description": "Name a more expensive sentence than 'while you're here, can you just take a quick look?' That look is free. Your drive back isn't.\n\n👇 Worst 'while you're here' you've caught?\n\n#contractorhumor #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
+      "tags": [
+        "contractorhumor",
+        "contractorlife",
+        "smallbusiness",
+        "tradeslife",
+        "homeservices"
+      ],
+      "video": "site/reels/bj-favor.mp4"
     },
     {
       "id": "markup-vs-margin",

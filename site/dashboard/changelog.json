@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "ts": "2026-12-18T22:58",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Posted engagement to Bluesky: biz gbp stale"
+    },
+    {
       "ts": "2026-12-18T17:49",
       "kind": "site",
       "icon": "🌐",
@@ -1193,12 +1199,6 @@
       "kind": "site",
       "icon": "🌐",
       "text": "Queued engagement to LinkedIn: pricing scope creep"
-    },
-    {
-      "ts": "2026-11-07T18:40",
-      "kind": "site",
-      "icon": "🌐",
-      "text": "Posted engagement to Bluesky: pricing insurance"
     }
   ]
 }
