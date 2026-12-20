@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T07:55:56Z",
+  "updated": "2026-12-20T14:21:58Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -77,14 +77,14 @@
   "mastodon": {
     "tags": [
       {
+        "tag": "#homeimprovement",
+        "uses": 21,
+        "link": "https://mastodon.social/tags/homeimprovement"
+      },
+      {
         "tag": "#contractors",
         "uses": 20,
         "link": "https://mastodon.social/tags/contractors"
-      },
-      {
-        "tag": "#homeimprovement",
-        "uses": 19,
-        "link": "https://mastodon.social/tags/homeimprovement"
       },
       {
         "tag": "#hvac",
@@ -103,7 +103,7 @@
       },
       {
         "tag": "#roofing",
-        "uses": 6,
+        "uses": 7,
         "link": "https://mastodon.social/tags/roofing"
       },
       {
@@ -150,7 +150,7 @@
       },
       {
         "handle": "@officialhomeofhorror@threads.net",
-        "followers": 34049,
+        "followers": 34191,
         "link": "https://threads.net/@officialhomeofhorror/"
       },
       {
@@ -194,21 +194,21 @@
     {
       "handle": "@handymanken.bsky.social",
       "display": "Ken",
-      "followers": 10894,
+      "followers": 10893,
       "desc": "A handyman, problem solver, husband, father, grandfather, American, democrat, disappointed person",
       "link": "https://bsky.app/profile/handymanken.bsky.social"
     },
     {
       "handle": "@hungcontractor.bsky.social",
       "display": "Hung contractor",
-      "followers": 8707,
+      "followers": 8706,
       "desc": "…",
       "link": "https://bsky.app/profile/hungcontractor.bsky.social"
     },
     {
       "handle": "@hndymn.bsky.social",
       "display": "HandymanNick",
-      "followers": 4447,
+      "followers": 4448,
       "desc": "Married pig faggot growing its hole, spreading some love and ffinding its tribe| 18+ | FF | piss | cum | big toys | big ",
       "link": "https://bsky.app/profile/hndymn.bsky.social"
     },
