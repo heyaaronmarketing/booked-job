@@ -2,6 +2,37 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@growbasementfinish.bsky.social**: Your competitors have websites. Do you have a lead machine? GYRO transforms basic contractor sites into powerful marketing tools that consistently deliver qualified basement finishing leads. Here is e
+  → https://bsky.app/profile/growbasementfinish.bsky.social/post/3n3qcr27vpc25
+
+- **@barlodigital.bsky.social**: Would you pay twice as much for a lead? At $600 per source, 20 leads with 3 bookings cost $200 per booking. Ten with 4 cost $150. Then check jobs won. An example for our contractor guide.
+blog.barlodi
+  → https://bsky.app/profile/barlodigital.bsky.social/post/3n4kixcs3zc2g
+
+- **@wilsoncountysource.bsky.social**: Retrofitting Older Commercial HVAC Systems: What's the ROI on Aging Equipment Upgrades? - https://wilsoncountysource.com/retrofitting-older-commercial-hvac-systems-whats-the-roi-on-aging-equipment-upg
+  → https://bsky.app/profile/wilsoncountysource.bsky.social/post/3mv6d2vhchs2b
+
+- **@handle.invalid**: If you own an HVAC, plumbing, or electrical company, when did you last check your Google Business Profile yourself?
+
+You know, a lot of times an owner tells me, “We already had somebody set that up.” 
+  → https://bsky.app/profile/handle.invalid/post/3mx7ssrdqs52g
+
+- **@rutherfordsource.bsky.social**: Retrofitting Older Commercial HVAC Systems: What's the ROI on Aging Equipment Upgrades?- https://rutherfordsource.com/retrofitting-older-commercial-hvac-systems-whats-the-roi-on-aging-equipment-upgrad
+  → https://bsky.app/profile/rutherfordsource.bsky.social/post/3n2t32mvobn2e
+
+- **@emily02-00.bsky.social**: ext-7016689.livejournal.com/10654.html?n...
+  → https://bsky.app/profile/emily02-00.bsky.social/post/3n4mq6ooeh22x
+
+- **@kazwan.bsky.social**: Roofing Contractor Marketing Plan With Revenue Projections: Service Announced
+
+Roofing contractors can now access a customized 12-month marketing plan f...
+
+https://ohsem.me/2026/12/roofing-contractor
+  → https://bsky.app/profile/kazwan.bsky.social/post/3n4ncmlkcgh2w
+
+- **@websitebuilders.bsky.social**: Your landscaping/roofing/HVAC business deserves a website that actually converts. We handle the whole thing: custom site, local SEO, AI chatbot answering calls 24/7, automated lead follow-ups. Result?
+  → https://bsky.app/profile/websitebuilders.bsky.social/post/3n4y7cobvyz2m
+
 - **@robbertveer.bsky.social**: For a first email to a plumber, think about the customer with a leak after hours. Can they tell whether the company covers their street? That question makes the email specific to the business.
   → https://bsky.app/profile/robbertveer.bsky.social/post/3n4xjj7vaub2x
 
@@ -162,45 +193,3 @@ https://www.stocktitan.net/news/PACB/pac-bio-announces-appointments-o
 
 https://ohsem.me/2026/12/osl-bizpay-vs-bvnk-2026-choosing-an-enterprise-stablecoin-payment-provider-
   → https://bsky.app/profile/kazwan.bsky.social/post/3n47j7reaog2a
-
-- **@crawlnine.bsky.social**: Try using your business website without a mouse.
-
-- Can you navigate it?
-- Find a service?
-- Submit an enquiry?
-
-Four simple accessibility checks that reveal problems a performance score might miss.
-#
-  → https://bsky.app/profile/crawlnine.bsky.social/post/3n4dhjlxhhi2j
-
-- **@extremecdnliberal.bsky.social**: Former spy chiefs warn #Carney to tread carefully with new FOREIGN SPY SERVICE
-Yeah, because the rest of the world isn’t used to Canada being in the know …
-
-Anyone who’s insecure about this has someth
-  → https://bsky.app/profile/extremecdnliberal.bsky.social/post/3n4hbitl4wk2p
-
-- **@babayaga25.bsky.social**: Sure. But you could say that about any company in a high demand field.
-
-"Don't use this service because the business might become a monopoly eventually" isn't going to seriously dissuade anyone in dem
-  → https://bsky.app/profile/babayaga25.bsky.social/post/3n4xp2264ws22
-
-- **@clientswing.bsky.social**: Everyone says "exclusive." Why is ClientSwing different? We don't sell leads, so we gain nothing by handing your homeowner to someone else. Ads for 1 contractor per trade, per area.
-
-clientswing.com
-  → https://bsky.app/profile/clientswing.bsky.social/post/3n4l5voze3a2f
-
-- **@we-run-ads.bsky.social**: Roofing owners: who actually wins the job?
-
-Not the best-reviewed roofer. Not the cheapest. Over 40% of roofing leads go to the FIRST contractor who responds.
-
-Fix: an instant reply the second a homeo
-  → https://bsky.app/profile/we-run-ads.bsky.social/post/3n4py34wtck2h
-
-- **@rexautomaton.bsky.social**: Why hasn't this roofer grown in ten years? Every estimate goes through the owner. An auto text says "we got your request." Ours keeps talking until the estimate is booked. For an HVAC contractor: afte
-  → https://bsky.app/profile/rexautomaton.bsky.social/post/3n4sccogxca2s
-
-- **@websitebuilders.bsky.social**: Your landscaping/roofing/plumbing business is leaving money on the table. No website = no calls from Google. We build done-for-you sites + SEO + AI chatbots that answer calls 24/7. Local service owner
-  → https://bsky.app/profile/websitebuilders.bsky.social/post/3n4o5gz33nd25
-
-- **@websitebuilders.bsky.social**: Your landscaping/roofing/HVAC business gets 3-5 calls a week from your website. We build done-for-you sites with SEO, AI chatbots that answer questions 24/7, and automations that actually convert. Rea
-  → https://bsky.app/profile/websitebuilders.bsky.social/post/3n4qnvw3mhs2x

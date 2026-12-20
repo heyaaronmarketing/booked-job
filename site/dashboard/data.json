@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T13:15",
+  "updated": "2026-12-20T17:22",
   "goals": {
     "label": "Month 2 \u2014 Convert the audience we built",
     "end": "2026-08-27",
@@ -172,8 +172,8 @@
     },
     "cloudflare": {
       "pageviews_daily": 845,
-      "pageviews_weekly": 7690,
-      "pageviews_monthly": 17085
+      "pageviews_weekly": 7867,
+      "pageviews_monthly": 17261
     },
     "total_clicks": 0,
     "total_impressions": 3,
@@ -190,7 +190,7 @@
     },
     "tiktok": {
       "name": "bookedjob",
-      "posts": 47,
+      "posts": 46,
       "views": 14,
       "reactions": 2,
       "comments": 0,
@@ -487,12 +487,12 @@
     {
       "name": "Bluesky",
       "status": "live",
-      "count": 6,
+      "count": 7,
       "unit": "posts",
       "followers": 422,
       "grade": "A",
       "group": "social",
-      "likes": 25
+      "likes": 24
     },
     {
       "name": "Mastodon",
@@ -542,7 +542,7 @@
       "status": "live",
       "count": 68,
       "unit": "posts (Buffer)",
-      "stat": "33 reach \u00b7 0 reactions",
+      "stat": "35 reach \u00b7 0 reactions",
       "views": 16,
       "likes": 0,
       "grade": "B",
@@ -599,7 +599,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 12
+        "count": 14
       },
       {
         "type": "Polls",
@@ -629,7 +629,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 12
+        "count": 14
       },
       {
         "type": "Long video",
@@ -685,7 +685,7 @@
       {
         "type": "Native video",
         "status": "live",
-        "count": 24
+        "count": 25
       },
       {
         "type": "Articles",
@@ -716,12 +716,12 @@
       {
         "type": "Posts",
         "status": "live",
-        "count": 6
+        "count": 7
       },
       {
         "type": "Video",
         "status": "live",
-        "count": 40
+        "count": 41
       }
     ],
     "Mastodon": [
@@ -780,7 +780,7 @@
       {
         "type": "Video",
         "status": "live",
-        "count": 42
+        "count": 43
       }
     ]
   },
@@ -847,7 +847,7 @@
       },
       {
         "label": "Total Posts",
-        "value": 1726,
+        "value": 1727,
         "grade": "A"
       },
       {
