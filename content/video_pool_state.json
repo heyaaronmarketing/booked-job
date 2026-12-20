@@ -78,12 +78,13 @@
       "pod-ep01-shared",
       "bj-angi",
       "bj-reviews",
-      "bj-trade"
+      "bj-trade",
+      "bj-slow"
     ],
-    "last_iso": "2026-12-19T17:08:11",
+    "last_iso": "2026-12-19T20:00:34",
     "day": {
       "date": "2026-12-19",
-      "count": 3
+      "count": 4
     }
   },
   "linkedin": {
@@ -109,12 +110,13 @@
       "pod-ep01-wrongnum",
       "pod-ep01-shared",
       "bj-angi",
-      "bj-reviews"
+      "bj-reviews",
+      "bj-trade"
     ],
-    "last_iso": "2026-12-19T17:08:11",
+    "last_iso": "2026-12-19T20:00:34",
     "day": {
       "date": "2026-12-19",
-      "count": 3
+      "count": 4
     }
   },
   "facebook": {
@@ -225,12 +227,13 @@
       "bj-rev-roof",
       "bj-rev-elec",
       "bj-rev-paint",
-      "bj-cheapbid"
+      "bj-cheapbid",
+      "bj-wordpress"
     ],
-    "last_iso": "2026-12-19T17:08:11",
+    "last_iso": "2026-12-19T20:00:34",
     "day": {
       "date": "2026-12-19",
-      "count": 3
+      "count": 4
     }
   },
   "telegram": {
@@ -289,12 +292,13 @@
       "bj-rev-paint",
       "bj-cheapbid",
       "bj-wordpress",
-      "bj-first10k"
+      "bj-first10k",
+      "bj-yelp"
     ],
-    "last_iso": "2026-12-19T17:08:11",
+    "last_iso": "2026-12-19T20:00:34",
     "day": {
       "date": "2026-12-19",
-      "count": 3
+      "count": 4
     }
   }
 }

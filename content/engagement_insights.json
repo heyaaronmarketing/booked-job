@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-19T16:56",
+  "generated": "2026-12-19T19:49",
   "min_views_for_rank": 20,
   "channels": {
     "FB Reels": {
       "posts": 25,
-      "views": 4721,
-      "engagements": 3,
-      "er": 0.06
+      "views": 4609,
+      "engagements": 2,
+      "er": 0.04
     },
     "YT Shorts": {
       "posts": 25,
@@ -73,18 +73,6 @@
     },
     {
       "channel": "FB Reels",
-      "id": "2261886534423757",
-      "caption": "One lead by trade: Electrical $39, HVAC $51, Plumbing $57, Roofing $79. And that's the cheap channel. Know your number or you're flying blin",
-      "views": 221,
-      "reactions": 1,
-      "comments": 0,
-      "shares": 0,
-      "engagements": 1,
-      "er": 0.45,
-      "date": "2026-11-29"
-    },
-    {
-      "channel": "FB Reels",
       "id": "1984940552863866",
       "caption": "91% of people won't even call a shop under 4 stars. They filter you out before you ever ring. Your reputation sells before you say a word.\n\n",
       "views": 239,
@@ -94,6 +82,18 @@
       "engagements": 1,
       "er": 0.42,
       "date": "2026-11-30"
+    },
+    {
+      "channel": "FB Reels",
+      "id": "2296924777549423",
+      "caption": "We hated our competitor, so we paid to have his radio ad made. Pure vendetta. From Get Booked, Not F***ed \u2014 free at booked-job.com/podcast. ",
+      "views": 108,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagements": 0,
+      "er": 0.0,
+      "date": "2026-12-19"
     },
     {
       "channel": "FB Reels",

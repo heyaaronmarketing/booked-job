@@ -2,6 +2,129 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@suncontract.org**: What do a solar roof, a battery in the garage and a buyer for your surplus power have in common? Us. ☀️
+One platform to buy and sell renewable energy directly: an open marketplace and smart energy sha
+  → https://bsky.app/profile/suncontract.org/post/3n4wq4t6rps2x
+
+- **@kazwan.bsky.social**: E-Home Household Service Holdings Limited (Nasda...
+
+https://ohsem.me/2026/12/e-home-household-service-holdings-limited-nasdaq-ejh-announces-subsidiary-signs-three-year-rmb1-5-billion-whole-home-smart
+  → https://bsky.app/profile/kazwan.bsky.social/post/3n4x24nreto2p
+
+- **@getpinnacleai.bsky.social**: You're on a roof, a new customer calls, and your phone rings out. What happens next?
+
+https://getpinnacle.ai/blog/speed-to-lead-plan-home-service-business
+  → https://bsky.app/profile/getpinnacleai.bsky.social/post/3n4xafhomxs2h
+
+- **@refigman.bsky.social**: As a small business owner, white male, a college education, skilled in the trades, more than any white male group in the USA, we’re discriminated against the most in an attempt to bring required balan
+  → https://bsky.app/profile/refigman.bsky.social/post/3len6bblir22y
+
+- **@premarcu.bsky.social**: Rebuilt a quote-drafting flow for a small trades business.
+
+V1 wrote clean professional quotes. The owner rewrote every one.
+
+So I fed it his own past emails and had it copy his phrasing, not mine.
+
+A
+  → https://bsky.app/profile/premarcu.bsky.social/post/3mzuhohmb6x26
+
+- **@thebossross.bsky.social**: The plumber at the door. I open wearing a mask & tell him he doesn't need to worry, I'm not ill.
+Immediately his reply: "So why are you wearing it?"
+
+I want to say: This is none of your business.
+Inst
+  → https://bsky.app/profile/thebossross.bsky.social/post/3n4tvyyju7s2a
+
+- **@natlantastar.bsky.social**: A Sandy Springs HVAC company builds its business one referral at a time
+
+Dana Marek sometimes hears a question from customers: Why haven’t we heard of your company before?...
+  → https://bsky.app/profile/natlantastar.bsky.social/post/3mxra5dbutq2a
+
+- **@sarkisz.bsky.social**: What have you built? Statistically speaking you're a wagecuck or at best an HVAC business owner like the people who stormed the capitol on January 6th
+  → https://bsky.app/profile/sarkisz.bsky.social/post/3mybbospbzs2x
+
+- **@whatagentscando.com**: Own a small business? Your old quotes might be money.
+
+An HVAC owner had Grok Bot send 100+ personal follow-ups from his phone, each using the customer's real appointment. He says one became a $2,000 
+  → https://bsky.app/profile/whatagentscando.com/post/3mz6wxrgndd2z
+
+- **@katerosebee.bsky.social**: The drone tech industry here exists within the same conflicts any rural area weathers in the modern age:
+Which industries can consistently expand our ailing tax base, support any higher tech, skilled 
+  → https://bsky.app/profile/katerosebee.bsky.social/post/3n4vozq55722c
+
+- **@thomsontraining.bsky.social**: Is Network Cabling an Underrated Skilled Trade? Explore Its Career Opportunities
+
+Network cabling plays an important role in keeping businesses, industries, and communication systems connected. Yet, i
+  → https://bsky.app/profile/thomsontraining.bsky.social/post/3n4xj3ypgus2z
+
+- **@josh.hawn.xyz**: Why the finish trade-off? Labor cost and speed. Multi-coat plastering and solid millwork demand scarce skilled trades and long drying times. Drywall and hollow-core doors install fast at a fraction of
+  → https://bsky.app/profile/josh.hawn.xyz/post/3n4xrm4nfn22j
+
+- **@citizenptnewspa.bsky.social**: Port expansion in Philadelphia could unlock a treasure trove of skilled-trade jobs, but will local residents get the chance to seize these opportunities? 
+
+Click to read more!
+
+#PhiladelphiaCity #PA #
+  → https://bsky.app/profile/citizenptnewspa.bsky.social/post/3n4ya5j3pjr2b
+
+- **@rechievaldez.bsky.social**: What's in Budget 2026 for women? 🇨🇦
+
+Protect. Build. Empower.
+
+From ending gender-based violence to opening doors in the skilled trades to tackling period poverty, here's how we're investing in women.
+  → https://bsky.app/profile/rechievaldez.bsky.social/post/3n52ua3wrmk2t
+
+- **@studsum.bsky.social**: Quoting a straight 95 ft fence with 8 ft panels? Round up to 12 panels, then count 13 posts including both ends. At $22 per post, that last one matters.
+
+Try our 13 new free quote calculators, from fe
+  → https://bsky.app/profile/studsum.bsky.social/post/3n4znz4r6oc2d
+
+- **@stocktitan.net**: #IINN #QTEX QTREX Enters Japan Quantum Market Through Commercial Collaboration with AmTechs Corporation
+
+https://www.stocktitan.net/news/IINN/qtrex-enters-japan-quantum-market-through-commercial-colla
+  → https://bsky.app/profile/stocktitan.net/post/3n4ahv4gvys2l
+
+- **@stylelib.org**: Fouens – Carpet Cleaning WordPress Theme
+
+ https://stylelib.org/?p=208599 
+
+#cleaning #cleaningcompany #electrician #handyman #themeforest #wordpress #business #plumber #corporate #maintenance
+  → https://bsky.app/profile/stylelib.org/post/3n4ilybi35n25
+
+- **@stylelib.org**: Renovation – Repair Service, Home Maintenance Elementor WP Theme
+
+ https://stylelib.org/?p=95931 
+
+#constructor #electrician #renovation #service #themeforest #wordpress #business #building #company #
+  → https://bsky.app/profile/stylelib.org/post/3n4isoucbod2m
+
+- **@stylelib.org**: The Qlean – Housekeeping  Cleaning Company WordPress Theme
+
+ https://stylelib.org/?p=95925 
+
+#cleaning #electrician #handyman #plumbing #renovation #service #themeforest #themerex #wordpress #agency #
+  → https://bsky.app/profile/stylelib.org/post/3n4meonv2hf2w
+
+- **@rootkeep.family**: Who owns what in your family business? In RootKeep’s Companies module, keep shareholders, roles, assets and open questions together.
+
+The Murphys are fictional. AI illustration and real demo screens.
+
+  → https://bsky.app/profile/rootkeep.family/post/3n4mrsqiv22l5
+
+- **@flagstaffspotlight.bsky.social**: What does one business per category mean on our Flagstaff card? Only 1 plumber, 1 cleaner, 1 electrician. No competitor next to your ad.
+  → https://bsky.app/profile/flagstaffspotlight.bsky.social/post/3n4o5katqgz2l
+
+- **@localify.uk**: If someone asked ChatGPT for a good roofer, electrician or solicitor near you, would it name your business?
+
+AI answers draw on your website, your Google listing and what other sites say about you. Wh
+  → https://bsky.app/profile/localify.uk/post/3n4pi5wlb5c2h
+
+- **@managednerds.tech**: Same "electrician near me" search in Martinez and North Augusta: two different lists. Distance you can't change. Your Business Profile, service areas and matching listings you can: https://www.managed
+  → https://bsky.app/profile/managednerds.tech/post/3n4qiuslvr52i
+
+- **@bivincoelectric.bsky.social**: ⚡🔧 What's the Difference Between a Commercial and Industrial Electrician? Explains key differences in job responsibilities, work environments, electrical systems, specialized skills. #CommercialElectr
+  → https://bsky.app/profile/bivincoelectric.bsky.social/post/3n4z2my4ugc2f
+
 - **@lostr2.bsky.social**: My general contractor says I'm not very nice and I'm lowering morale for his team.
 
 His team who chose not to clean up after themselves. Made ARTISTIC DESIGN CHANGES on their own without telling me. H
@@ -83,111 +206,3 @@ Or that Joseph's sudden rise
 To Comptroller of Supplies
 Was a fraud of monstrous si
   → https://bsky.app/profile/czrisher.bsky.social/post/3n4y2wod7ec2e
-
-- **@wilsoncountysource.bsky.social**: Retrofitting Older Commercial HVAC Systems: What's the ROI on Aging Equipment Upgrades? - https://wilsoncountysource.com/retrofitting-older-commercial-hvac-systems-whats-the-roi-on-aging-equipment-upg
-  → https://bsky.app/profile/wilsoncountysource.bsky.social/post/3mv6d2vhchs2b
-
-- **@handle.invalid**: If you own an HVAC, plumbing, or electrical company, when did you last check your Google Business Profile yourself?
-
-You know, a lot of times an owner tells me, “We already had somebody set that up.” 
-  → https://bsky.app/profile/handle.invalid/post/3mx7ssrdqs52g
-
-- **@rutherfordsource.bsky.social**: Retrofitting Older Commercial HVAC Systems: What's the ROI on Aging Equipment Upgrades?- https://rutherfordsource.com/retrofitting-older-commercial-hvac-systems-whats-the-roi-on-aging-equipment-upgrad
-  → https://bsky.app/profile/rutherfordsource.bsky.social/post/3n2t32mvobn2e
-
-- **@towerofsolomon.bsky.social**: 🔮 After my awakening to magic, I hope to return to the trades. Could construction and magic meet? I wonder if I could develop symbolic or spiritual weather-protection concepts for buildings. 🌩️🏗️ Coul
-  → https://bsky.app/profile/towerofsolomon.bsky.social/post/3n4vhtuq5nk2g
-
-- **@laborradionet.bsky.social**: How to Build a Business While Working in the Trades | 228
-
-Ever found yourself on the job thinking, there has to be a better way to do this? What happens when you actually do something about it? Whi
-  → https://bsky.app/profile/laborradionet.bsky.social/post/3n4woo4cnuc2y
-
-- **@laborradionet.bsky.social**: How to Build a Business While Working in the Trades | 228
-
-Ever found yourself on the job thinking, there has to be a better way to do this? What happens when you actually do something about it? Whi
-  → https://bsky.app/profile/laborradionet.bsky.social/post/3n4xwvpjsj42a
-
-- **@mccaine.bsky.social**: I mean the guy is literally the son of a plumber and a white male with tats who runs a small business. How could it possibly astonish anyone that he's a Republican
-  → https://bsky.app/profile/mccaine.bsky.social/post/3n4pqttnbac2r
-
-- **@stylelib.org**: Pikocon – Construction WordPress Theme
-
- https://stylelib.org/?p=191878 
-
-#constructor #renovation #themeforest #visualcomposer #wordpress #architecture #business #plumber #building #interior #company
-  → https://bsky.app/profile/stylelib.org/post/3n4pzzr6nvm2a
-
-- **@theedwardryan.bsky.social**: Business or Bot?
-
-One plumber landed $8,310 in jobs in just eight days—with an AI answering calls on his phone while he worked under a sink.
-
-The idea: a done-for-you service that sets up an AI to ans
-  → https://bsky.app/profile/theedwardryan.bsky.social/post/3n4ql7mzp4c2u
-
-- **@simpleseogroup.bsky.social**: What Is a Plumber SEO Agency? Discover How SEO Can Help Your Plumbing Business to Grow
-
-Want to improve your plumbing business online visibility? A professional #PlumberSEOAgency can help you to reach
-  → https://bsky.app/profile/simpleseogroup.bsky.social/post/3n4ro7cylus26
-
-- **@regacnews.bsky.social**: How to Make a Website Without Paying for Features You Never Use?
-
-https://reg.ac/pages/10875-build-a-website-in-under-an-hour-without-spending-a-dollar.html
-  → https://bsky.app/profile/regacnews.bsky.social/post/3n4rr46igdy2o
-
-- **@connascent.bsky.social**: Top three for "plumber near me" but the phone is quiet? In November Google was spotted testing AI local results with no call button. Check Views and button taps per hundred views on your profile. conn
-  → https://bsky.app/profile/connascent.bsky.social/post/3n4uxeprl422g
-
-- **@robbertveer.bsky.social**: For a first email to a plumber, think about the customer with a leak after hours. Can they tell whether the company covers their street? That question makes the email specific to the business.
-  → https://bsky.app/profile/robbertveer.bsky.social/post/3n4xjj7vaub2x
-
-- **@bmr-bc.bsky.social**: When somebody asks their phone for a plumber in your town, who comes up?
-
-Google's top 3 is half of it now. The AI answer on top picks its own list.
-
-I take one business per trade per town. Reply with
-  → https://bsky.app/profile/bmr-bc.bsky.social/post/3n4yctqdvmb2v
-
-- **@gwensnyder.bsky.social**: Also, another brother of hers is apparently... a roofing influencer in Louisiana?
-
-I'm almost tempted to call it the family business but apparently she has no joke fourteen siblings so I guess really 
-  → https://bsky.app/profile/gwensnyder.bsky.social/post/3n4ipudbank2y
-
-- **@emily02-00.bsky.social**: ext-7016689.livejournal.com/10654.html?n...
-  → https://bsky.app/profile/emily02-00.bsky.social/post/3n4mq6ooeh22x
-
-- **@kazwan.bsky.social**: Roofing Contractor Marketing Plan With Revenue Projections: Service Announced
-
-Roofing contractors can now access a customized 12-month marketing plan f...
-
-https://ohsem.me/2026/12/roofing-contractor
-  → https://bsky.app/profile/kazwan.bsky.social/post/3n4ncmlkcgh2w
-
-- **@websitebuilders.bsky.social**: Your landscaping/roofing/HVAC business deserves a website that actually converts. We handle the whole thing: custom site, local SEO, AI chatbot answering calls 24/7, automated lead follow-ups. Result?
-  → https://bsky.app/profile/websitebuilders.bsky.social/post/3n4y7cobvyz2m
-
-- **@growbasementfinish.bsky.social**: Your competitors have websites. Do you have a lead machine? GYRO transforms basic contractor sites into powerful marketing tools that consistently deliver qualified basement finishing leads. Here is e
-  → https://bsky.app/profile/growbasementfinish.bsky.social/post/3n3qcr27vpc25
-
-- **@barlodigital.bsky.social**: Would you pay twice as much for a lead? At $600 per source, 20 leads with 3 bookings cost $200 per booking. Ten with 4 cost $150. Then check jobs won. An example for our contractor guide.
-blog.barlodi
-  → https://bsky.app/profile/barlodigital.bsky.social/post/3n4kixcs3zc2g
-
-- **@lepslair.com**: Why did the electrician close early on Mondays?
-Because business was very light
-  → https://bsky.app/profile/lepslair.com/post/3n3ufn7iirp26
-
-- **@electriccaraust.bsky.social**: 🚙⚡ Can an electric ute really cut it as a working vehicle?
-After 1 yr ownership, an Electrician tells it like it is!
-Real-world range, carrying heavy equipment, charging in remote areas & running cost
-  → https://bsky.app/profile/electriccaraust.bsky.social/post/3n3ycichwuk2n
-
-- **@quiborafortrades.bsky.social**: An electrician's website answering the after-hours fee from its own facts, with...
-
-https://www.quibora.com/request-demo/?utm_source=bluesky&utm_medium=social&utm_campaign=set1&utm_content=s1-0030-wha
-  → https://bsky.app/profile/quiborafortrades.bsky.social/post/3n4dpsmln3x2e
-
-- **@sakibquraisheseo.bsky.social**: Try asking ChatGPT 'who's the best electrician in Denver?' and see who it names.
-
-For more and more buyers, that answer is the shortlist. Checking a handful of real customer questions every month show
-  → https://bsky.app/profile/sakibquraisheseo.bsky.social/post/3n4ibp2jfri2l

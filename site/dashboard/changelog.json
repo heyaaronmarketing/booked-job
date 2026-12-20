@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "ts": "2026-12-19T20:00",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Posted engagement to Bluesky: pricing once not twice"
+    },
+    {
       "ts": "2026-12-19T17:09",
       "kind": "site",
       "icon": "🌐",
@@ -1193,12 +1199,6 @@
       "kind": "site",
       "icon": "🌐",
       "text": "Queued engagement to LinkedIn: homeowner warranty"
-    },
-    {
-      "ts": "2026-11-08T09:14",
-      "kind": "site",
-      "icon": "🌐",
-      "text": "Queued engagement to LinkedIn: lastguy extension cord"
     }
   ]
 }

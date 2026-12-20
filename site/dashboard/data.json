@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T16:56",
+  "updated": "2026-12-19T19:49",
   "goals": {
     "label": "Month 2 \u2014 Convert the audience we built",
     "end": "2026-08-27",
@@ -137,7 +137,7 @@
   "instagram": {
     "connected": true,
     "followers": 1,
-    "media": 810
+    "media": 811
   },
   "email": {
     "subscribers": 165
@@ -172,8 +172,8 @@
     },
     "cloudflare": {
       "pageviews_daily": 1087,
-      "pageviews_weekly": 7540,
-      "pageviews_monthly": 15693
+      "pageviews_weekly": 7815,
+      "pageviews_monthly": 15968
     },
     "total_clicks": 0,
     "total_impressions": 3,
@@ -487,7 +487,7 @@
     {
       "name": "Bluesky",
       "status": "live",
-      "count": 2,
+      "count": 3,
       "unit": "posts",
       "followers": 421,
       "grade": "A",
@@ -599,7 +599,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 8
+        "count": 10
       },
       {
         "type": "Polls",
@@ -629,7 +629,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 8
+        "count": 10
       },
       {
         "type": "Long video",
@@ -685,7 +685,7 @@
       {
         "type": "Native video",
         "status": "live",
-        "count": 21
+        "count": 22
       },
       {
         "type": "Articles",
@@ -716,12 +716,12 @@
       {
         "type": "Posts",
         "status": "live",
-        "count": 2
+        "count": 3
       },
       {
         "type": "Video",
         "status": "live",
-        "count": 37
+        "count": 38
       }
     ],
     "Mastodon": [
@@ -780,7 +780,7 @@
       {
         "type": "Video",
         "status": "live",
-        "count": 39
+        "count": 40
       }
     ]
   },
@@ -847,7 +847,7 @@
       },
       {
         "label": "Total Posts",
-        "value": 1722,
+        "value": 1723,
         "grade": "A"
       },
       {
