@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-20T08:21",
+  "generated": "2026-12-20T13:15",
   "min_views_for_rank": 20,
   "channels": {
     "FB Reels": {
       "posts": 25,
-      "views": 4615,
+      "views": 4647,
       "engagements": 2,
       "er": 0.04
     },
@@ -85,6 +85,18 @@
     },
     {
       "channel": "FB Reels",
+      "id": "2092022071483587",
+      "caption": "We made our least-favorite roofer a radio ad he'll hate. From the podcast \u2014 free at booked-job.com/podcast. \ud83c\udfa7 @PlayMorePods #PodcastsOnAmazo",
+      "views": 259,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagements": 0,
+      "er": 0.0,
+      "date": "2026-12-20"
+    },
+    {
+      "channel": "FB Reels",
       "id": "2296924777549423",
       "caption": "We hated our competitor, so we paid to have his radio ad made. Pure vendetta. From Get Booked, Not F***ed \u2014 free at booked-job.com/podcast. ",
       "views": 113,
@@ -106,33 +118,9 @@
       "engagements": 0,
       "er": 0.0,
       "date": "2026-12-19"
-    },
-    {
-      "channel": "FB Reels",
-      "id": "1583510426978114",
-      "caption": "You can't fix marketing you don't track. Put a different number or QR code on every truck, sign, and ad. Guessing is how you burn $10k a yea",
-      "views": 204,
-      "reactions": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagements": 0,
-      "er": 0.0,
-      "date": "2026-12-18"
     }
   ],
   "bottom": [
-    {
-      "channel": "FB Reels",
-      "id": "29658019320476264",
-      "caption": "Name a more expensive sentence than 'while you're here, can you just take a quick look?' That look is free. Your drive back isn't.\n\n\ud83d\udc47 Worst ",
-      "views": 227,
-      "reactions": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagements": 0,
-      "er": 0.0,
-      "date": "2026-11-29"
-    },
     {
       "channel": "FB Reels",
       "id": "1192327690021194",
@@ -216,6 +204,18 @@
       "engagements": 0,
       "er": 0.0,
       "date": "2026-12-08"
+    },
+    {
+      "channel": "FB Reels",
+      "id": "1471211434525826",
+      "caption": "Don't hand it to an agency. Fix your Google profile (free), get 50 reviews (free), then put money into Local Service Ads. Foundation first, ",
+      "views": 264,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagements": 0,
+      "er": 0.0,
+      "date": "2026-12-11"
     }
   ],
   "note": "ER = (reactions+comments+shares)/views, %. 'top' = hooks that earned a reaction when seen; feed these patterns into new posts. Everything near 0 = reach without resonance (content problem)."

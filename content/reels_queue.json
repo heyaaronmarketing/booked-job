@@ -133,17 +133,17 @@
       "video": "site/reels/missed-call.mp4"
     },
     {
-      "id": "eight-automations",
-      "hook": "8 automations, zero leads",
-      "script": "Saw a plumbing owner online describe his marketing setup. Eight automations. Three funnels. A membership area. A chat widget on the site. And he admitted he never actually ran a single lead through any of it. That's not a marketing problem, that's a hiding problem. Building the system feels like work. Answering the phone feels like work you already know how to do. Pick up the phone, ask for the review, send the invoice. The boring three beat the whole stack. Follow Booked Job.",
-      "description": "Anybody else build the whole system before getting the first lead? 👇 #contractor #smallbusiness #marketing"
-    },
-    {
       "id": "chasing-invoices",
       "hook": "Three months chasing one invoice",
       "script": "Three months chasing a customer for a four thousand dollar invoice. Sound familiar? Here's the hard truth. You're not a bank. Every week that invoice sits unpaid, it's a loan you didn't agree to give. Set net terms in writing, take a deposit up front, and don't start the next phase until the last one's paid. The nicest thing you can do for your business is get paid on time. Follow Booked Job.",
       "description": "At what point is a $4k unpaid invoice worth the lien? Asking for me. 👇 #getpaid #contractor #smallbusiness",
       "video": "site/reels/chasing-invoices.mp4"
+    },
+    {
+      "id": "eight-automations",
+      "hook": "8 automations, zero leads",
+      "script": "Saw a plumbing owner online describe his marketing setup. Eight automations. Three funnels. A membership area. A chat widget on the site. And he admitted he never actually ran a single lead through any of it. That's not a marketing problem, that's a hiding problem. Building the system feels like work. Answering the phone feels like work you already know how to do. Pick up the phone, ask for the review, send the invoice. The boring three beat the whole stack. Follow Booked Job.",
+      "description": "Anybody else build the whole system before getting the first lead? 👇 #contractor #smallbusiness #marketing"
     },
     {
       "id": "pod-clip-turd",
@@ -164,12 +164,6 @@
       "video": "content/podcast/clips/ad-pauls.mp4"
     },
     {
-      "id": "explainer-lesson-01",
-      "hook": "Nobody taught you marketing",
-      "description": "Marketing 101, Lesson 1: what marketing actually is — the 3-minute version. Full course #contractor #trades #marketing101",
-      "video": "site/reels/explainer-lesson-01.mp4"
-    },
-    {
       "id": "pod-clip-game",
       "hook": "Porno or Plumbing?",
       "description": "The dumbest, funniest game on the trades internet. From our new podcast Get Booked, Not F***ed — full episodes free/podcast. 🎧 #contractor #plumbing #trades @PlayMorePods #PodcastsOnAmazonMusic",
@@ -181,6 +175,18 @@
       "script": "It costs about five times more to find a new customer than to keep one you already have. So why do most shops finish a job and vanish? Send a thank-you. Set a reminder to check in before their next service season. A ten-second text six months later turns a one-time job into a customer for life. The work gets you paid once. The relationship gets you paid for years. Follow Booked Job.",
       "description": "New customers cost 5x more than keeping old ones. What's your follow-up look like? 👇 #retention #contractor #smallbusiness",
       "video": "site/reels/repeat-customer.mp4"
+    },
+    {
+      "id": "clip-speed",
+      "hook": "Answer your phone",
+      "description": "You don't lose jobs on price — you lose them on the phone. New episode 'Answer Your Phone' free/podcast. 🎧 @PlayMorePods #PodcastsOnAmazonMusic",
+      "video": "content/podcast/clips/clip-speed.mp4"
+    },
+    {
+      "id": "explainer-lesson-01",
+      "hook": "Nobody taught you marketing",
+      "description": "Marketing 101, Lesson 1: what marketing actually is — the 3-minute version. Full course #contractor #trades #marketing101",
+      "video": "site/reels/explainer-lesson-01.mp4"
     },
     {
       "id": "gbp-billboard",
@@ -203,23 +209,29 @@
       "video": "site/reels/show-up.mp4"
     },
     {
+      "id": "ad-summit",
+      "hook": "Roofing spite ad",
+      "description": "We made our least-favorite roofer a radio ad he'll hate. From the podcast — free/podcast. 🎧 @PlayMorePods #PodcastsOnAmazonMusic",
+      "video": "content/podcast/clips/ad-summit.mp4"
+    },
+    {
+      "id": "clip-porno2",
+      "hook": "Porno or Plumbing R2",
+      "description": "The dumbest, funniest game on the trades internet — round 2. Full episodes free/podcast. 🎧 @PlayMorePods #PodcastsOnAmazonMusic",
+      "video": "content/podcast/clips/clip-porno2.mp4"
+    },
+    {
+      "id": "clip-porno3",
+      "hook": "Porno or Plumbing R3",
+      "description": "Porno or Plumbing, round 3. You decide — adult film, or real jobsite quote?/podcast 🎧 @PlayMorePods #PodcastsOnAmazonMusic",
+      "video": "content/podcast/clips/clip-porno3.mp4"
+    },
+    {
       "id": "slow-season",
       "hook": "Slow season starts in summer",
       "script": "Here's the trap. The phone's ringing now, so you stop marketing. Then January hits and it's dead silent. The work you book in winter was sold in summer. The time to fill the pipe is when you're busy, not when you're broke. Market in your good months. Coast through your slow ones. Follow Booked Job.",
       "description": "The busy season is exactly when you should be marketing. Most shops learn this in January. #contractor #smallbusiness",
       "video": "site/reels/slow-season.mp4"
-    },
-    {
-      "id": "clip-speed",
-      "hook": "Answer your phone",
-      "description": "You don't lose jobs on price — you lose them on the phone. New episode 'Answer Your Phone' free/podcast. 🎧 @PlayMorePods #PodcastsOnAmazonMusic",
-      "video": "content/podcast/clips/clip-speed.mp4"
-    },
-    {
-      "id": "ad-summit",
-      "hook": "Roofing spite ad",
-      "description": "We made our least-favorite roofer a radio ad he'll hate. From the podcast — free/podcast. 🎧 @PlayMorePods #PodcastsOnAmazonMusic",
-      "video": "content/podcast/clips/ad-summit.mp4"
     },
     {
       "id": "one-star",
@@ -241,18 +253,6 @@
       "script": "Here's three ways your shop bleeds money you never even see. Number one: change orders you never billed for. The job grew, the invoice didn't. Number two: quick favors. There's no such thing as a five minute favor on a paying job. Number three: you're not charging for the drive. Windshield time is still time. Plug those three leaks, and you just gave yourself a raise. Follow Booked Job for more.",
       "description": "Three leaks that quietly drain your shop every month. Which one's getting you? 👇 #trades #contractor #smallbusiness",
       "video": "site/reels/money-leaks.mp4"
-    },
-    {
-      "id": "clip-porno2",
-      "hook": "Porno or Plumbing R2",
-      "description": "The dumbest, funniest game on the trades internet — round 2. Full episodes free/podcast. 🎧 @PlayMorePods #PodcastsOnAmazonMusic",
-      "video": "content/podcast/clips/clip-porno2.mp4"
-    },
-    {
-      "id": "clip-porno3",
-      "hook": "Porno or Plumbing R3",
-      "description": "Porno or Plumbing, round 3. You decide — adult film, or real jobsite quote?/podcast 🎧 @PlayMorePods #PodcastsOnAmazonMusic",
-      "video": "content/podcast/clips/clip-porno3.mp4"
     },
     {
       "id": "dont-discount",

@@ -2,12 +2,13 @@
   "mastodon": {
     "posted": [
       "card-cpbj",
-      "card-angi"
+      "card-angi",
+      "card-reviews"
     ],
-    "last_iso": "2026-12-20T08:34:19",
+    "last_iso": "2026-12-20T13:26:58",
     "day": {
       "date": "2026-12-20",
-      "count": 1
+      "count": 2
     }
   },
   "ig": {

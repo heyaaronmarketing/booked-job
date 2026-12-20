@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T14:21:58Z",
+  "updated": "2026-12-20T19:15:30Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -77,14 +77,14 @@
   "mastodon": {
     "tags": [
       {
+        "tag": "#contractors",
+        "uses": 21,
+        "link": "https://mastodon.social/tags/contractors"
+      },
+      {
         "tag": "#homeimprovement",
         "uses": 21,
         "link": "https://mastodon.social/tags/homeimprovement"
-      },
-      {
-        "tag": "#contractors",
-        "uses": 20,
-        "link": "https://mastodon.social/tags/contractors"
       },
       {
         "tag": "#hvac",
@@ -140,7 +140,7 @@
     "accounts": [
       {
         "handle": "@BusinessInsider@flipboard.com",
-        "followers": 471273,
+        "followers": 471274,
         "link": "https://flipboard.com/@BusinessInsider"
       },
       {
@@ -194,7 +194,7 @@
     {
       "handle": "@handymanken.bsky.social",
       "display": "Ken",
-      "followers": 10893,
+      "followers": 10894,
       "desc": "A handyman, problem solver, husband, father, grandfather, American, democrat, disappointed person",
       "link": "https://bsky.app/profile/handymanken.bsky.social"
     },

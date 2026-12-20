@@ -1,14 +1,15 @@
 {
   "done": [
     "is-angi-worth-it",
-    "chargeback-trap",
-    "first-to-answer",
-    "money-leaks-torque",
-    "bj-first10k",
-    "missed-call",
+    "money-leaks",
     "last-guy",
-    "519-reviews",
+    "chargeback-trap",
+    "missed-call",
     "low-bid",
-    "eight-automations"
+    "eight-automations",
+    "bj-first10k",
+    "519-reviews",
+    "first-to-answer",
+    "money-leaks-torque"
   ]
 }

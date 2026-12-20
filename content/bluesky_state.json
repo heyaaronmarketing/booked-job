@@ -1,11 +1,12 @@
 {
   "done": [
     "pricing-low-bid",
-    "pricing-diagnostic-fee",
-    "pricing-pick-two",
     "pricing-insurance",
+    "pricing-diagnostic-fee",
+    "pricing-friend-price",
     "pricing-callback",
+    "pricing-pick-two",
     "pricing-once-not-twice"
   ],
-  "last_iso": "2026-12-20T08:34:18"
+  "last_iso": "2026-12-20T13:26:58"
 }

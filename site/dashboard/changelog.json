@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "ts": "2026-12-20T13:26",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Posted engagement to Bluesky: pricing friend price"
+    },
+    {
       "ts": "2026-12-20T08:34",
       "kind": "site",
       "icon": "🌐",
@@ -1193,12 +1199,6 @@
       "kind": "site",
       "icon": "🌐",
       "text": "Posted engagement to Bluesky: pricing diagnostic fee"
-    },
-    {
-      "ts": "2026-11-08T09:14",
-      "kind": "site",
-      "icon": "🌐",
-      "text": "Queued engagement to LinkedIn: homeowner permit"
     }
   ]
 }
