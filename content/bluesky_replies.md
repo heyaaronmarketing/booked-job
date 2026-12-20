@@ -2,6 +2,16 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@robbertveer.bsky.social**: For a first email to a plumber, think about the customer with a leak after hours. Can they tell whether the company covers their street? That question makes the email specific to the business.
+  → https://bsky.app/profile/robbertveer.bsky.social/post/3n4xjj7vaub2x
+
+- **@bmr-bc.bsky.social**: When somebody asks their phone for a plumber in your town, who comes up?
+
+Google's top 3 is half of it now. The AI answer on top picks its own list.
+
+I take one business per trade per town. Reply with
+  → https://bsky.app/profile/bmr-bc.bsky.social/post/3n4yctqdvmb2v
+
 - **@suncontract.org**: What do a solar roof, a battery in the garage and a buyer for your surplus power have in common? Us. ☀️
 One platform to buy and sell renewable energy directly: an open marketplace and smart energy sha
   → https://bsky.app/profile/suncontract.org/post/3n4wq4t6rps2x
@@ -194,15 +204,3 @@ Fix: an instant reply the second a homeo
 
 - **@websitebuilders.bsky.social**: Your landscaping/roofing/HVAC business gets 3-5 calls a week from your website. We build done-for-you sites with SEO, AI chatbots that answer questions 24/7, and automations that actually convert. Rea
   → https://bsky.app/profile/websitebuilders.bsky.social/post/3n4qnvw3mhs2x
-
-- **@advomrkt.bsky.social**: A trusted general contractor is what Millbrae homeowners compare before a renovation. Are kitchen and bathroom enquiries tracked separately, so ready projects get followed up first? ADVO helps contrac
-  → https://bsky.app/profile/advomrkt.bsky.social/post/3n4xqdppcwk22
-
-- **@czrisher.bsky.social**: Who shall doubt "the secret hid
-Under Cheops' pyramid"
-Was that the contractor did
-  Cheops out of several millions?
-Or that Joseph's sudden rise
-To Comptroller of Supplies
-Was a fraud of monstrous si
-  → https://bsky.app/profile/czrisher.bsky.social/post/3n4y2wod7ec2e

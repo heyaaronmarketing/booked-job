@@ -1,35 +1,4 @@
 {
-  "updated": "2026-12-19T20:02",
-  "posts": [
-    {
-      "ts": "2026-12-19T20:00:48",
-      "channel": "mastodon",
-      "item": "card-cpbj",
-      "url": null
-    },
-    {
-      "ts": "2026-12-19T20:00:44",
-      "channel": "tumblr",
-      "item": "bj-yelp",
-      "url": null
-    },
-    {
-      "ts": "2026-12-19T20:00:41",
-      "channel": "bluesky",
-      "item": "bj-wordpress",
-      "url": null
-    },
-    {
-      "ts": "2026-12-19T20:00:38",
-      "channel": "linkedin",
-      "item": "bj-trade",
-      "url": null
-    },
-    {
-      "ts": "2026-12-19T20:00:36",
-      "channel": "tiktok",
-      "item": "bj-slow",
-      "url": null
-    }
-  ]
+  "updated": "2026-12-20T01:59",
+  "posts": []
 }
