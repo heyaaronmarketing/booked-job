@@ -48,12 +48,13 @@
       "bj-freecheck",
       "bj-fakemaps",
       "bj-agency12k",
-      "bj-reviews50"
+      "bj-reviews50",
+      "bj-gbp"
     ],
-    "last_iso": "2026-12-20T17:34:05",
+    "last_iso": "2026-12-21T09:08:04",
     "day": {
-      "date": "2026-12-20",
-      "count": 2
+      "date": "2026-12-21",
+      "count": 1
     }
   },
   "tiktok": {
@@ -84,12 +85,13 @@
       "bj-slow",
       "bj-cpbj",
       "bj-speed",
-      "bj-ftc"
+      "bj-ftc",
+      "bj-cpl"
     ],
-    "last_iso": "2026-12-20T17:34:05",
+    "last_iso": "2026-12-21T09:08:04",
     "day": {
-      "date": "2026-12-20",
-      "count": 3
+      "date": "2026-12-21",
+      "count": 1
     }
   },
   "linkedin": {
@@ -119,12 +121,13 @@
       "bj-trade",
       "bj-slow",
       "bj-cpbj",
-      "bj-speed"
+      "bj-speed",
+      "bj-ftc"
     ],
-    "last_iso": "2026-12-20T17:34:05",
+    "last_iso": "2026-12-21T09:08:04",
     "day": {
-      "date": "2026-12-20",
-      "count": 3
+      "date": "2026-12-21",
+      "count": 1
     }
   },
   "facebook": {
@@ -182,12 +185,13 @@
       "ad-arctic",
       "ad-pauls",
       "ad-summit",
-      "clip-porno2"
+      "clip-porno2",
+      "clip-porno3"
     ],
-    "last_iso": "2026-12-20T17:34:05",
+    "last_iso": "2026-12-21T09:08:04",
     "day": {
-      "date": "2026-12-20",
-      "count": 2
+      "date": "2026-12-21",
+      "count": 1
     }
   },
   "pinterest": {
@@ -241,12 +245,13 @@
       "bj-wordpress",
       "bj-first10k",
       "bj-yelp",
-      "bj-anon98"
+      "bj-anon98",
+      "bj-missedcall"
     ],
-    "last_iso": "2026-12-20T17:34:05",
+    "last_iso": "2026-12-21T09:08:04",
     "day": {
-      "date": "2026-12-20",
-      "count": 3
+      "date": "2026-12-21",
+      "count": 1
     }
   },
   "telegram": {
@@ -309,12 +314,13 @@
       "bj-yelp",
       "bj-anon98",
       "bj-missedcall",
-      "bj-stormchaser"
+      "bj-stormchaser",
+      "bj-freecheck"
     ],
-    "last_iso": "2026-12-20T17:34:05",
+    "last_iso": "2026-12-21T09:08:04",
     "day": {
-      "date": "2026-12-20",
-      "count": 3
+      "date": "2026-12-21",
+      "count": 1
     }
   }
 }

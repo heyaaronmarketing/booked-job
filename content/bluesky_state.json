@@ -1,14 +1,15 @@
 {
   "done": [
-    "pricing-low-bid",
-    "pricing-once-not-twice",
-    "lastguy-rate",
     "pricing-insurance",
     "pricing-diagnostic-fee",
-    "pricing-callback",
-    "lastguy-worst",
+    "pricing-pick-two",
+    "pricing-low-bid",
     "pricing-friend-price",
-    "pricing-pick-two"
+    "lastguy-worst",
+    "lastguy-panel",
+    "pricing-callback",
+    "pricing-once-not-twice",
+    "lastguy-rate"
   ],
-  "last_iso": "2026-12-20T23:20:12"
+  "last_iso": "2026-12-21T09:09:50"
 }

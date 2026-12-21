@@ -4,33 +4,35 @@
       "card-cpbj",
       "card-angi",
       "card-reviews",
-      "card-rev-plumb"
+      "card-rev-plumb",
+      "card-rev-roof"
     ],
-    "last_iso": "2026-12-20T17:35:56",
+    "last_iso": "2026-12-21T09:09:50",
     "day": {
-      "date": "2026-12-20",
-      "count": 3
+      "date": "2026-12-21",
+      "count": 1
     }
   },
   "ig": {
     "posted": [
       "carousel-leadsites"
     ],
-    "last_iso": "2026-12-20T08:34:19",
+    "last_iso": "2026-12-21T09:09:50",
     "day": {
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "count": 1
     }
   },
   "facebook": {
     "posted": [
       "card-cpbj",
-      "card-angi"
+      "card-angi",
+      "card-reviews"
     ],
-    "last_iso": "2026-12-20T17:35:56",
+    "last_iso": "2026-12-21T09:09:50",
     "day": {
-      "date": "2026-12-20",
-      "count": 2
+      "date": "2026-12-21",
+      "count": 1
     }
   }
 }

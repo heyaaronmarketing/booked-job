@@ -2,6 +2,13 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@kazwan.bsky.social**: Remote Latinos Launches Remote Latinos Pro at Build It To Sell It 2026
+
+A remote-staffing service for home-services, real-estate, healthcare, and agency owner...
+
+https://ohsem.me/2026/12/remote-latin
+  → https://bsky.app/profile/kazwan.bsky.social/post/3n56bq7l27w2w
+
 - **@crawlnine.bsky.social**: Try using your business website without a mouse.
 
 - Can you navigate it?
@@ -190,12 +197,3 @@ https://getpinnacle.ai/blog/speed-to-lead-plan-home-service-business
 
 - **@refigman.bsky.social**: As a small business owner, white male, a college education, skilled in the trades, more than any white male group in the USA, we’re discriminated against the most in an attempt to bring required balan
   → https://bsky.app/profile/refigman.bsky.social/post/3len6bblir22y
-
-- **@premarcu.bsky.social**: Rebuilt a quote-drafting flow for a small trades business.
-
-V1 wrote clean professional quotes. The owner rewrote every one.
-
-So I fed it his own past emails and had it copy his phrasing, not mine.
-
-A
-  → https://bsky.app/profile/premarcu.bsky.social/post/3mzuhohmb6x26
