@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T23:22:49Z",
+  "updated": "2026-12-21T05:18:59Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -78,38 +78,38 @@
     "tags": [
       {
         "tag": "#contractors",
-        "uses": 21,
+        "uses": 19,
         "link": "https://mastodon.social/tags/contractors"
       },
       {
         "tag": "#homeimprovement",
-        "uses": 21,
+        "uses": 19,
         "link": "https://mastodon.social/tags/homeimprovement"
       },
       {
         "tag": "#hvac",
-        "uses": 15,
+        "uses": 9,
         "link": "https://mastodon.social/tags/hvac"
       },
       {
         "tag": "#plumbing",
-        "uses": 11,
+        "uses": 7,
         "link": "https://mastodon.social/tags/plumbing"
       },
       {
         "tag": "#PlumbingJonesboroAR",
-        "uses": 8,
+        "uses": 7,
         "link": "https://mastodon.social/tags/PlumbingJonesboroAR"
       },
       {
-        "tag": "#roofing",
-        "uses": 7,
-        "link": "https://mastodon.social/tags/roofing"
+        "tag": "#hvacr",
+        "uses": 5,
+        "link": "https://mastodon.social/tags/hvacr"
       },
       {
-        "tag": "#hvacr",
-        "uses": 6,
-        "link": "https://mastodon.social/tags/hvacr"
+        "tag": "#roofing",
+        "uses": 5,
+        "link": "https://mastodon.social/tags/roofing"
       },
       {
         "tag": "#PlumbingUpgrades",
@@ -127,14 +127,14 @@
         "link": "https://mastodon.social/tags/RoofingServices"
       },
       {
-        "tag": "#Electricians",
-        "uses": 1,
-        "link": "https://mastodon.social/tags/Electricians"
-      },
-      {
         "tag": "#ElectricianStarterPrinting",
         "uses": 1,
         "link": "https://mastodon.social/tags/ElectricianStarterPrinting"
+      },
+      {
+        "tag": "#handyman",
+        "uses": 1,
+        "link": "https://mastodon.social/tags/handyman"
       }
     ],
     "accounts": [
@@ -165,7 +165,7 @@
       },
       {
         "handle": "@home-page-newyorktimes@flipboard.com",
-        "followers": 8448,
+        "followers": 8447,
         "link": "https://flipboard.com/@newyorktimes/home-page-91uottdbz"
       },
       {
@@ -201,14 +201,14 @@
     {
       "handle": "@hungcontractor.bsky.social",
       "display": "Hung contractor",
-      "followers": 8707,
+      "followers": 8706,
       "desc": "…",
       "link": "https://bsky.app/profile/hungcontractor.bsky.social"
     },
     {
       "handle": "@hndymn.bsky.social",
       "display": "HandymanNick",
-      "followers": 4447,
+      "followers": 4449,
       "desc": "Married pig faggot growing its hole, spreading some love and ffinding its tribe| 18+ | FF | piss | cum | big toys | big ",
       "link": "https://bsky.app/profile/hndymn.bsky.social"
     },
@@ -236,7 +236,7 @@
     {
       "handle": "@hvac66.bsky.social",
       "display": "William🇨🇦",
-      "followers": 1632,
+      "followers": 1633,
       "desc": "🇨🇦 🍁Windsor Ontario. Worn out service tech. Proud grandpa and lucky husband. Liberal. Manager. Teacher. Vaxed to the max",
       "link": "https://bsky.app/profile/hvac66.bsky.social"
     },
