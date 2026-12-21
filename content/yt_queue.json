@@ -196,6 +196,35 @@
       "video": "site/reels/bj-agency12k.mp4"
     },
     {
+      "id": "pod-ep02-howmany",
+      "hook": "519 reviews to rank #1 — you've got 12",
+      "title": "519 reviews to rank #1 — you've got 12 #Shorts",
+      "description": "519 reviews to rank #1 — you've got 12\n\nFull episode + free playbook: https://booked-job.com #Shorts",
+      "tags": [
+        "contractor",
+        "homeservices",
+        "leadgeneration",
+        "marketing"
+      ],
+      "video": "site/reels/pod-ep02-howmany.mp4"
+    },
+    {
+      "id": "bj-cpl",
+      "hook": "What a lead really costs",
+      "title": "What a lead really costs #Shorts",
+      "description": "One lead by trade: Electrical $39, HVAC $51, Plumbing $57, Roofing $79. And that's the cheap channel. Know your number or you're flying blind.\n\n👇 What's a lead cost in your trade?\n\n#leadgen #hvac #roofing #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
+      "tags": [
+        "leadgen",
+        "hvac",
+        "roofing",
+        "contractorlife",
+        "smallbusiness",
+        "tradeslife",
+        "homeservices"
+      ],
+      "video": "site/reels/bj-cpl.mp4"
+    },
+    {
       "id": "bj-ftc",
       "hook": "The FTC fined HomeAdvisor $7.2M",
       "title": "The FTC fined HomeAdvisor $7.2M #Shorts",
@@ -210,19 +239,6 @@
       ],
       "video": "site/reels/bj-ftc.mp4",
       "thumbnail": "site/thumbs/bj-ftc-thumb.png"
-    },
-    {
-      "id": "pod-ep02-howmany",
-      "hook": "519 reviews to rank #1 — you've got 12",
-      "title": "519 reviews to rank #1 — you've got 12 #Shorts",
-      "description": "519 reviews to rank #1 — you've got 12\n\nFull episode + free playbook: https://booked-job.com #Shorts",
-      "tags": [
-        "contractor",
-        "homeservices",
-        "leadgeneration",
-        "marketing"
-      ],
-      "video": "site/reels/pod-ep02-howmany.mp4"
     },
     {
       "id": "bj-yelp",
@@ -255,22 +271,6 @@
       "video": "site/reels/bj-track.mp4"
     },
     {
-      "id": "bj-speed",
-      "hook": "Answer in 5 minutes",
-      "title": "Answer in 5 minutes #Shorts",
-      "description": "78% of homeowners hire whoever answers first. Call back in 5 minutes and you're 21× more likely to close. Miss 1 in 7 calls and that's rent walking out the door.\n\n👇 How fast do you call a lead back?\n\n#speedtolead #sales #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
-      "tags": [
-        "speedtolead",
-        "sales",
-        "contractorlife",
-        "smallbusiness",
-        "tradeslife",
-        "homeservices"
-      ],
-      "video": "site/reels/bj-speed.mp4",
-      "thumbnail": "site/thumbs/bj-speed-thumb.png"
-    },
-    {
       "id": "bj-angi",
       "hook": "$79 for ONE Angi lead",
       "title": "$79 for ONE Angi lead #Shorts",
@@ -287,21 +287,6 @@
       "thumbnail": "site/thumbs/bj-angi-thumb.png"
     },
     {
-      "id": "bj-fakemaps",
-      "hook": "Someone cloned your Google listing",
-      "title": "Someone cloned your Google listing #Shorts",
-      "description": "Shady lead companies clone your Maps listing, grab your calls, and sell your customers back to you. Search your own name — if there are two of you, one is stealing.\n\n👇 Ever found a fake listing of your shop?\n\n#googlemaps #scamalert #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
-      "tags": [
-        "googlemaps",
-        "scamalert",
-        "contractorlife",
-        "smallbusiness",
-        "tradeslife",
-        "homeservices"
-      ],
-      "video": "site/reels/bj-fakemaps.mp4"
-    },
-    {
       "id": "bj-gbp",
       "hook": "Fix your Google profile",
       "title": "Fix your Google profile #Shorts",
@@ -315,51 +300,6 @@
         "homeservices"
       ],
       "video": "site/reels/bj-gbp.mp4"
-    },
-    {
-      "id": "pod-ep02-invisible",
-      "hook": "91% won't call a shop under 4 stars",
-      "title": "91% won't call a shop under 4 stars #Shorts",
-      "description": "91% won't call a shop under 4 stars\n\nFull episode + free playbook: https://booked-job.com #Shorts",
-      "tags": [
-        "contractor",
-        "homeservices",
-        "leadgeneration",
-        "marketing"
-      ],
-      "video": "site/reels/pod-ep02-invisible.mp4"
-    },
-    {
-      "id": "bj-cpl",
-      "hook": "What a lead really costs",
-      "title": "What a lead really costs #Shorts",
-      "description": "One lead by trade: Electrical $39, HVAC $51, Plumbing $57, Roofing $79. And that's the cheap channel. Know your number or you're flying blind.\n\n👇 What's a lead cost in your trade?\n\n#leadgen #hvac #roofing #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
-      "tags": [
-        "leadgen",
-        "hvac",
-        "roofing",
-        "contractorlife",
-        "smallbusiness",
-        "tradeslife",
-        "homeservices"
-      ],
-      "video": "site/reels/bj-cpl.mp4"
-    },
-    {
-      "id": "bj-anon98",
-      "hook": "98% of visitors vanish",
-      "title": "98% of visitors vanish #Shorts",
-      "description": "98% of the people who visit your site leave without a trace — no call, no form. You paid to get them there and they're gone. Capture them or keep renting.\n\n👇 Know how many visitors your site gets?\n\n#marketing #leadgen #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
-      "tags": [
-        "marketing",
-        "leadgen",
-        "contractorlife",
-        "smallbusiness",
-        "tradeslife",
-        "homeservices"
-      ],
-      "video": "site/reels/bj-anon98.mp4",
-      "thumbnail": "site/thumbs/bj-anon98-thumb.png"
     },
     {
       "id": "pod-ep01-refunds",
@@ -381,6 +321,35 @@
       "title": "How to Actually Get Google Reviews #shorts #trades"
     },
     {
+      "id": "pod-ep03-channels",
+      "hook": "Angi vs Thumbtack vs Google — real cost",
+      "title": "Angi vs Thumbtack vs Google — real cost #Shorts",
+      "description": "Angi vs Thumbtack vs Google — real cost\n\nFull episode + free playbook: https://booked-job.com #Shorts",
+      "tags": [
+        "contractor",
+        "homeservices",
+        "leadgeneration",
+        "marketing"
+      ],
+      "video": "site/reels/pod-ep03-channels.mp4"
+    },
+    {
+      "id": "bj-speed",
+      "hook": "Answer in 5 minutes",
+      "title": "Answer in 5 minutes #Shorts",
+      "description": "78% of homeowners hire whoever answers first. Call back in 5 minutes and you're 21× more likely to close. Miss 1 in 7 calls and that's rent walking out the door.\n\n👇 How fast do you call a lead back?\n\n#speedtolead #sales #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
+      "tags": [
+        "speedtolead",
+        "sales",
+        "contractorlife",
+        "smallbusiness",
+        "tradeslife",
+        "homeservices"
+      ],
+      "video": "site/reels/bj-speed.mp4",
+      "thumbnail": "site/thumbs/bj-speed-thumb.png"
+    },
+    {
       "id": "pod-ep02-fake",
       "hook": "Never buy fake reviews — here's why",
       "title": "Never buy fake reviews — here's why #Shorts",
@@ -392,22 +361,6 @@
         "marketing"
       ],
       "video": "site/reels/pod-ep02-fake.mp4"
-    },
-    {
-      "id": "bj-missedcall",
-      "hook": "Every missed call = the other guy's job",
-      "title": "Every missed call = the other guy's job #Shorts",
-      "description": "Shops miss about 1 in 7 calls. That customer isn't leaving a voicemail — they're dialing the next name on Google before you see the notification.\n\n👇 How many calls you think you miss?\n\n#missedcalls #sales #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
-      "tags": [
-        "missedcalls",
-        "sales",
-        "contractorlife",
-        "smallbusiness",
-        "tradeslife",
-        "homeservices"
-      ],
-      "video": "site/reels/bj-missedcall.mp4",
-      "thumbnail": "site/thumbs/bj-missedcall-thumb.png"
     },
     {
       "id": "stop-renting-leads",
@@ -428,6 +381,66 @@
         "angi alternatives",
         "contractor leads"
       ]
+    },
+    {
+      "id": "pod-ep01-ftc",
+      "hook": "The $7.2M FTC fine on Angi's leads",
+      "title": "The $7.2M FTC fine on Angi's leads #Shorts",
+      "description": "The $7.2M FTC fine on Angi's leads\n\nFull episode + free playbook: https://booked-job.com #Shorts",
+      "tags": [
+        "contractor",
+        "homeservices",
+        "leadgeneration",
+        "marketing"
+      ],
+      "video": "site/reels/pod-ep01-ftc.mp4"
+    },
+    {
+      "id": "bj-fakemaps",
+      "hook": "Someone cloned your Google listing",
+      "title": "Someone cloned your Google listing #Shorts",
+      "description": "Shady lead companies clone your Maps listing, grab your calls, and sell your customers back to you. Search your own name — if there are two of you, one is stealing.\n\n👇 Ever found a fake listing of your shop?\n\n#googlemaps #scamalert #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
+      "tags": [
+        "googlemaps",
+        "scamalert",
+        "contractorlife",
+        "smallbusiness",
+        "tradeslife",
+        "homeservices"
+      ],
+      "video": "site/reels/bj-fakemaps.mp4"
+    },
+    {
+      "id": "bj-anon98",
+      "hook": "98% of visitors vanish",
+      "title": "98% of visitors vanish #Shorts",
+      "description": "98% of the people who visit your site leave without a trace — no call, no form. You paid to get them there and they're gone. Capture them or keep renting.\n\n👇 Know how many visitors your site gets?\n\n#marketing #leadgen #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
+      "tags": [
+        "marketing",
+        "leadgen",
+        "contractorlife",
+        "smallbusiness",
+        "tradeslife",
+        "homeservices"
+      ],
+      "video": "site/reels/bj-anon98.mp4",
+      "thumbnail": "site/thumbs/bj-anon98-thumb.png"
+    },
+    {
+      "id": "bj-missedcall",
+      "hook": "Every missed call = the other guy's job",
+      "title": "Every missed call = the other guy's job #Shorts",
+      "description": "Shops miss about 1 in 7 calls. That customer isn't leaving a voicemail — they're dialing the next name on Google before you see the notification.\n\n👇 How many calls you think you miss?\n\n#missedcalls #sales #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
+      "tags": [
+        "missedcalls",
+        "sales",
+        "contractorlife",
+        "smallbusiness",
+        "tradeslife",
+        "homeservices"
+      ],
+      "video": "site/reels/bj-missedcall.mp4",
+      "thumbnail": "site/thumbs/bj-missedcall-thumb.png"
     },
     {
       "id": "bj-freecheck",
@@ -460,47 +473,6 @@
       ],
       "video": "site/reels/bj-ai.mp4",
       "thumbnail": "site/thumbs/bj-ai-thumb.png"
-    },
-    {
-      "id": "pod-ep01-ftc",
-      "hook": "The $7.2M FTC fine on Angi's leads",
-      "title": "The $7.2M FTC fine on Angi's leads #Shorts",
-      "description": "The $7.2M FTC fine on Angi's leads\n\nFull episode + free playbook: https://booked-job.com #Shorts",
-      "tags": [
-        "contractor",
-        "homeservices",
-        "leadgeneration",
-        "marketing"
-      ],
-      "video": "site/reels/pod-ep01-ftc.mp4"
-    },
-    {
-      "id": "pod-ep03-channels",
-      "hook": "Angi vs Thumbtack vs Google — real cost",
-      "title": "Angi vs Thumbtack vs Google — real cost #Shorts",
-      "description": "Angi vs Thumbtack vs Google — real cost\n\nFull episode + free playbook: https://booked-job.com #Shorts",
-      "tags": [
-        "contractor",
-        "homeservices",
-        "leadgeneration",
-        "marketing"
-      ],
-      "video": "site/reels/pod-ep03-channels.mp4"
-    },
-    {
-      "id": "bj-wordpress",
-      "hook": "Your WordPress site loses jobs",
-      "title": "Your WordPress site loses jobs #Shorts",
-      "description": "It's slow, it breaks, every plugin's a door left unlocked. Homeowners bounce in under 90 seconds. If it loads like 2012 they're calling the next guy.\n\n👇 What's your site built on?\n\n#webdesign #smallbusiness #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
-      "tags": [
-        "webdesign",
-        "smallbusiness",
-        "contractorlife",
-        "smallbusiness",
-        "tradeslife",
-        "homeservices"
-      ],
-      "video": "site/reels/bj-wordpress.mp4"
     },
     {
       "id": "pod-ep03-lie",
@@ -555,6 +527,36 @@
       "video": "site/reels/pod-ep02-onetap.mp4"
     },
     {
+      "id": "bj-trade",
+      "hook": "Which trade prints money",
+      "title": "Which trade prints money #Shorts",
+      "description": "Ranking the trades by cash per job: HVAC $2,110, Plumbing $1,714, Electrical $1,434. Painters… we didn't have the heart.\n\n👇 Where'd your trade land? Fight about it 👇\n\n#hvac #plumbing #electrician #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
+      "tags": [
+        "hvac",
+        "plumbing",
+        "electrician",
+        "contractorlife",
+        "smallbusiness",
+        "tradeslife",
+        "homeservices"
+      ],
+      "video": "site/reels/bj-trade.mp4",
+      "thumbnail": "site/thumbs/bj-trade-thumb.png"
+    },
+    {
+      "id": "pod-ep02-invisible",
+      "hook": "91% won't call a shop under 4 stars",
+      "title": "91% won't call a shop under 4 stars #Shorts",
+      "description": "91% won't call a shop under 4 stars\n\nFull episode + free playbook: https://booked-job.com #Shorts",
+      "tags": [
+        "contractor",
+        "homeservices",
+        "leadgeneration",
+        "marketing"
+      ],
+      "video": "site/reels/pod-ep02-invisible.mp4"
+    },
+    {
       "id": "lesson-reviews-decide",
       "hook": "They judge you before you say a word",
       "script": "Before a customer ever hears your voice, they've judged you by your reviews. Count, recency, and how you respond all matter. A shop with a hundred and forty recent reviews beats one with twelve, even at a higher price. Reviews aren't vanity. They're your close rate. Follow Booked Job.",
@@ -574,38 +576,6 @@
         "homeservices"
       ],
       "video": "site/reels/bj-scam.mp4"
-    },
-    {
-      "id": "bj-slow",
-      "hook": "Slow season starts in July",
-      "title": "Slow season starts in July #Shorts",
-      "description": "Demand triples Feb→July then falls off a cliff. Everybody markets in July when it's easy. The winners market in February.\n\n👇 Who's already dreading January?\n\n#marketing #seasonal #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
-      "tags": [
-        "marketing",
-        "seasonal",
-        "contractorlife",
-        "smallbusiness",
-        "tradeslife",
-        "homeservices"
-      ],
-      "video": "site/reels/bj-slow.mp4"
-    },
-    {
-      "id": "bj-trade",
-      "hook": "Which trade prints money",
-      "title": "Which trade prints money #Shorts",
-      "description": "Ranking the trades by cash per job: HVAC $2,110, Plumbing $1,714, Electrical $1,434. Painters… we didn't have the heart.\n\n👇 Where'd your trade land? Fight about it 👇\n\n#hvac #plumbing #electrician #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
-      "tags": [
-        "hvac",
-        "plumbing",
-        "electrician",
-        "contractorlife",
-        "smallbusiness",
-        "tradeslife",
-        "homeservices"
-      ],
-      "video": "site/reels/bj-trade.mp4",
-      "thumbnail": "site/thumbs/bj-trade-thumb.png"
     },
     {
       "id": "bj-stormchaser",
@@ -636,24 +606,34 @@
       "video": "site/reels/pod-ep01-speed.mp4"
     },
     {
-      "id": "money-leaks",
-      "hook": "3 ways shops bleed money",
-      "script": "Here's three ways your shop bleeds money you never even see. Number one: change orders you never billed for. The job grew, the invoice didn't. Number two: quick favors. There's no such thing as a five minute favor on a paying job. Number three: you're not charging for the drive. Windshield time is still time. Plug those three leaks, and you just gave yourself a raise. Follow Booked Job.",
-      "title": "3 Ways Your Contracting Business Bleeds Money #shorts",
-      "description": "Three money leaks every service business has — change orders, quick favors, and unbilled drive time. Fix them and give yourself a raise.\n\nMore for service pros: https://booked-job.com/\n\n#shorts #contractor #smallbusiness #trades #pricing",
+      "id": "bj-wordpress",
+      "hook": "Your WordPress site loses jobs",
+      "title": "Your WordPress site loses jobs #Shorts",
+      "description": "It's slow, it breaks, every plugin's a door left unlocked. Homeowners bounce in under 90 seconds. If it loads like 2012 they're calling the next guy.\n\n👇 What's your site built on?\n\n#webdesign #smallbusiness #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
       "tags": [
-        "contractor",
-        "trades",
-        "home service business",
-        "plumber",
-        "roofer",
-        "hvac",
-        "electrician",
-        "small business",
-        "contractor pricing",
-        "contractor business",
-        "getting paid"
-      ]
+        "webdesign",
+        "smallbusiness",
+        "contractorlife",
+        "smallbusiness",
+        "tradeslife",
+        "homeservices"
+      ],
+      "video": "site/reels/bj-wordpress.mp4"
+    },
+    {
+      "id": "bj-slow",
+      "hook": "Slow season starts in July",
+      "title": "Slow season starts in July #Shorts",
+      "description": "Demand triples Feb→July then falls off a cliff. Everybody markets in July when it's easy. The winners market in February.\n\n👇 Who's already dreading January?\n\n#marketing #seasonal #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
+      "tags": [
+        "marketing",
+        "seasonal",
+        "contractorlife",
+        "smallbusiness",
+        "tradeslife",
+        "homeservices"
+      ],
+      "video": "site/reels/bj-slow.mp4"
     },
     {
       "id": "pod-ep01-shared",
@@ -702,25 +682,30 @@
       ]
     },
     {
+      "id": "money-leaks",
+      "hook": "3 ways shops bleed money",
+      "script": "Here's three ways your shop bleeds money you never even see. Number one: change orders you never billed for. The job grew, the invoice didn't. Number two: quick favors. There's no such thing as a five minute favor on a paying job. Number three: you're not charging for the drive. Windshield time is still time. Plug those three leaks, and you just gave yourself a raise. Follow Booked Job.",
+      "title": "3 Ways Your Contracting Business Bleeds Money #shorts",
+      "description": "Three money leaks every service business has — change orders, quick favors, and unbilled drive time. Fix them and give yourself a raise.\n\nMore for service pros: https://booked-job.com/\n\n#shorts #contractor #smallbusiness #trades #pricing",
+      "tags": [
+        "contractor",
+        "trades",
+        "home service business",
+        "plumber",
+        "roofer",
+        "hvac",
+        "electrician",
+        "small business",
+        "contractor pricing",
+        "contractor business",
+        "getting paid"
+      ]
+    },
+    {
       "id": "lesson-cpl-vs-cpbj",
       "hook": "A cheap lead can be your most expensive one",
       "script": "Cost per lead is the bait. Cost per booked job is the meal. A cheap lead that never books is the most expensive lead there is. Stop judging a source by the sticker price. Judge it by what a booked job actually costs you. Follow Booked Job.",
       "title": "Why Cheap Leads Are a Trap (CPL vs CPBJ) #shorts #contractor"
-    },
-    {
-      "id": "bj-cheapbid",
-      "hook": "Cheapest bid costs the most",
-      "title": "Cheapest bid costs the most #Shorts",
-      "description": "You lowball to win, then eat change orders and cut corners to survive it. The guy who bid high has margin to do it right. Stop apologizing for your price.\n\n👇 Ever lose a job on price and dodge a bullet?\n\n#pricing #contractorlife #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
-      "tags": [
-        "pricing",
-        "contractorlife",
-        "contractorlife",
-        "smallbusiness",
-        "tradeslife",
-        "homeservices"
-      ],
-      "video": "site/reels/bj-cheapbid.mp4"
     },
     {
       "id": "pod-ep03-trap",
@@ -781,17 +766,19 @@
       "title": "Win Google's Map Pack (It's Free) #shorts #contractor"
     },
     {
-      "id": "pod-ep03-verdict",
-      "hook": "The 2 numbers every contractor tracks",
-      "title": "The 2 numbers every contractor tracks #Shorts",
-      "description": "The 2 numbers every contractor tracks\n\nFull episode + free playbook: https://booked-job.com #Shorts",
+      "id": "bj-cheapbid",
+      "hook": "Cheapest bid costs the most",
+      "title": "Cheapest bid costs the most #Shorts",
+      "description": "You lowball to win, then eat change orders and cut corners to survive it. The guy who bid high has margin to do it right. Stop apologizing for your price.\n\n👇 Ever lose a job on price and dodge a bullet?\n\n#pricing #contractorlife #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
       "tags": [
-        "contractor",
-        "homeservices",
-        "leadgeneration",
-        "marketing"
+        "pricing",
+        "contractorlife",
+        "contractorlife",
+        "smallbusiness",
+        "tradeslife",
+        "homeservices"
       ],
-      "video": "site/reels/pod-ep03-verdict.mp4"
+      "video": "site/reels/bj-cheapbid.mp4"
     },
     {
       "id": "pod-ep01-wrongnum",
@@ -805,6 +792,19 @@
         "marketing"
       ],
       "video": "site/reels/pod-ep01-wrongnum.mp4"
+    },
+    {
+      "id": "pod-ep03-verdict",
+      "hook": "The 2 numbers every contractor tracks",
+      "title": "The 2 numbers every contractor tracks #Shorts",
+      "description": "The 2 numbers every contractor tracks\n\nFull episode + free playbook: https://booked-job.com #Shorts",
+      "tags": [
+        "contractor",
+        "homeservices",
+        "leadgeneration",
+        "marketing"
+      ],
+      "video": "site/reels/pod-ep03-verdict.mp4"
     },
     {
       "id": "lesson-website-job",

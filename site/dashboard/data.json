@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T08:56",
+  "updated": "2026-12-21T16:30",
   "goals": {
     "label": "Month 2 \u2014 Convert the audience we built",
     "end": "2026-08-27",
@@ -41,9 +41,9 @@
       {
         "label": "FB engagement",
         "icon": "\ud83d\udd25",
-        "current": 3,
+        "current": 2,
         "target": 60,
-        "pct": 5,
+        "pct": 3,
         "on_track": false
       },
       {
@@ -111,7 +111,7 @@
   },
   "content": {
     "posts_published": 73,
-    "reactions": 3,
+    "reactions": 2,
     "comments": 0,
     "shares": 0,
     "reels_published": 57,
@@ -137,7 +137,7 @@
   "instagram": {
     "connected": true,
     "followers": 1,
-    "media": 815
+    "media": 818
   },
   "email": {
     "subscribers": 165
@@ -172,8 +172,8 @@
     },
     "cloudflare": {
       "pageviews_daily": 1556,
-      "pageviews_weekly": 7481,
-      "pageviews_monthly": 17691
+      "pageviews_weekly": 7822,
+      "pageviews_monthly": 18032
     },
     "total_clicks": 0,
     "total_impressions": 4,
@@ -190,19 +190,19 @@
     },
     "tiktok": {
       "name": "bookedjob",
-      "posts": 48,
+      "posts": 47,
       "views": 15,
-      "reactions": 2,
+      "reactions": 1,
       "comments": 0,
       "engagement_rate": 0
     },
     "linkedin": {
       "name": "Booked Job",
       "posts": 12,
-      "views": 16,
+      "views": 21,
       "reactions": 0,
       "comments": 0,
-      "engagement_rate": 0
+      "engagement_rate": 3.9
     }
   },
   "agents": [
@@ -415,7 +415,7 @@
     {
       "name": "Blog",
       "status": "live",
-      "count": 162,
+      "count": 163,
       "unit": "articles",
       "grade": "B",
       "group": "content"
@@ -437,7 +437,7 @@
       "group": "social",
       "views": 1650,
       "followers": 20,
-      "likes": 3
+      "likes": 2
     },
     {
       "name": "Instagram",
@@ -446,7 +446,7 @@
       "unit": "posts",
       "grade": "B",
       "group": "social",
-      "views": 372,
+      "views": 373,
       "followers": 1
     },
     {
@@ -487,12 +487,12 @@
     {
       "name": "Bluesky",
       "status": "live",
-      "count": 9,
+      "count": 10,
       "unit": "posts",
       "followers": 422,
       "grade": "A",
       "group": "social",
-      "likes": 24
+      "likes": 23
     },
     {
       "name": "Mastodon",
@@ -542,8 +542,8 @@
       "status": "live",
       "count": 68,
       "unit": "posts (Buffer)",
-      "stat": "35 reach \u00b7 0 reactions",
-      "views": 16,
+      "stat": "56 reach \u00b7 0 reactions",
+      "views": 21,
       "likes": 0,
       "grade": "B",
       "group": "social"
@@ -553,9 +553,9 @@
       "status": "live",
       "count": 85,
       "unit": "videos (Buffer)",
-      "stat": "15 views \u00b7 2 reactions",
+      "stat": "15 views \u00b7 1 reactions",
       "views": 15,
-      "likes": 2,
+      "likes": 1,
       "grade": "B",
       "group": "social"
     },
@@ -599,7 +599,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 14
+        "count": 16
       },
       {
         "type": "Polls",
@@ -629,7 +629,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 14
+        "count": 16
       },
       {
         "type": "Long video",
@@ -685,7 +685,7 @@
       {
         "type": "Native video",
         "status": "live",
-        "count": 26
+        "count": 27
       },
       {
         "type": "Articles",
@@ -716,12 +716,12 @@
       {
         "type": "Posts",
         "status": "live",
-        "count": 9
+        "count": 10
       },
       {
         "type": "Video",
         "status": "live",
-        "count": 42
+        "count": 43
       }
     ],
     "Mastodon": [
@@ -780,7 +780,7 @@
       {
         "type": "Video",
         "status": "live",
-        "count": 44
+        "count": 45
       }
     ]
   },
@@ -822,16 +822,16 @@
     }
   ],
   "funnel": {
-    "reach": 33406,
-    "engagement": 3,
+    "reach": 33413,
+    "engagement": 2,
     "audience": 611,
     "cr_clicks": 263
   },
   "trends": {
     "audience": 13,
-    "engagement": -2,
+    "engagement": -3,
     "email": 0,
-    "reach": -1165
+    "reach": -1158
   },
   "mafia": {
     "metrics": [
@@ -847,7 +847,7 @@
       },
       {
         "label": "Total Posts",
-        "value": 1729,
+        "value": 1731,
         "grade": "A"
       },
       {
@@ -862,7 +862,7 @@
       },
       {
         "label": "Engagement",
-        "value": 3,
+        "value": 2,
         "grade": "F"
       }
     ],

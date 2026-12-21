@@ -2,6 +2,21 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@geckomodeai.bsky.social**: Our essay on how market makers like Jane Street actually earn, and what that means for whoever is on the other side:
+www.geckomode.ai/blog/jane-s...
+
+Full disclosure: Gecko, the trading journal, is ou
+  → https://bsky.app/profile/geckomodeai.bsky.social/post/3n57dayzmdx2w
+
+- **@premarcu.bsky.social**: Rebuilt a quote-drafting flow for a small trades business.
+
+V1 wrote clean professional quotes. The owner rewrote every one.
+
+So I fed it his own past emails and had it copy his phrasing, not mine.
+
+A
+  → https://bsky.app/profile/premarcu.bsky.social/post/3mzuhohmb6x26
+
 - **@kazwan.bsky.social**: Remote Latinos Launches Remote Latinos Pro at Build It To Sell It 2026
 
 A remote-staffing service for home-services, real-estate, healthcare, and agency owner...
@@ -189,11 +204,3 @@ One platform to buy and sell renewable energy directly: an open marketplace and 
 
 https://ohsem.me/2026/12/e-home-household-service-holdings-limited-nasdaq-ejh-announces-subsidiary-signs-three-year-rmb1-5-billion-whole-home-smart
   → https://bsky.app/profile/kazwan.bsky.social/post/3n4x24nreto2p
-
-- **@getpinnacleai.bsky.social**: You're on a roof, a new customer calls, and your phone rings out. What happens next?
-
-https://getpinnacle.ai/blog/speed-to-lead-plan-home-service-business
-  → https://bsky.app/profile/getpinnacleai.bsky.social/post/3n4xafhomxs2h
-
-- **@refigman.bsky.social**: As a small business owner, white male, a college education, skilled in the trades, more than any white male group in the USA, we’re discriminated against the most in an attempt to bring required balan
-  → https://bsky.app/profile/refigman.bsky.social/post/3len6bblir22y

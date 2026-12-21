@@ -1,6 +1,30 @@
 {
   "entries": [
     {
+      "ts": "2026-12-21T16:43",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Posted to Mastodon: 5 Website Fixes to Make Over the Holiday Downtime"
+    },
+    {
+      "ts": "2026-12-21T16:43",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Posted engagement to Bluesky: lastguy flextape"
+    },
+    {
+      "ts": "2026-12-21T16:43",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Syndicated to Telegraph: 5 Website Fixes to Make Over the Holiday Downtime"
+    },
+    {
+      "ts": "2026-12-21T16:43",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Syndicated to Blogger (backlink): 5 Website Fixes to Make Over the Holiday Downtime"
+    },
+    {
       "ts": "2026-12-21T09:09",
       "kind": "site",
       "icon": "🌐",
@@ -1175,30 +1199,6 @@
       "kind": "site",
       "icon": "🌐",
       "text": "Posted engagement to Bluesky: lastguy worst"
-    },
-    {
-      "ts": "2026-11-09T00:05",
-      "kind": "site",
-      "icon": "🌐",
-      "text": "Queued engagement to LinkedIn: humor monday"
-    },
-    {
-      "ts": "2026-11-09T00:05",
-      "kind": "site",
-      "icon": "🌐",
-      "text": "Queued engagement to LinkedIn: humor porta potty"
-    },
-    {
-      "ts": "2026-11-09T00:05",
-      "kind": "site",
-      "icon": "🌐",
-      "text": "Posted engagement to Bluesky: pricing friend price"
-    },
-    {
-      "ts": "2026-11-08T17:52",
-      "kind": "site",
-      "icon": "🌐",
-      "text": "Queued engagement to LinkedIn: humor gas station"
     }
   ]
 }
