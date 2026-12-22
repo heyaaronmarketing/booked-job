@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T03:51:21Z",
+  "updated": "2026-12-22T11:22:21Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -78,17 +78,17 @@
     "tags": [
       {
         "tag": "#contractors",
-        "uses": 21,
+        "uses": 22,
         "link": "https://mastodon.social/tags/contractors"
       },
       {
         "tag": "#homeimprovement",
-        "uses": 18,
+        "uses": 19,
         "link": "https://mastodon.social/tags/homeimprovement"
       },
       {
         "tag": "#hvac",
-        "uses": 8,
+        "uses": 9,
         "link": "https://mastodon.social/tags/hvac"
       },
       {
@@ -98,7 +98,7 @@
       },
       {
         "tag": "#PlumbingJonesboroAR",
-        "uses": 7,
+        "uses": 8,
         "link": "https://mastodon.social/tags/PlumbingJonesboroAR"
       },
       {
@@ -140,7 +140,7 @@
     "accounts": [
       {
         "handle": "@BusinessInsider@flipboard.com",
-        "followers": 471337,
+        "followers": 471336,
         "link": "https://flipboard.com/@BusinessInsider"
       },
       {
@@ -155,7 +155,7 @@
       },
       {
         "handle": "@homeassistant@fosstodon.org",
-        "followers": 24070,
+        "followers": 24078,
         "link": "https://fosstodon.org/@homeassistant"
       },
       {

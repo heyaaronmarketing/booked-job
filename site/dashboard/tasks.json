@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "daily": [
     {
       "id": "fb-share",
@@ -55,13 +55,22 @@
       "id": "bluesky-q0",
       "platform": "Bluesky",
       "emoji": "🦋",
+      "task": "Reply to @johnbreslin.eurosky.social: “Tesla revealed it will open a 2017 Service-Plus outlet in Dublin, with Supercharging in Co…”",
+      "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
+      "link": "https://bsky.app/profile/johnbreslin.eurosky.social/post/3n57a5sdf6c2b",
+      "est": "2 min"
+    },
+    {
+      "id": "bluesky-q1",
+      "platform": "Bluesky",
+      "emoji": "🦋",
       "task": "Reply to @geckomodeai.bsky.social: “Our essay on how market makers like Jane Street actually earn, and what that means for who…”",
       "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
       "link": "https://bsky.app/profile/geckomodeai.bsky.social/post/3n57dayzmdx2w",
       "est": "2 min"
     },
     {
-      "id": "bluesky-q1",
+      "id": "bluesky-q2",
       "platform": "Bluesky",
       "emoji": "🦋",
       "task": "Reply to @premarcu.bsky.social: “Rebuilt a quote-drafting flow for a small trades business.  V1 wrote clean professional qu…”",
@@ -70,7 +79,7 @@
       "est": "2 min"
     },
     {
-      "id": "bluesky-q2",
+      "id": "bluesky-q3",
       "platform": "Bluesky",
       "emoji": "🦋",
       "task": "Reply to @kazwan.bsky.social: “Remote Latinos Launches Remote Latinos Pro at Build It To Sell It 2026  A remote-staffing …”",
@@ -79,21 +88,12 @@
       "est": "2 min"
     },
     {
-      "id": "bluesky-q3",
+      "id": "bluesky-q4",
       "platform": "Bluesky",
       "emoji": "🦋",
       "task": "Reply to @crawlnine.bsky.social: “Try using your business website without a mouse.  - Can you navigate it? - Find a service?…”",
       "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
       "link": "https://bsky.app/profile/crawlnine.bsky.social/post/3n4dhjlxhhi2j",
-      "est": "2 min"
-    },
-    {
-      "id": "bluesky-q4",
-      "platform": "Bluesky",
-      "emoji": "🦋",
-      "task": "Reply to @extremecdnliberal.bsky.social: “Former spy chiefs warn #Carney to tread carefully with new FOREIGN SPY SERVICE Yeah, becau…”",
-      "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
-      "link": "https://bsky.app/profile/extremecdnliberal.bsky.social/post/3n4hbitl4wk2p",
       "est": "2 min"
     },
     {

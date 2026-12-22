@@ -2,6 +2,43 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@stylelib.org**: The Qlean – Housekeeping  Cleaning Company WordPress Theme
+
+ https://stylelib.org/?p=95925 
+
+#cleaning #electrician #handyman #plumbing #renovation #service #themeforest #themerex #wordpress #agency #
+  → https://bsky.app/profile/stylelib.org/post/3n4meonv2hf2w
+
+- **@rootkeep.family**: Who owns what in your family business? In RootKeep’s Companies module, keep shareholders, roles, assets and open questions together.
+
+The Murphys are fictional. AI illustration and real demo screens.
+
+  → https://bsky.app/profile/rootkeep.family/post/3n4mrsqiv22l5
+
+- **@flagstaffspotlight.bsky.social**: What does one business per category mean on our Flagstaff card? Only 1 plumber, 1 cleaner, 1 electrician. No competitor next to your ad.
+  → https://bsky.app/profile/flagstaffspotlight.bsky.social/post/3n4o5katqgz2l
+
+- **@localify.uk**: If someone asked ChatGPT for a good roofer, electrician or solicitor near you, would it name your business?
+
+AI answers draw on your website, your Google listing and what other sites say about you. Wh
+  → https://bsky.app/profile/localify.uk/post/3n4pi5wlb5c2h
+
+- **@managednerds.tech**: Same "electrician near me" search in Martinez and North Augusta: two different lists. Distance you can't change. Your Business Profile, service areas and matching listings you can: https://www.managed
+  → https://bsky.app/profile/managednerds.tech/post/3n4qiuslvr52i
+
+- **@bivincoelectric.bsky.social**: ⚡🔧 What's the Difference Between a Commercial and Industrial Electrician? Explains key differences in job responsibilities, work environments, electrical systems, specialized skills. #CommercialElectr
+  → https://bsky.app/profile/bivincoelectric.bsky.social/post/3n4z2my4ugc2f
+
+- **@natlantastar.bsky.social**: A Sandy Springs HVAC company builds its business one referral at a time
+
+Dana Marek sometimes hears a question from customers: Why haven’t we heard of your company before?...
+  → https://bsky.app/profile/natlantastar.bsky.social/post/3mxra5dbutq2a
+
+- **@whatagentscando.com**: Own a small business? Your old quotes might be money.
+
+An HVAC owner had Grok Bot send 100+ personal follow-ups from his phone, each using the customer's real appointment. He says one became a $2,000 
+  → https://bsky.app/profile/whatagentscando.com/post/3mz6wxrgndd2z
+
 - **@johnbreslin.eurosky.social**: Tesla revealed it will open a 2017 Service-Plus outlet in Dublin, with Supercharging in Cork, Galway << where?! :-) https://goo.gl/wIAVgV
   → https://bsky.app/profile/johnbreslin.eurosky.social/post/3n57a5sdf6c2b
 
@@ -167,38 +204,3 @@ blog.barlodi
 
 - **@wilsoncountysource.bsky.social**: Retrofitting Older Commercial HVAC Systems: What's the ROI on Aging Equipment Upgrades? - https://wilsoncountysource.com/retrofitting-older-commercial-hvac-systems-whats-the-roi-on-aging-equipment-upg
   → https://bsky.app/profile/wilsoncountysource.bsky.social/post/3mv6d2vhchs2b
-
-- **@handle.invalid**: If you own an HVAC, plumbing, or electrical company, when did you last check your Google Business Profile yourself?
-
-You know, a lot of times an owner tells me, “We already had somebody set that up.” 
-  → https://bsky.app/profile/handle.invalid/post/3mx7ssrdqs52g
-
-- **@rutherfordsource.bsky.social**: Retrofitting Older Commercial HVAC Systems: What's the ROI on Aging Equipment Upgrades?- https://rutherfordsource.com/retrofitting-older-commercial-hvac-systems-whats-the-roi-on-aging-equipment-upgrad
-  → https://bsky.app/profile/rutherfordsource.bsky.social/post/3n2t32mvobn2e
-
-- **@emily02-00.bsky.social**: ext-7016689.livejournal.com/10654.html?n...
-  → https://bsky.app/profile/emily02-00.bsky.social/post/3n4mq6ooeh22x
-
-- **@kazwan.bsky.social**: Roofing Contractor Marketing Plan With Revenue Projections: Service Announced
-
-Roofing contractors can now access a customized 12-month marketing plan f...
-
-https://ohsem.me/2026/12/roofing-contractor
-  → https://bsky.app/profile/kazwan.bsky.social/post/3n4ncmlkcgh2w
-
-- **@websitebuilders.bsky.social**: Your landscaping/roofing/HVAC business deserves a website that actually converts. We handle the whole thing: custom site, local SEO, AI chatbot answering calls 24/7, automated lead follow-ups. Result?
-  → https://bsky.app/profile/websitebuilders.bsky.social/post/3n4y7cobvyz2m
-
-- **@robbertveer.bsky.social**: For a first email to a plumber, think about the customer with a leak after hours. Can they tell whether the company covers their street? That question makes the email specific to the business.
-  → https://bsky.app/profile/robbertveer.bsky.social/post/3n4xjj7vaub2x
-
-- **@bmr-bc.bsky.social**: When somebody asks their phone for a plumber in your town, who comes up?
-
-Google's top 3 is half of it now. The AI answer on top picks its own list.
-
-I take one business per trade per town. Reply with
-  → https://bsky.app/profile/bmr-bc.bsky.social/post/3n4yctqdvmb2v
-
-- **@suncontract.org**: What do a solar roof, a battery in the garage and a buyer for your surplus power have in common? Us. ☀️
-One platform to buy and sell renewable energy directly: an open marketplace and smart energy sha
-  → https://bsky.app/profile/suncontract.org/post/3n4wq4t6rps2x
