@@ -2,6 +2,20 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@stylelib.org**: Fouens – Carpet Cleaning WordPress Theme
+
+ https://stylelib.org/?p=208599 
+
+#cleaning #cleaningcompany #electrician #handyman #themeforest #wordpress #business #plumber #corporate #maintenance
+  → https://bsky.app/profile/stylelib.org/post/3n4ilybi35n25
+
+- **@stylelib.org**: Renovation – Repair Service, Home Maintenance Elementor WP Theme
+
+ https://stylelib.org/?p=95931 
+
+#constructor #electrician #renovation #service #themeforest #wordpress #business #building #company #
+  → https://bsky.app/profile/stylelib.org/post/3n4isoucbod2m
+
 - **@stylelib.org**: The Qlean – Housekeeping  Cleaning Company WordPress Theme
 
  https://stylelib.org/?p=95925 
@@ -197,10 +211,3 @@ Ever found yourself on the job thinking, there has to be a better way to do this
 
 - **@growbasementfinish.bsky.social**: Your competitors have websites. Do you have a lead machine? GYRO transforms basic contractor sites into powerful marketing tools that consistently deliver qualified basement finishing leads. Here is e
   → https://bsky.app/profile/growbasementfinish.bsky.social/post/3n3qcr27vpc25
-
-- **@barlodigital.bsky.social**: Would you pay twice as much for a lead? At $600 per source, 20 leads with 3 bookings cost $200 per booking. Ten with 4 cost $150. Then check jobs won. An example for our contractor guide.
-blog.barlodi
-  → https://bsky.app/profile/barlodigital.bsky.social/post/3n4kixcs3zc2g
-
-- **@wilsoncountysource.bsky.social**: Retrofitting Older Commercial HVAC Systems: What's the ROI on Aging Equipment Upgrades? - https://wilsoncountysource.com/retrofitting-older-commercial-hvac-systems-whats-the-roi-on-aging-equipment-upg
-  → https://bsky.app/profile/wilsoncountysource.bsky.social/post/3mv6d2vhchs2b

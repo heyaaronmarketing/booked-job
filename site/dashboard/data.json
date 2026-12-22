@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T05:22",
+  "updated": "2026-12-22T13:10",
   "goals": {
     "label": "Month 2 \u2014 Convert the audience we built",
     "end": "2026-08-27",
@@ -172,8 +172,8 @@
     },
     "cloudflare": {
       "pageviews_daily": 804,
-      "pageviews_weekly": 7283,
-      "pageviews_monthly": 18452
+      "pageviews_weekly": 7587,
+      "pageviews_monthly": 18756
     },
     "total_clicks": 0,
     "total_impressions": 4,
@@ -198,11 +198,11 @@
     },
     "linkedin": {
       "name": "Booked Job",
-      "posts": 10,
-      "views": 20,
+      "posts": 11,
+      "views": 22,
       "reactions": 0,
       "comments": 0,
-      "engagement_rate": 3.95
+      "engagement_rate": 3.9
     }
   },
   "agents": [
@@ -446,7 +446,7 @@
       "unit": "posts",
       "grade": "B",
       "group": "social",
-      "views": 318,
+      "views": 458,
       "followers": 1
     },
     {
@@ -487,7 +487,7 @@
     {
       "name": "Bluesky",
       "status": "live",
-      "count": 12,
+      "count": 13,
       "unit": "posts",
       "followers": 421,
       "grade": "A",
@@ -542,8 +542,8 @@
       "status": "live",
       "count": 68,
       "unit": "posts (Buffer)",
-      "stat": "55 reach \u00b7 0 reactions",
-      "views": 20,
+      "stat": "56 reach \u00b7 0 reactions",
+      "views": 22,
       "likes": 0,
       "grade": "B",
       "group": "social"
@@ -599,7 +599,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 20
+        "count": 2
       },
       {
         "type": "Polls",
@@ -629,7 +629,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 20
+        "count": 2
       },
       {
         "type": "Long video",
@@ -716,7 +716,7 @@
       {
         "type": "Posts",
         "status": "live",
-        "count": 12
+        "count": 13
       },
       {
         "type": "Video",
@@ -822,7 +822,7 @@
     }
   ],
   "funnel": {
-    "reach": 33269,
+    "reach": 33558,
     "engagement": 3,
     "audience": 610,
     "cr_clicks": 264
@@ -831,7 +831,7 @@
     "audience": 10,
     "engagement": -2,
     "email": 0,
-    "reach": -861
+    "reach": -572
   },
   "mafia": {
     "metrics": [
@@ -847,7 +847,7 @@
       },
       {
         "label": "Total Posts",
-        "value": 1736,
+        "value": 1737,
         "grade": "A"
       },
       {
