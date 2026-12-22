@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-21T16:30",
+  "generated": "2026-12-21T21:51",
   "min_views_for_rank": 20,
   "channels": {
     "FB Reels": {
       "posts": 25,
-      "views": 4603,
-      "engagements": 1,
-      "er": 0.02
+      "views": 4584,
+      "engagements": 2,
+      "er": 0.04
     },
     "YT Shorts": {
       "posts": 25,
@@ -17,8 +17,8 @@
     "TikTok": {
       "posts": 1,
       "views": 15,
-      "engagements": 1,
-      "er": 6.67
+      "engagements": 0,
+      "er": 0.0
     }
   },
   "post_count": 51,
@@ -73,6 +73,18 @@
     },
     {
       "channel": "FB Reels",
+      "id": "2121285121833649",
+      "caption": "You don't lose jobs on price \u2014 you lose them on the phone. New episode 'Answer Your Phone' free at booked-job.com/podcast. \ud83c\udfa7 @PlayMorePods #",
+      "views": 212,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "engagements": 1,
+      "er": 0.47,
+      "date": "2026-12-21"
+    },
+    {
+      "channel": "FB Reels",
       "id": "2403196853835425",
       "caption": "Porno or Plumbing, round 3. You decide \u2014 adult film, or real jobsite quote? booked-job.com/podcast \ud83c\udfa7 @PlayMorePods #PodcastsOnAmazonMusic\n\n\ud83d\udee0",
       "views": 205,
@@ -106,33 +118,9 @@
       "engagements": 0,
       "er": 0.0,
       "date": "2026-12-20"
-    },
-    {
-      "channel": "FB Reels",
-      "id": "2296924777549423",
-      "caption": "We hated our competitor, so we paid to have his radio ad made. Pure vendetta. From Get Booked, Not F***ed \u2014 free at booked-job.com/podcast. ",
-      "views": 113,
-      "reactions": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagements": 0,
-      "er": 0.0,
-      "date": "2026-12-19"
     }
   ],
   "bottom": [
-    {
-      "channel": "FB Reels",
-      "id": "837227192819068",
-      "caption": "Your next customer isn't Googling a plumber \u2014 they're asking ChatGPT. 35% now start with AI, and it names 3 shops. If you're not one, you do",
-      "views": 231,
-      "reactions": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagements": 0,
-      "er": 0.0,
-      "date": "2026-12-04"
-    },
     {
       "channel": "FB Reels",
       "id": "3662099347282817",
@@ -216,6 +204,18 @@
       "engagements": 0,
       "er": 0.0,
       "date": "2026-12-11"
+    },
+    {
+      "channel": "FB Reels",
+      "id": "1041027419046985",
+      "caption": "98% of the people who visit your site leave without a trace \u2014 no call, no form. You paid to get them there and they're gone. Capture them or",
+      "views": 96,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagements": 0,
+      "er": 0.0,
+      "date": "2026-12-13"
     }
   ],
   "note": "ER = (reactions+comments+shares)/views, %. 'top' = hooks that earned a reaction when seen; feed these patterns into new posts. Everything near 0 = reach without resonance (content problem)."

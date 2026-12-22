@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T22:30:50Z",
+  "updated": "2026-12-22T03:51:21Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -77,34 +77,29 @@
   "mastodon": {
     "tags": [
       {
-        "tag": "#homeimprovement",
-        "uses": 23,
-        "link": "https://mastodon.social/tags/homeimprovement"
-      },
-      {
         "tag": "#contractors",
-        "uses": 22,
+        "uses": 21,
         "link": "https://mastodon.social/tags/contractors"
       },
       {
+        "tag": "#homeimprovement",
+        "uses": 18,
+        "link": "https://mastodon.social/tags/homeimprovement"
+      },
+      {
         "tag": "#hvac",
-        "uses": 9,
+        "uses": 8,
         "link": "https://mastodon.social/tags/hvac"
       },
       {
-        "tag": "#PlumbingJonesboroAR",
-        "uses": 9,
-        "link": "https://mastodon.social/tags/PlumbingJonesboroAR"
-      },
-      {
         "tag": "#plumbing",
-        "uses": 7,
+        "uses": 8,
         "link": "https://mastodon.social/tags/plumbing"
       },
       {
-        "tag": "#roofing",
-        "uses": 6,
-        "link": "https://mastodon.social/tags/roofing"
+        "tag": "#PlumbingJonesboroAR",
+        "uses": 7,
+        "link": "https://mastodon.social/tags/PlumbingJonesboroAR"
       },
       {
         "tag": "#hvacr",
@@ -112,9 +107,24 @@
         "link": "https://mastodon.social/tags/hvacr"
       },
       {
+        "tag": "#roofing",
+        "uses": 5,
+        "link": "https://mastodon.social/tags/roofing"
+      },
+      {
+        "tag": "#RoofingServices",
+        "uses": 5,
+        "link": "https://mastodon.social/tags/RoofingServices"
+      },
+      {
         "tag": "#contractor",
         "uses": 3,
         "link": "https://mastodon.social/tags/contractor"
+      },
+      {
+        "tag": "#RoofingExperts",
+        "uses": 2,
+        "link": "https://mastodon.social/tags/RoofingExperts"
       },
       {
         "tag": "#PlumbingUpgrades",
@@ -125,16 +135,6 @@
         "tag": "#RoofingMiami",
         "uses": 1,
         "link": "https://mastodon.social/tags/RoofingMiami"
-      },
-      {
-        "tag": "#roofingcontractor",
-        "uses": 1,
-        "link": "https://mastodon.social/tags/roofingcontractor"
-      },
-      {
-        "tag": "#ElectricianStarterPrinting",
-        "uses": 1,
-        "link": "https://mastodon.social/tags/ElectricianStarterPrinting"
       }
     ],
     "accounts": [
@@ -155,7 +155,7 @@
       },
       {
         "handle": "@homeassistant@fosstodon.org",
-        "followers": 24069,
+        "followers": 24070,
         "link": "https://fosstodon.org/@homeassistant"
       },
       {
@@ -185,7 +185,7 @@
       },
       {
         "handle": "@Noshir",
-        "followers": 737,
+        "followers": 738,
         "link": "https://mastodon.social/@Noshir"
       }
     ]

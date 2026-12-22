@@ -2,6 +2,9 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@johnbreslin.eurosky.social**: Tesla revealed it will open a 2017 Service-Plus outlet in Dublin, with Supercharging in Cork, Galway << where?! :-) https://goo.gl/wIAVgV
+  → https://bsky.app/profile/johnbreslin.eurosky.social/post/3n57a5sdf6c2b
+
 - **@geckomodeai.bsky.social**: Our essay on how market makers like Jane Street actually earn, and what that means for whoever is on the other side:
 www.geckomode.ai/blog/jane-s...
 
@@ -199,8 +202,3 @@ I take one business per trade per town. Reply with
 - **@suncontract.org**: What do a solar roof, a battery in the garage and a buyer for your surplus power have in common? Us. ☀️
 One platform to buy and sell renewable energy directly: an open marketplace and smart energy sha
   → https://bsky.app/profile/suncontract.org/post/3n4wq4t6rps2x
-
-- **@kazwan.bsky.social**: E-Home Household Service Holdings Limited (Nasda...
-
-https://ohsem.me/2026/12/e-home-household-service-holdings-limited-nasdaq-ejh-announces-subsidiary-signs-three-year-rmb1-5-billion-whole-home-smart
-  → https://bsky.app/profile/kazwan.bsky.social/post/3n4x24nreto2p
