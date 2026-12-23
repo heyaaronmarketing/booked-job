@@ -4193,5 +4193,25 @@
   "linkedin": {
    "text": "Five fixes turn a contractor website from a brochure into a phone call. The list is on booked-job.com."
   }
+ },
+ "fire-the-bot-put-a-human-on-your-phone": {
+  "threads": {
+   "text": "A bot books nobody at 2 AM. A human who calls back in 5 minutes is up to 100x more likely to connect (Lead Response Management study). Fire the bot. booked-job.com"
+  },
+  "bluesky": {
+   "text": "A bot books nobody at 2 AM. A human who calls back in 5 minutes is up to 100x more likely to connect (Lead Response Management study). Fire the bot. booked-job.com"
+  },
+  "mastodon": {
+   "text": "A bot books nobody at 2 AM. A human who calls back in 5 minutes is up to 100x more likely to connect (Lead Response Management study). Fire the bot. booked-job.com"
+  },
+  "telegram": {
+   "text": "A bot books nobody at 2 AM. A human who calls back in 5 minutes is up to 100x more likely to connect (Lead Response Management study). Fire the bot. booked-job.com"
+  },
+  "tumblr": {
+   "text": "A bot books nobody at 2 AM. A human who calls back in 5 minutes is up to 100x more likely to connect (Lead Response Management study). Fire the bot. booked-job.com"
+  },
+  "linkedin": {
+   "text": "A bot books nobody at 2 AM. A human who calls back in 5 minutes is up to 100x more likely to connect (Lead Response Management study). Fire the bot. booked-job.com"
+  }
  }
 }

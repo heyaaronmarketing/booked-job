@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-22T18:22",
+  "generated": "2026-12-23T01:06",
   "min_views_for_rank": 20,
   "channels": {
     "FB Reels": {
       "posts": 25,
-      "views": 5012,
-      "engagements": 2,
-      "er": 0.04
+      "views": 4809,
+      "engagements": 1,
+      "er": 0.02
     },
     "YT Shorts": {
       "posts": 25,
@@ -16,7 +16,7 @@
     },
     "TikTok": {
       "posts": 1,
-      "views": 15,
+      "views": 16,
       "engagements": 0,
       "er": 0.0
     }
@@ -61,18 +61,6 @@
     },
     {
       "channel": "FB Reels",
-      "id": "1842689947062261",
-      "caption": "Plumbers \u2014 337 reviews to rank #1 on Google. Ask every time and you lap the whole town in 18 months.\n\n\ud83d\udc47 Plumbers \u2014 what's your review count?",
-      "views": 210,
-      "reactions": 1,
-      "comments": 0,
-      "shares": 0,
-      "engagements": 1,
-      "er": 0.48,
-      "date": "2026-12-05"
-    },
-    {
-      "channel": "FB Reels",
       "id": "2121285121833649",
       "caption": "You don't lose jobs on price \u2014 you lose them on the phone. New episode 'Answer Your Phone' free at booked-job.com/podcast. \ud83c\udfa7 @PlayMorePods #",
       "views": 212,
@@ -87,7 +75,7 @@
       "channel": "FB Reels",
       "id": "3650712941767726",
       "caption": "The dumbest, funniest game on the trades internet. From our new podcast Get Booked, Not F***ed \u2014 full episodes free at booked-job.com/podcas",
-      "views": 207,
+      "views": 213,
       "reactions": 0,
       "comments": 0,
       "shares": 0,
@@ -118,6 +106,18 @@
       "engagements": 0,
       "er": 0.0,
       "date": "2026-12-21"
+    },
+    {
+      "channel": "FB Reels",
+      "id": "2415760022545315",
+      "caption": "The dumbest, funniest game on the trades internet \u2014 round 2. Full episodes free at booked-job.com/podcast. \ud83c\udfa7 @PlayMorePods #PodcastsOnAmazon",
+      "views": 202,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagements": 0,
+      "er": 0.0,
+      "date": "2026-12-20"
     }
   ],
   "bottom": [

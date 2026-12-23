@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T18:21",
+  "updated": "2026-12-23T01:06",
   "goals": {
     "label": "Month 2 \u2014 Convert the audience we built",
     "end": "2026-08-27",
@@ -151,9 +151,9 @@
   "search": {
     "google": {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 54.8,
+      "position": 44.4,
       "top_queries": [
         {
           "query": "booked job systems",
@@ -171,12 +171,12 @@
       "days": 28
     },
     "cloudflare": {
-      "pageviews_daily": 804,
-      "pageviews_weekly": 7756,
-      "pageviews_monthly": 18925
+      "pageviews_daily": 833,
+      "pageviews_weekly": 7031,
+      "pageviews_monthly": 19197
     },
     "total_clicks": 0,
-    "total_impressions": 4,
+    "total_impressions": 5,
     "configured": true
   },
   "buffer": {
@@ -190,8 +190,8 @@
     },
     "tiktok": {
       "name": "bookedjob",
-      "posts": 46,
-      "views": 15,
+      "posts": 48,
+      "views": 16,
       "reactions": 0,
       "comments": 0,
       "engagement_rate": 0
@@ -446,7 +446,7 @@
       "unit": "posts",
       "grade": "B",
       "group": "social",
-      "views": 460,
+      "views": 463,
       "followers": 1
     },
     {
@@ -487,12 +487,12 @@
     {
       "name": "Bluesky",
       "status": "live",
-      "count": 14,
+      "count": 15,
       "unit": "posts",
-      "followers": 421,
+      "followers": 420,
       "grade": "A",
       "group": "social",
-      "likes": 23
+      "likes": 24
     },
     {
       "name": "Mastodon",
@@ -517,8 +517,7 @@
       "status": "live",
       "count": 55,
       "unit": "posts",
-      "followers": 2,
-      "grade": "D",
+      "grade": "B",
       "group": "social"
     },
     {
@@ -553,8 +552,8 @@
       "status": "live",
       "count": 85,
       "unit": "videos (Buffer)",
-      "stat": "15 views \u00b7 0 reactions",
-      "views": 15,
+      "stat": "16 views \u00b7 0 reactions",
+      "views": 16,
       "likes": 0,
       "grade": "B",
       "group": "social"
@@ -599,7 +598,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 4
+        "count": 6
       },
       {
         "type": "Polls",
@@ -629,7 +628,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 4
+        "count": 6
       },
       {
         "type": "Long video",
@@ -685,7 +684,7 @@
       {
         "type": "Native video",
         "status": "live",
-        "count": 30
+        "count": 31
       },
       {
         "type": "Articles",
@@ -716,12 +715,12 @@
       {
         "type": "Posts",
         "status": "live",
-        "count": 14
+        "count": 15
       },
       {
         "type": "Video",
         "status": "live",
-        "count": 46
+        "count": 47
       }
     ],
     "Mastodon": [
@@ -780,7 +779,7 @@
       {
         "type": "Video",
         "status": "live",
-        "count": 48
+        "count": 49
       }
     ]
   },
@@ -822,16 +821,16 @@
     }
   ],
   "funnel": {
-    "reach": 33559,
+    "reach": 33563,
     "engagement": 2,
-    "audience": 610,
+    "audience": 607,
     "cr_clicks": 265
   },
   "trends": {
-    "audience": 10,
-    "engagement": -3,
+    "audience": 3,
+    "engagement": -2,
     "email": 0,
-    "reach": -571
+    "reach": -183
   },
   "mafia": {
     "metrics": [
@@ -847,7 +846,7 @@
       },
       {
         "label": "Total Posts",
-        "value": 1738,
+        "value": 1739,
         "grade": "A"
       },
       {
@@ -857,7 +856,7 @@
       },
       {
         "label": "Audience Size",
-        "value": 610,
+        "value": 607,
         "grade": "B"
       },
       {
@@ -867,6 +866,6 @@
       }
     ],
     "overall": "B",
-    "summary": "Strong. 610 audience and 265 clicks to Consent Resolve \u2014 this is working. To hit an A: scale the winning channels, push reach (ads + video), and fix the funnel's weakest stage."
+    "summary": "Strong. 607 audience and 265 clicks to Consent Resolve \u2014 this is working. To hit an A: scale the winning channels, push reach (ads + video), and fix the funnel's weakest stage."
   }
 }

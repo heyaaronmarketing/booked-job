@@ -578,7 +578,8 @@
       "slug": "fire-the-bot-put-a-human-on-your-phone",
       "series": "Fire the Bot",
       "go_live": "2026-12-23",
-      "status": "pending"
+      "status": "live",
+      "published": "2026-12-23"
     },
     {
       "slug": "software-you-dont-need-yet",

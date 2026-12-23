@@ -2,6 +2,11 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@cyranothe2nd.bsky.social**: What business trades goods for writing? 
+
+If anything, the writing is the labor rather than the $$$, which is an argument for having in-house writers paid a good wage, rather than off-loading it to a 
+  → https://bsky.app/profile/cyranothe2nd.bsky.social/post/3n5cj4zc33k2d
+
 - **@basin.zone**: Classic noise trading. 0DTE OTM? Screenshots from a recent Matt Levine post you might find relevant.
   → https://bsky.app/profile/basin.zone/post/3n5ak4yl6lc2x
 
@@ -208,6 +213,3 @@ Ever found yourself on the job thinking, there has to be a better way to do this
 
 - **@petipois.bsky.social**: Customer wants a price but you're across town? Let them attach photos to their quote request. Try lclpage.com #smallbusiness #localbusiness #trades
   → https://bsky.app/profile/petipois.bsky.social/post/3n54jz6knjo2q
-
-- **@petipois.bsky.social**: No website? No problem. Get a professional business page with a quote form for £75 a year, no monthly fees. lclpage.com #smallbusiness #localbusiness #trades
-  → https://bsky.app/profile/petipois.bsky.social/post/3n54pqgm67o2v

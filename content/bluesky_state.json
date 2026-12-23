@@ -1,20 +1,21 @@
 {
   "done": [
-    "pricing-pick-two",
-    "ba-credit",
     "pricing-diagnostic-fee",
     "homeowner-lie",
-    "pricing-callback",
-    "pricing-insurance",
-    "ugc-before-after",
-    "lastguy-flextape",
     "lastguy-worst",
-    "lastguy-panel",
     "pricing-once-not-twice",
     "lastguy-rate",
+    "ugc-before-after",
+    "lastguy-diy",
+    "pricing-insurance",
     "pricing-friend-price",
+    "ba-credit",
+    "lastguy-flextape",
     "pricing-low-bid",
-    "lastguy-diy"
+    "pricing-pick-two",
+    "homeowner-drain",
+    "pricing-callback",
+    "lastguy-panel"
   ],
-  "last_iso": "2026-12-22T18:34:11"
+  "last_iso": "2026-12-23T01:07:45"
 }
