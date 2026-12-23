@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T15:42:38Z",
+  "updated": "2026-12-23T21:15:35Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -88,8 +88,13 @@
       },
       {
         "tag": "#hvac",
-        "uses": 10,
+        "uses": 11,
         "link": "https://mastodon.social/tags/hvac"
+      },
+      {
+        "tag": "#plumbing",
+        "uses": 9,
+        "link": "https://mastodon.social/tags/plumbing"
       },
       {
         "tag": "#hvacr",
@@ -97,13 +102,8 @@
         "link": "https://mastodon.social/tags/hvacr"
       },
       {
-        "tag": "#plumbing",
-        "uses": 7,
-        "link": "https://mastodon.social/tags/plumbing"
-      },
-      {
         "tag": "#roofing",
-        "uses": 4,
+        "uses": 5,
         "link": "https://mastodon.social/tags/roofing"
       },
       {
@@ -113,7 +113,7 @@
       },
       {
         "tag": "#contractor",
-        "uses": 3,
+        "uses": 4,
         "link": "https://mastodon.social/tags/contractor"
       },
       {
@@ -140,7 +140,7 @@
     "accounts": [
       {
         "handle": "@BusinessInsider@flipboard.com",
-        "followers": 471358,
+        "followers": 471409,
         "link": "https://flipboard.com/@BusinessInsider"
       },
       {
@@ -155,7 +155,7 @@
       },
       {
         "handle": "@homeassistant@fosstodon.org",
-        "followers": 24077,
+        "followers": 24080,
         "link": "https://fosstodon.org/@homeassistant"
       },
       {
@@ -175,7 +175,7 @@
       },
       {
         "handle": "@business-bloomberg@flipboard.com",
-        "followers": 2358,
+        "followers": 2359,
         "link": "https://flipboard.com/@bloomberg/business-oojh6r0lz"
       },
       {
@@ -185,7 +185,7 @@
       },
       {
         "handle": "@Noshir",
-        "followers": 736,
+        "followers": 737,
         "link": "https://mastodon.social/@Noshir"
       }
     ]
@@ -194,7 +194,7 @@
     {
       "handle": "@handymanken.bsky.social",
       "display": "Ken",
-      "followers": 10896,
+      "followers": 10897,
       "desc": "A handyman, problem solver, husband, father, grandfather, American, democrat, disappointed person",
       "link": "https://bsky.app/profile/handymanken.bsky.social"
     },
@@ -208,7 +208,7 @@
     {
       "handle": "@hndymn.bsky.social",
       "display": "HandymanNick",
-      "followers": 4450,
+      "followers": 4451,
       "desc": "Married pig faggot growing its hole, spreading some love and ffinding its tribe| 18+ | FF | piss | cum | big toys | big ",
       "link": "https://bsky.app/profile/hndymn.bsky.social"
     },
@@ -229,14 +229,14 @@
     {
       "handle": "@cocksroade.bsky.social",
       "display": "Handyman",
-      "followers": 1931,
+      "followers": 1933,
       "desc": "In Palm Springs  February -March ish Hit me up  if you need a handyman work in the future.    Also  started Loveseat . A",
       "link": "https://bsky.app/profile/cocksroade.bsky.social"
     },
     {
       "handle": "@hvac66.bsky.social",
       "display": "William🇨🇦",
-      "followers": 1634,
+      "followers": 1633,
       "desc": "🇨🇦 🍁Windsor Ontario. Worn out service tech. Proud grandpa and lucky husband. Liberal. Manager. Teacher. Vaxed to the max",
       "link": "https://bsky.app/profile/hvac66.bsky.social"
     },
@@ -278,7 +278,7 @@
     {
       "handle": "@hvacdave.bsky.social",
       "display": "Time Out",
-      "followers": 721,
+      "followers": 722,
       "desc": "If we don't solve climate change then nothing else matters.",
       "link": "https://bsky.app/profile/hvacdave.bsky.social"
     },

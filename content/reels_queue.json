@@ -20,6 +20,12 @@
       "video": "site/reels/speed-to-lead.mp4"
     },
     {
+      "id": "rip-angi-rip",
+      "hook": "Angi's $542 secret",
+      "description": "Angi sells your lead to a dozen guys, then you race to the bottom. The real cost per booked job? $542. #contractor #angi #trades",
+      "video": "site/reels/rip-angi-rip.mp4"
+    },
+    {
       "id": "af-ai-apology",
       "hook": "AI receptionist fail",
       "description": "The AI “fixed” a no-show by rebooking it for the year 1847. 😂 The honest take on AI receptionists (and the $30 fix): booked-job.com/reviews/is-an-ai-receptionist-worth-it 👉 aaron.chat #hvac #plumber #trades (dramatization)",
@@ -50,10 +56,11 @@
       "video": "site/reels/af-ai-spiral.mp4"
     },
     {
-      "id": "rip-angi-rip",
-      "hook": "Angi's $542 secret",
-      "description": "Angi sells your lead to a dozen guys, then you race to the bottom. The real cost per booked job? $542. #contractor #angi #trades",
-      "video": "site/reels/rip-angi-rip.mp4"
+      "id": "text-back",
+      "hook": "Text back the missed call in 5 minutes",
+      "script": "You can't always answer the phone. You're under a house, up a ladder, hands full. Fine. But here's the move that saves the job. The second you're free, text them back. Sorry I missed you, this is Mike, what's going on? Five minutes. That's the window. Miss it and they've already booked the next guy. A fast text is a booked job. Follow Booked Job.",
+      "description": "Can't answer? Text back within 5 minutes and you keep the job. #speedtolead #contractor #trades",
+      "video": "site/reels/text-back.mp4"
     },
     {
       "id": "rip-reviews-rip",
@@ -62,11 +69,10 @@
       "video": "site/reels/rip-reviews-rip.mp4"
     },
     {
-      "id": "text-back",
-      "hook": "Text back the missed call in 5 minutes",
-      "script": "You can't always answer the phone. You're under a house, up a ladder, hands full. Fine. But here's the move that saves the job. The second you're free, text them back. Sorry I missed you, this is Mike, what's going on? Five minutes. That's the window. Miss it and they've already booked the next guy. A fast text is a booked job. Follow Booked Job.",
-      "description": "Can't answer? Text back within 5 minutes and you keep the job. #speedtolead #contractor #trades",
-      "video": "site/reels/text-back.mp4"
+      "id": "first-to-answer",
+      "hook": "78% hire whoever answers first",
+      "script": "Here's a number that should scare you. Seventy eight percent of homeowners hire whoever gets back to them first. Not the best price. Not the best reviews. First. That means the shop beating you might just be faster than you. And if you're buying shared leads, four other trucks got that same name and number at the same second you did. You're not in a bidding war, you're in a footrace. Answer first, and you win jobs you didn't earn on price. Follow Booked Job.",
+      "description": "78% hire whoever responds first. How fast do you actually get back? 👇 #speedtolead #contractor #trades"
     },
     {
       "id": "reviews-rank",
@@ -86,12 +92,6 @@
       "hook": "AI receptionist fail",
       "description": "These goddamn AI bots. 😤 Watch an “AI receptionist” loop a customer right out the door. We reviewed every AI receptionist — honest verdict + what to use instead: booked-job.com/reviews/is-an-ai-receptionist-worth-it 👉 A real human answers your leads: aaron.chat #contractor #trades #smallbusiness (dramatization of a documented AI failure)",
       "video": "site/reels/af-ai-loop.mp4"
-    },
-    {
-      "id": "first-to-answer",
-      "hook": "78% hire whoever answers first",
-      "script": "Here's a number that should scare you. Seventy eight percent of homeowners hire whoever gets back to them first. Not the best price. Not the best reviews. First. That means the shop beating you might just be faster than you. And if you're buying shared leads, four other trucks got that same name and number at the same second you did. You're not in a bidding war, you're in a footrace. Answer first, and you win jobs you didn't earn on price. Follow Booked Job.",
-      "description": "78% hire whoever responds first. How fast do you actually get back? 👇 #speedtolead #contractor #trades"
     },
     {
       "id": "refund-monday",
@@ -163,13 +163,6 @@
       "video": "content/podcast/clips/clip2-game.mp4"
     },
     {
-      "id": "chasing-invoices",
-      "hook": "Three months chasing one invoice",
-      "script": "Three months chasing a customer for a four thousand dollar invoice. Sound familiar? Here's the hard truth. You're not a bank. Every week that invoice sits unpaid, it's a loan you didn't agree to give. Set net terms in writing, take a deposit up front, and don't start the next phase until the last one's paid. The nicest thing you can do for your business is get paid on time. Follow Booked Job.",
-      "description": "At what point is a $4k unpaid invoice worth the lien? Asking for me. 👇 #getpaid #contractor #smallbusiness",
-      "video": "site/reels/chasing-invoices.mp4"
-    },
-    {
       "id": "eight-automations",
       "hook": "8 automations, zero leads",
       "script": "Saw a plumbing owner online describe his marketing setup. Eight automations. Three funnels. A membership area. A chat widget on the site. And he admitted he never actually ran a single lead through any of it. That's not a marketing problem, that's a hiding problem. Building the system feels like work. Answering the phone feels like work you already know how to do. Pick up the phone, ask for the review, send the invoice. The boring three beat the whole stack. Follow Booked Job.",
@@ -183,12 +176,6 @@
       "video": "site/reels/repeat-customer.mp4"
     },
     {
-      "id": "clip-speed",
-      "hook": "Answer your phone",
-      "description": "You don't lose jobs on price — you lose them on the phone. New episode 'Answer Your Phone' free/podcast. 🎧 @PlayMorePods #PodcastsOnAmazonMusic",
-      "video": "content/podcast/clips/clip-speed.mp4"
-    },
-    {
       "id": "rented-pipeline",
       "hook": "You're renting the phone",
       "script": "Real talk about lead sites. The day you stop paying, the phone stops ringing. That's not a pipeline, that's rent. And you're paying it on a lead four other guys bought at the same time. Compare that to your Google profile and your reviews. Nobody can deactivate those, nobody resells them, and they don't send you an invoice at the end of the month. Buy leads if the math works today. Just build the thing they can't take away while you do it. Follow Booked Job.",
@@ -200,6 +187,19 @@
       "script": "Ever lose a job to a guy half your price? Let him have it. Here's what happens next. He lowballs the bid to win it, then cuts corners to survive it. The customer pays twice. Once for the cheap job, once for you to fix it. Your price isn't high. It's honest. Don't chase the bottom. Follow Booked Job.",
       "description": "Stop apologizing for your price. The lowball always comes back around. #contractor #pricing #trades",
       "video": "site/reels/low-bid.mp4"
+    },
+    {
+      "id": "chasing-invoices",
+      "hook": "Three months chasing one invoice",
+      "script": "Three months chasing a customer for a four thousand dollar invoice. Sound familiar? Here's the hard truth. You're not a bank. Every week that invoice sits unpaid, it's a loan you didn't agree to give. Set net terms in writing, take a deposit up front, and don't start the next phase until the last one's paid. The nicest thing you can do for your business is get paid on time. Follow Booked Job.",
+      "description": "At what point is a $4k unpaid invoice worth the lien? Asking for me. 👇 #getpaid #contractor #smallbusiness",
+      "video": "site/reels/chasing-invoices.mp4"
+    },
+    {
+      "id": "clip-speed",
+      "hook": "Answer your phone",
+      "description": "You don't lose jobs on price — you lose them on the phone. New episode 'Answer Your Phone' free/podcast. 🎧 @PlayMorePods #PodcastsOnAmazonMusic",
+      "video": "content/podcast/clips/clip-speed.mp4"
     },
     {
       "id": "ad-summit",
@@ -262,6 +262,13 @@
       "video": "site/reels/estimate-noshow.mp4"
     },
     {
+      "id": "referrals",
+      "hook": "Your best lead just left your driveway",
+      "script": "Here's the lead source everybody sleeps on. The customer whose job you just finished. They trust you, they've seen your work, and they know three neighbors with the same problem. But you have to ask. Hey, if you know anyone who needs this done, I'd appreciate the intro. Say it every single time. The cheapest lead you'll ever get is the one you already earned. Follow Booked Job.",
+      "description": "The customer you just finished is your cheapest lead — if you ask. Do you? 👇 #referrals #contractor #smallbusiness",
+      "video": "site/reels/referrals.mp4"
+    },
+    {
       "id": "diagnostic-fee",
       "hook": "Stop waiving the diagnostic fee",
       "script": "Customer says, since you're already here, can you just waive the service fee? Here's why you don't. That fee isn't for showing up. It's for knowing exactly what's wrong in ten minutes when it'd take them ten hours and a wrecked weekend. The knowledge is the product. You spent years learning to make it look easy. Charge for the easy. Follow Booked Job.",
@@ -288,13 +295,6 @@
       "script": "Here's three ways your shop bleeds money you never even see. Number one: change orders you never billed for. The job grew, the invoice didn't. Number two: quick favors. There's no such thing as a five minute favor on a paying job. Number three: you're not charging for the drive. Windshield time is still time. Plug those three leaks, and you just gave yourself a raise. Follow Booked Job for more.",
       "description": "Three leaks that quietly drain your shop every month. Which one's getting you? 👇 #trades #contractor #smallbusiness",
       "video": "site/reels/money-leaks.mp4"
-    },
-    {
-      "id": "referrals",
-      "hook": "Your best lead just left your driveway",
-      "script": "Here's the lead source everybody sleeps on. The customer whose job you just finished. They trust you, they've seen your work, and they know three neighbors with the same problem. But you have to ask. Hey, if you know anyone who needs this done, I'd appreciate the intro. Say it every single time. The cheapest lead you'll ever get is the one you already earned. Follow Booked Job.",
-      "description": "The customer you just finished is your cheapest lead — if you ask. Do you? 👇 #referrals #contractor #smallbusiness",
-      "video": "site/reels/referrals.mp4"
     },
     {
       "id": "last-guy",

@@ -1,70 +1,40 @@
 {
-  "updated": "2026-12-23T09:59",
+  "updated": "2026-12-23T15:30",
   "posts": [
     {
-      "ts": "2026-12-23T09:56:27",
-      "channel": "facebook",
-      "item": "card-rev-elec",
-      "url": null
-    },
-    {
-      "ts": "2026-12-23T09:56:23",
-      "channel": "ig",
-      "item": "carousel-leadsites",
-      "url": null
-    },
-    {
-      "ts": "2026-12-23T09:55:40",
+      "ts": "2026-12-23T15:27:32",
       "channel": "mastodon",
-      "item": "card-ftc",
+      "item": "card-stars",
       "url": null
     },
     {
-      "ts": "2026-12-23T09:55:37",
-      "channel": "mastodon",
-      "item": "fire-the-bot-put-a-human-on-your-phone",
-      "url": "https://mastodon.social/@bookedjob/117836437105964411"
-    },
-    {
-      "ts": "2026-12-23T09:55:33",
-      "channel": "telegraph",
-      "item": "fire-the-bot-put-a-human-on-your-phone",
-      "url": "https://telegra.ph/Fire-the-Bot-Put-a-Human-on-Your-Phone-and-Win-12-23"
-    },
-    {
-      "ts": "2026-12-23T09:55:32",
+      "ts": "2026-12-23T15:27:27",
       "channel": "tumblr",
-      "item": "bj-track",
+      "item": "ad-arctic",
       "url": null
     },
     {
-      "ts": "2026-12-23T09:55:30",
+      "ts": "2026-12-23T15:27:25",
       "channel": "bluesky",
-      "item": "bj-reviews50",
+      "item": "bj-gbp",
       "url": null
     },
     {
-      "ts": "2026-12-23T09:55:27",
+      "ts": "2026-12-23T15:27:22",
       "channel": "linkedin",
-      "item": "bj-scam",
-      "url": null
-    },
-    {
-      "ts": "2026-12-23T09:55:26",
-      "channel": "tiktok",
       "item": "bj-rev-hvac",
       "url": null
     },
     {
-      "ts": "2026-12-23T09:55:23",
-      "channel": "ig",
-      "item": "ad-pauls",
+      "ts": "2026-12-23T15:27:21",
+      "channel": "tiktok",
+      "item": "bj-rev-plumb",
       "url": null
     },
     {
-      "ts": "2026-12-23T09:54:48",
+      "ts": "2026-12-23T15:27:20",
       "channel": "facebook",
-      "item": "is-angi-worth-it",
+      "item": "money-leaks-torque",
       "url": null
     }
   ]

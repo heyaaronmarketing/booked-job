@@ -2,6 +2,10 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@shinetimemaids.bsky.social**: Standard Cleaning or Deep Cleaning? Know the Difference! ✨
+Not sure which cleaning service your home needs? Learn when deep cleaning can help tackle neglected areas, built-up dirt, and hard-to-reach s
+  → https://bsky.app/profile/shinetimemaids.bsky.social/post/3n5dc742jos2l
+
 - **@cdillinger.bsky.social**: If your plumber makes a flyer for his business using AI, do you automatically assume he's fixing your pipe with a robot?
   → https://bsky.app/profile/cdillinger.bsky.social/post/3n56fxklsec2a
 
@@ -208,10 +212,3 @@ Or that Joseph's sudden rise
 To Comptroller of Supplies
 Was a fraud of monstrous si
   → https://bsky.app/profile/czrisher.bsky.social/post/3n4y2wod7ec2e
-
-- **@kazwan.bsky.social**: Hialeah, FL Home Additions & Garage Conversions for Growing Families Announced
-
-One Stop General Contractor announces home addition and garage conversion...
-
-https://ohsem.me/2026/12/hialeah-fl-home-a
-  → https://bsky.app/profile/kazwan.bsky.social/post/3n53ojdmgs22w
