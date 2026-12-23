@@ -2,6 +2,9 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@basin.zone**: Classic noise trading. 0DTE OTM? Screenshots from a recent Matt Levine post you might find relevant.
+  → https://bsky.app/profile/basin.zone/post/3n5ak4yl6lc2x
+
 - **@stylelib.org**: Fouens – Carpet Cleaning WordPress Theme
 
  https://stylelib.org/?p=208599 
@@ -208,6 +211,3 @@ Ever found yourself on the job thinking, there has to be a better way to do this
 
 - **@petipois.bsky.social**: No website? No problem. Get a professional business page with a quote form for £75 a year, no monthly fees. lclpage.com #smallbusiness #localbusiness #trades
   → https://bsky.app/profile/petipois.bsky.social/post/3n54pqgm67o2v
-
-- **@growbasementfinish.bsky.social**: Your competitors have websites. Do you have a lead machine? GYRO transforms basic contractor sites into powerful marketing tools that consistently deliver qualified basement finishing leads. Here is e
-  → https://bsky.app/profile/growbasementfinish.bsky.social/post/3n3qcr27vpc25

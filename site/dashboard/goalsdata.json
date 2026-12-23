@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T13:27",
+  "generated": "2026-12-22T18:36",
   "period": {
     "start": "2026-07-28",
     "end": "2026-08-27",
@@ -23,7 +23,7 @@
         "cat": "Social",
         "icon": "\ud83d\udce3",
         "label": "Social posts (all channels)",
-        "current": 2,
+        "current": 3,
         "target": 22,
         "status": "red",
         "needs": null
@@ -125,7 +125,7 @@
         "cat": "Traffic",
         "icon": "\ud83c\udf10",
         "label": "Website visits",
-        "current": 7626,
+        "current": 7759,
         "target": 300,
         "status": "green",
         "needs": null
@@ -207,7 +207,7 @@
         "cat": "Traffic",
         "icon": "\ud83c\udf10",
         "label": "Website visits",
-        "current": 28873,
+        "current": 29006,
         "target": 1500,
         "status": "green",
         "needs": null
@@ -222,9 +222,9 @@
   "counters": {
     "articles": 160,
     "reels": 57,
-    "social_posts": 1134,
+    "social_posts": 1135,
     "followers": 445,
-    "engagement": 3,
+    "engagement": 2,
     "yt_views": 2631,
     "yt_shorts": 73,
     "email_subs": 165,

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T19:10:56Z",
+  "updated": "2026-12-23T00:22:02Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -78,27 +78,37 @@
     "tags": [
       {
         "tag": "#contractors",
-        "uses": 24,
+        "uses": 21,
         "link": "https://mastodon.social/tags/contractors"
       },
       {
         "tag": "#homeimprovement",
-        "uses": 20,
+        "uses": 18,
         "link": "https://mastodon.social/tags/homeimprovement"
       },
       {
-        "tag": "#plumbing",
+        "tag": "#hvac",
         "uses": 9,
+        "link": "https://mastodon.social/tags/hvac"
+      },
+      {
+        "tag": "#plumbing",
+        "uses": 7,
         "link": "https://mastodon.social/tags/plumbing"
       },
       {
+        "tag": "#hvacr",
+        "uses": 6,
+        "link": "https://mastodon.social/tags/hvacr"
+      },
+      {
         "tag": "#roofing",
-        "uses": 5,
+        "uses": 4,
         "link": "https://mastodon.social/tags/roofing"
       },
       {
         "tag": "#RoofingServices",
-        "uses": 5,
+        "uses": 4,
         "link": "https://mastodon.social/tags/RoofingServices"
       },
       {
@@ -125,16 +135,6 @@
         "tag": "#PlumbingPermits",
         "uses": 1,
         "link": "https://mastodon.social/tags/PlumbingPermits"
-      },
-      {
-        "tag": "#RoofingMiami",
-        "uses": 1,
-        "link": "https://mastodon.social/tags/RoofingMiami"
-      },
-      {
-        "tag": "#ElectricianStarterPrinting",
-        "uses": 1,
-        "link": "https://mastodon.social/tags/ElectricianStarterPrinting"
       }
     ],
     "accounts": [
@@ -155,7 +155,7 @@
       },
       {
         "handle": "@homeassistant@fosstodon.org",
-        "followers": 24078,
+        "followers": 24079,
         "link": "https://fosstodon.org/@homeassistant"
       },
       {
@@ -185,7 +185,7 @@
       },
       {
         "handle": "@Noshir",
-        "followers": 738,
+        "followers": 736,
         "link": "https://mastodon.social/@Noshir"
       }
     ]
@@ -229,7 +229,7 @@
     {
       "handle": "@cocksroade.bsky.social",
       "display": "Handyman",
-      "followers": 1928,
+      "followers": 1931,
       "desc": "In Palm Springs  February -March ish Hit me up  if you need a handyman work in the future.    Also  started Loveseat . A",
       "link": "https://bsky.app/profile/cocksroade.bsky.social"
     },
