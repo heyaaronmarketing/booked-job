@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T07:06:14Z",
+  "updated": "2026-12-23T15:42:38Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -78,7 +78,7 @@
     "tags": [
       {
         "tag": "#contractors",
-        "uses": 22,
+        "uses": 23,
         "link": "https://mastodon.social/tags/contractors"
       },
       {
@@ -88,18 +88,18 @@
       },
       {
         "tag": "#hvac",
-        "uses": 9,
+        "uses": 10,
         "link": "https://mastodon.social/tags/hvac"
+      },
+      {
+        "tag": "#hvacr",
+        "uses": 7,
+        "link": "https://mastodon.social/tags/hvacr"
       },
       {
         "tag": "#plumbing",
         "uses": 7,
         "link": "https://mastodon.social/tags/plumbing"
-      },
-      {
-        "tag": "#hvacr",
-        "uses": 6,
-        "link": "https://mastodon.social/tags/hvacr"
       },
       {
         "tag": "#roofing",
@@ -140,7 +140,7 @@
     "accounts": [
       {
         "handle": "@BusinessInsider@flipboard.com",
-        "followers": 471357,
+        "followers": 471358,
         "link": "https://flipboard.com/@BusinessInsider"
       },
       {
@@ -155,7 +155,7 @@
       },
       {
         "handle": "@homeassistant@fosstodon.org",
-        "followers": 24078,
+        "followers": 24077,
         "link": "https://fosstodon.org/@homeassistant"
       },
       {
@@ -208,7 +208,7 @@
     {
       "handle": "@hndymn.bsky.social",
       "display": "HandymanNick",
-      "followers": 4449,
+      "followers": 4450,
       "desc": "Married pig faggot growing its hole, spreading some love and ffinding its tribe| 18+ | FF | piss | cum | big toys | big ",
       "link": "https://bsky.app/profile/hndymn.bsky.social"
     },

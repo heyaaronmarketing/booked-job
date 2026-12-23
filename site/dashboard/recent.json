@@ -1,4 +1,71 @@
 {
-  "updated": "2026-12-23T01:10",
-  "posts": []
+  "updated": "2026-12-23T09:59",
+  "posts": [
+    {
+      "ts": "2026-12-23T09:56:27",
+      "channel": "facebook",
+      "item": "card-rev-elec",
+      "url": null
+    },
+    {
+      "ts": "2026-12-23T09:56:23",
+      "channel": "ig",
+      "item": "carousel-leadsites",
+      "url": null
+    },
+    {
+      "ts": "2026-12-23T09:55:40",
+      "channel": "mastodon",
+      "item": "card-ftc",
+      "url": null
+    },
+    {
+      "ts": "2026-12-23T09:55:37",
+      "channel": "mastodon",
+      "item": "fire-the-bot-put-a-human-on-your-phone",
+      "url": "https://mastodon.social/@bookedjob/117836437105964411"
+    },
+    {
+      "ts": "2026-12-23T09:55:33",
+      "channel": "telegraph",
+      "item": "fire-the-bot-put-a-human-on-your-phone",
+      "url": "https://telegra.ph/Fire-the-Bot-Put-a-Human-on-Your-Phone-and-Win-12-23"
+    },
+    {
+      "ts": "2026-12-23T09:55:32",
+      "channel": "tumblr",
+      "item": "bj-track",
+      "url": null
+    },
+    {
+      "ts": "2026-12-23T09:55:30",
+      "channel": "bluesky",
+      "item": "bj-reviews50",
+      "url": null
+    },
+    {
+      "ts": "2026-12-23T09:55:27",
+      "channel": "linkedin",
+      "item": "bj-scam",
+      "url": null
+    },
+    {
+      "ts": "2026-12-23T09:55:26",
+      "channel": "tiktok",
+      "item": "bj-rev-hvac",
+      "url": null
+    },
+    {
+      "ts": "2026-12-23T09:55:23",
+      "channel": "ig",
+      "item": "ad-pauls",
+      "url": null
+    },
+    {
+      "ts": "2026-12-23T09:54:48",
+      "channel": "facebook",
+      "item": "is-angi-worth-it",
+      "url": null
+    }
+  ]
 }

@@ -2,6 +2,23 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@cdillinger.bsky.social**: If your plumber makes a flyer for his business using AI, do you automatically assume he's fixing your pipe with a robot?
+  → https://bsky.app/profile/cdillinger.bsky.social/post/3n56fxklsec2a
+
+- **@stylelib.org**: Renovation – Construction Company WordPress Theme
+
+ https://themes.stylelib.org/?p=7465 
+
+#architect #architecture #builder #building #business #construction #contractor #corporate #electrician #handy
+  → https://bsky.app/profile/stylelib.org/post/3n5d5dz2jj62z
+
+- **@kazwan.bsky.social**: Meet Evie Hughes, the Columbus Plumber Breaking Barriers and Making a Difference One Home at a Time
+
+Shorty’s Plumbing founder Evi...
+
+https://ohsem.me/2026/12/meet-evie-hughes-the-columbus-plumber-br
+  → https://bsky.app/profile/kazwan.bsky.social/post/3n5dimkbm6q2z
+
 - **@cyranothe2nd.bsky.social**: What business trades goods for writing? 
 
 If anything, the writing is the labor rather than the $$$, which is an argument for having in-house writers paid a good wage, rather than off-loading it to a 
@@ -198,18 +215,3 @@ One Stop General Contractor announces home addition and garage conversion...
 
 https://ohsem.me/2026/12/hialeah-fl-home-a
   → https://bsky.app/profile/kazwan.bsky.social/post/3n53ojdmgs22w
-
-- **@citizenptnewstx.bsky.social**: Lubbock ISD just secured a $32.9 million contract for Gibson Elementary, coming in $4.7 million under budget—how's that for smart spending? 
-
-Click to read more!
-
-#TX #CitizenPortal #CommunityInvestme
-  → https://bsky.app/profile/citizenptnewstx.bsky.social/post/3n54vvple542b
-
-- **@laborradionet.bsky.social**: How to Build a Business While Working in the Trades | 228
-
-Ever found yourself on the job thinking, there has to be a better way to do this? What happens when you actually do something about it? Whi
-  → https://bsky.app/profile/laborradionet.bsky.social/post/3n4xwvpjsj42a
-
-- **@petipois.bsky.social**: Customer wants a price but you're across town? Let them attach photos to their quote request. Try lclpage.com #smallbusiness #localbusiness #trades
-  → https://bsky.app/profile/petipois.bsky.social/post/3n54jz6knjo2q
