@@ -99,12 +99,13 @@
       "bj-rev-hvac",
       "bj-rev-plumb",
       "bj-rev-roof",
-      "bj-rev-elec"
+      "bj-rev-elec",
+      "bj-rev-paint"
     ],
-    "last_iso": "2026-12-24T11:51:30",
+    "last_iso": "2026-12-24T16:57:01",
     "day": {
       "date": "2026-12-24",
-      "count": 1
+      "count": 2
     }
   },
   "linkedin": {
@@ -143,12 +144,13 @@
       "bj-scam",
       "bj-rev-hvac",
       "bj-rev-plumb",
-      "bj-rev-roof"
+      "bj-rev-roof",
+      "bj-rev-elec"
     ],
-    "last_iso": "2026-12-24T11:51:30",
+    "last_iso": "2026-12-24T16:57:01",
     "day": {
       "date": "2026-12-24",
-      "count": 1
+      "count": 2
     }
   },
   "facebook": {
@@ -215,12 +217,13 @@
       "is-angi-worth-it",
       "money-leaks-torque",
       "money-leaks",
-      "explainer-lesson-01"
+      "explainer-lesson-01",
+      "rip-angi-rip"
     ],
-    "last_iso": "2026-12-24T11:51:30",
+    "last_iso": "2026-12-24T16:57:01",
     "day": {
       "date": "2026-12-24",
-      "count": 1
+      "count": 2
     }
   },
   "pinterest": {
@@ -283,12 +286,13 @@
       "bj-reviews50",
       "bj-gbp",
       "bj-track",
-      "ad-arctic"
+      "ad-arctic",
+      "ad-pauls"
     ],
-    "last_iso": "2026-12-24T11:51:30",
+    "last_iso": "2026-12-24T16:57:01",
     "day": {
       "date": "2026-12-24",
-      "count": 1
+      "count": 2
     }
   },
   "telegram": {
@@ -360,12 +364,13 @@
       "bj-track",
       "ad-arctic",
       "ad-pauls",
-      "ad-summit"
+      "ad-summit",
+      "clip-speed"
     ],
-    "last_iso": "2026-12-24T11:51:30",
+    "last_iso": "2026-12-24T16:57:01",
     "day": {
       "date": "2026-12-24",
-      "count": 1
+      "count": 2
     }
   }
 }

@@ -2,6 +2,32 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@barlodigital.bsky.social**: Would you pay twice as much for a lead? At $600 per source, 20 leads with 3 bookings cost $200 per booking. Ten with 4 cost $150. Then check jobs won. An example for our contractor guide.
+blog.barlodi
+  → https://bsky.app/profile/barlodigital.bsky.social/post/3n4kixcs3zc2g
+
+- **@clientswing.bsky.social**: Everyone says "exclusive." Why is ClientSwing different? We don't sell leads, so we gain nothing by handing your homeowner to someone else. Ads for 1 contractor per trade, per area.
+
+clientswing.com
+  → https://bsky.app/profile/clientswing.bsky.social/post/3n4l5voze3a2f
+
+- **@we-run-ads.bsky.social**: Roofing owners: who actually wins the job?
+
+Not the best-reviewed roofer. Not the cheapest. Over 40% of roofing leads go to the FIRST contractor who responds.
+
+Fix: an instant reply the second a homeo
+  → https://bsky.app/profile/we-run-ads.bsky.social/post/3n4py34wtck2h
+
+- **@rexautomaton.bsky.social**: Why hasn't this roofer grown in ten years? Every estimate goes through the owner. An auto text says "we got your request." Ours keeps talking until the estimate is booked. For an HVAC contractor: afte
+  → https://bsky.app/profile/rexautomaton.bsky.social/post/3n4sccogxca2s
+
+- **@novixforge.com**: 2:04 AM. A pipe bursts. The plumber is asleep. His system is not.
+
+Follow the gold line from her first message to "Booked. Fixed. Done."
+
+Which business should it run through next? (Example workflow, 
+  → https://bsky.app/profile/novixforge.com/post/3n54gsjv5t22q
+
 - **@handle.invalid**: Contractor states: "I don't own my website." Ask your marketing company one thing today: If I leave, what do I keep? Get the answer in writing. What's yours? Tell me in the comments.
 
 Chris Heidlebaug
@@ -182,28 +208,3 @@ For more and more buyers, that answer is the shortlist. Checking a handful of re
 
 #constructor #renovation #themeforest #visualcomposer #wordpress #architecture #business #plumber #building #interior #company
   → https://bsky.app/profile/stylelib.org/post/3n4pzzr6nvm2a
-
-- **@theedwardryan.bsky.social**: Business or Bot?
-
-One plumber landed $8,310 in jobs in just eight days—with an AI answering calls on his phone while he worked under a sink.
-
-The idea: a done-for-you service that sets up an AI to ans
-  → https://bsky.app/profile/theedwardryan.bsky.social/post/3n4ql7mzp4c2u
-
-- **@simpleseogroup.bsky.social**: What Is a Plumber SEO Agency? Discover How SEO Can Help Your Plumbing Business to Grow
-
-Want to improve your plumbing business online visibility? A professional #PlumberSEOAgency can help you to reach
-  → https://bsky.app/profile/simpleseogroup.bsky.social/post/3n4ro7cylus26
-
-- **@regacnews.bsky.social**: How to Make a Website Without Paying for Features You Never Use?
-
-https://reg.ac/pages/10875-build-a-website-in-under-an-hour-without-spending-a-dollar.html
-  → https://bsky.app/profile/regacnews.bsky.social/post/3n4rr46igdy2o
-
-- **@connascent.bsky.social**: Top three for "plumber near me" but the phone is quiet? In November Google was spotted testing AI local results with no call button. Check Views and button taps per hundred views on your profile. conn
-  → https://bsky.app/profile/connascent.bsky.social/post/3n4uxeprl422g
-
-- **@cdillinger.bsky.social**: No, writers who use AI for a cover do not automatically use AI for their books. 
-A plumber who uses AI to create a flyer for their business doesn't use  a robot to fix your pipes.
-What fucking bigotry
-  → https://bsky.app/profile/cdillinger.bsky.social/post/3n53w5cjg4s2b
