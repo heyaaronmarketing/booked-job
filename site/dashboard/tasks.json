@@ -55,13 +55,22 @@
       "id": "bluesky-q0",
       "platform": "Bluesky",
       "emoji": "🦋",
+      "task": "Reply to @petipois.bsky.social: “No website? No problem. A professional business page for your trade, with a quote form, fo…”",
+      "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
+      "link": "https://bsky.app/profile/petipois.bsky.social/post/3n5e73ylwj523",
+      "est": "2 min"
+    },
+    {
+      "id": "bluesky-q1",
+      "platform": "Bluesky",
+      "emoji": "🦋",
       "task": "Reply to @thebossross.bsky.social: “The plumber at the door. I open wearing a mask & tell him he doesn't need to worry, I'm no…”",
       "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
       "link": "https://bsky.app/profile/thebossross.bsky.social/post/3n4tvyyju7s2a",
       "est": "2 min"
     },
     {
-      "id": "bluesky-q1",
+      "id": "bluesky-q2",
       "platform": "Bluesky",
       "emoji": "🦋",
       "task": "Reply to @robbertveer.bsky.social: “For a first email to a plumber, think about the customer with a leak after hours. Can they…”",
@@ -70,7 +79,7 @@
       "est": "2 min"
     },
     {
-      "id": "bluesky-q2",
+      "id": "bluesky-q3",
       "platform": "Bluesky",
       "emoji": "🦋",
       "task": "Reply to @bmr-bc.bsky.social: “When somebody asks their phone for a plumber in your town, who comes up?  Google's top 3 i…”",
@@ -79,21 +88,12 @@
       "est": "2 min"
     },
     {
-      "id": "bluesky-q3",
+      "id": "bluesky-q4",
       "platform": "Bluesky",
       "emoji": "🦋",
       "task": "Reply to @shinetimemaids.bsky.social: “Standard Cleaning or Deep Cleaning? Know the Difference! ✨ Not sure which cleaning service…”",
       "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
       "link": "https://bsky.app/profile/shinetimemaids.bsky.social/post/3n5dc742jos2l",
-      "est": "2 min"
-    },
-    {
-      "id": "bluesky-q4",
-      "platform": "Bluesky",
-      "emoji": "🦋",
-      "task": "Reply to @cdillinger.bsky.social: “If your plumber makes a flyer for his business using AI, do you automatically assume he's …”",
-      "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
-      "link": "https://bsky.app/profile/cdillinger.bsky.social/post/3n56fxklsec2a",
       "est": "2 min"
     },
     {

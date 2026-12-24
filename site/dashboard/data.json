@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T04:07",
+  "updated": "2026-12-24T11:39",
   "goals": {
     "label": "Month 2 \u2014 Convert the audience we built",
     "end": "2026-08-27",
@@ -172,8 +172,8 @@
     },
     "cloudflare": {
       "pageviews_daily": 911,
-      "pageviews_weekly": 6942,
-      "pageviews_monthly": 20104
+      "pageviews_weekly": 7114,
+      "pageviews_monthly": 20276
     },
     "total_clicks": 0,
     "total_impressions": 5,
@@ -446,7 +446,7 @@
       "unit": "posts",
       "grade": "B",
       "group": "social",
-      "views": 438,
+      "views": 440,
       "followers": 1
     },
     {
@@ -487,7 +487,7 @@
     {
       "name": "Bluesky",
       "status": "live",
-      "count": 19,
+      "count": 20,
       "unit": "posts",
       "followers": 423,
       "grade": "A",
@@ -599,7 +599,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 10
+        "count": 12
       },
       {
         "type": "Polls",
@@ -629,7 +629,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 10
+        "count": 12
       },
       {
         "type": "Long video",
@@ -716,7 +716,7 @@
       {
         "type": "Posts",
         "status": "live",
-        "count": 19
+        "count": 20
       },
       {
         "type": "Video",
@@ -822,7 +822,7 @@
     }
   ],
   "funnel": {
-    "reach": 33667,
+    "reach": 33669,
     "engagement": 2,
     "audience": 613,
     "cr_clicks": 268
@@ -831,7 +831,7 @@
     "audience": 6,
     "engagement": -2,
     "email": 0,
-    "reach": 112
+    "reach": 114
   },
   "mafia": {
     "metrics": [
@@ -847,7 +847,7 @@
       },
       {
         "label": "Total Posts",
-        "value": 1747,
+        "value": 1748,
         "grade": "A"
       },
       {

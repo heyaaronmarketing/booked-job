@@ -2,6 +2,15 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@handle.invalid**: Contractor states: "I don't own my website." Ask your marketing company one thing today: If I leave, what do I keep? Get the answer in writing. What's yours? Tell me in the comments.
+
+Chris Heidlebaug
+  → https://bsky.app/profile/handle.invalid/post/3n5eavqtmt42e
+
+- **@aitocha.bsky.social**: Test drive before you buy. Call (415) 548-9989, it answers as Keystone Plumbing, a sample business. Ask what your customers ask you. Then send the number to the plumber who never trusts a…
+https://cx.
+  → https://bsky.app/profile/aitocha.bsky.social/post/3n5gdwqsjhj2j
+
 - **@petipois.bsky.social**: No website? No problem. A professional business page for your trade, with a quote form, for £75 a year. lclpage.com #smallbusiness #localbusiness #trades
   → https://bsky.app/profile/petipois.bsky.social/post/3n5e73ylwj523
 
@@ -198,15 +207,3 @@ https://reg.ac/pages/10875-build-a-website-in-under-an-hour-without-spending-a-d
 A plumber who uses AI to create a flyer for their business doesn't use  a robot to fix your pipes.
 What fucking bigotry
   → https://bsky.app/profile/cdillinger.bsky.social/post/3n53w5cjg4s2b
-
-- **@novixforge.com**: 2:04 AM. A pipe bursts. The plumber is asleep. His system is not.
-
-Follow the gold line from her first message to "Booked. Fixed. Done."
-
-Which business should it run through next? (Example workflow, 
-  → https://bsky.app/profile/novixforge.com/post/3n54gsjv5t22q
-
-- **@clientswing.bsky.social**: Everyone says "exclusive." Why is ClientSwing different? We don't sell leads, so we gain nothing by handing your homeowner to someone else. Ads for 1 contractor per trade, per area.
-
-clientswing.com
-  → https://bsky.app/profile/clientswing.bsky.social/post/3n4l5voze3a2f
