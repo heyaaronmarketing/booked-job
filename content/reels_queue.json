@@ -63,16 +63,16 @@
       "video": "site/reels/text-back.mp4"
     },
     {
-      "id": "rip-reviews-rip",
-      "hook": "519 reviews to rank",
-      "description": "Want to rank #1 for HVAC in your town? The top shop has 519 Google reviews. Here's the real bar by trade. #hvac #contractor #googlereviews",
-      "video": "site/reels/rip-reviews-rip.mp4"
-    },
-    {
       "id": "first-to-answer",
       "hook": "78% hire whoever answers first",
       "script": "Here's a number that should scare you. Seventy eight percent of homeowners hire whoever gets back to them first. Not the best price. Not the best reviews. First. That means the shop beating you might just be faster than you. And if you're buying shared leads, four other trucks got that same name and number at the same second you did. You're not in a bidding war, you're in a footrace. Answer first, and you win jobs you didn't earn on price. Follow Booked Job.",
       "description": "78% hire whoever responds first. How fast do you actually get back? 👇 #speedtolead #contractor #trades"
+    },
+    {
+      "id": "rip-reviews-rip",
+      "hook": "519 reviews to rank",
+      "description": "Want to rank #1 for HVAC in your town? The top shop has 519 Google reviews. Here's the real bar by trade. #hvac #contractor #googlereviews",
+      "video": "site/reels/rip-reviews-rip.mp4"
     },
     {
       "id": "reviews-rank",
@@ -80,12 +80,6 @@
       "script": "You can spend a thousand a month on ads, or you can get ten more five-star reviews. Guess which one works while you sleep. Reviews are the only marketing that ranks you higher AND closes the customer before you ever pick up the phone. Ninety percent of homeowners read them before they call. Your reviews are your storefront. Stack them. Follow Booked Job.",
       "description": "10 more reviews will out-earn $1,000 of ads. When's the last time you asked? 👇 #googlereviews #contractor #trades",
       "video": "site/reels/reviews-rank.mp4"
-    },
-    {
-      "id": "519-reviews",
-      "hook": "The shop beating you has 519 reviews",
-      "script": "You ever wonder why you can't crack the map pack? Here's the bar. The median HVAC shop sitting at the top of local search has around five hundred nineteen Google reviews. Plumbers, about three thirty seven. If you've got twenty two, you're not losing. You're not competing yet. That's not bad news, it's a target. Ten reviews a month, every month, and in two years nobody catches you. Ask every single happy customer, the day you finish. Follow Booked Job.",
-      "description": "519 reviews is the median for HVAC shops in the map pack. Where are you at? 👇 #googlereviews #localseo #hvac"
     },
     {
       "id": "af-ai-loop",
@@ -98,6 +92,12 @@
       "hook": "20 minutes on Monday buys back real money",
       "script": "Twenty minutes every Monday. That's it. Pull up every lead you paid for last week and file a refund on the junk ones. Wrong town, wrong trade, dead phone number, same customer billed twice. That's usually all that qualifies, and there's a clock on it, so waiting till the statement looks weird means it's already gone. Most shops never file a single one. They just complain about the bill. Twenty minutes of paperwork is the difference between a channel that pays and one that quietly doesn't. Follow Booked Job.",
       "description": "Do you actually file lead refunds, or just eat them? 20 minutes a week is real money. 👇 #contractor #leads #smallbusiness"
+    },
+    {
+      "id": "519-reviews",
+      "hook": "The shop beating you has 519 reviews",
+      "script": "You ever wonder why you can't crack the map pack? Here's the bar. The median HVAC shop sitting at the top of local search has around five hundred nineteen Google reviews. Plumbers, about three thirty seven. If you've got twenty two, you're not losing. You're not competing yet. That's not bad news, it's a target. Ten reviews a month, every month, and in two years nobody catches you. Ask every single happy customer, the day you finish. Follow Booked Job.",
+      "description": "519 reviews is the median for HVAC shops in the map pack. Where are you at? 👇 #googlereviews #localseo #hvac"
     },
     {
       "id": "rip-speed-rip",
@@ -113,13 +113,6 @@
       "video": "site/reels/website-converting.mp4"
     },
     {
-      "id": "missed-call",
-      "hook": "Every missed call is a booked job",
-      "script": "Here's the most expensive sound in your business: your phone ringing while you're under a sink. You don't answer, so they call the next guy. And the next guy books the job. Studies say most homeowners call three shops and hire the first one that picks up. Not the cheapest. The first. If you can't answer, get someone who can. A missed call isn't a missed call. It's a booked job you handed to your competitor. Follow Booked Job.",
-      "description": "The first shop to pick up usually wins the job — not the cheapest. Who's answering your phone? 👇 #contractor #trades #smallbusiness",
-      "video": "site/reels/missed-call.mp4"
-    },
-    {
       "id": "chargeback-trap",
       "hook": "Never call your bank over a lead",
       "script": "If you buy leads, this one can cost you your whole account. You get charged for a junk lead, you're mad, so you call your bank and dispute it. Here's what happens. The platform puts a hold on your pro account. Sometimes they close it. And every review you spent three years earning goes with it. Fight it their way. File the refund inside the window, keep the screenshots, and if they keep denying you, just turn the budget off. Turning off spend costs you nothing. A chargeback can cost you the account. Follow Booked Job.",
@@ -130,6 +123,13 @@
       "hook": "Nobody taught you marketing",
       "description": "Marketing 101, Lesson 1: what marketing actually is — the 3-minute version. Full course #contractor #trades #marketing101",
       "video": "site/reels/explainer-lesson-01.mp4"
+    },
+    {
+      "id": "missed-call",
+      "hook": "Every missed call is a booked job",
+      "script": "Here's the most expensive sound in your business: your phone ringing while you're under a sink. You don't answer, so they call the next guy. And the next guy books the job. Studies say most homeowners call three shops and hire the first one that picks up. Not the cheapest. The first. If you can't answer, get someone who can. A missed call isn't a missed call. It's a booked job you handed to your competitor. Follow Booked Job.",
+      "description": "The first shop to pick up usually wins the job — not the cheapest. Who's answering your phone? 👇 #contractor #trades #smallbusiness",
+      "video": "site/reels/missed-call.mp4"
     },
     {
       "id": "review-timing",
@@ -228,18 +228,18 @@
       "video": "site/reels/financing.mp4"
     },
     {
-      "id": "slow-season",
-      "hook": "Slow season starts in summer",
-      "script": "Here's the trap. The phone's ringing now, so you stop marketing. Then January hits and it's dead silent. The work you book in winter was sold in summer. The time to fill the pipe is when you're busy, not when you're broke. Market in your good months. Coast through your slow ones. Follow Booked Job.",
-      "description": "The busy season is exactly when you should be marketing. Most shops learn this in January. #contractor #smallbusiness",
-      "video": "site/reels/slow-season.mp4"
-    },
-    {
       "id": "show-up",
       "hook": "The trades don't have a wage problem",
       "script": "Everybody says the trades have a labor shortage. That's not it. Posted for a helper this week. Three no-shows and one guy who quit because I asked him to sweep. The trades don't have a wage problem. They have a show-up problem. The guys who actually show up, on time, ready to work? They're worth double and they know it. If that's you, you'll never be out of work. Follow Booked Job.",
       "description": "It's not a labor shortage, it's a follow-through shortage. Who's actually reliable and hiring? Drop your city. 👇 #trades #hiring",
       "video": "site/reels/show-up.mp4"
+    },
+    {
+      "id": "slow-season",
+      "hook": "Slow season starts in summer",
+      "script": "Here's the trap. The phone's ringing now, so you stop marketing. Then January hits and it's dead silent. The work you book in winter was sold in summer. The time to fill the pipe is when you're busy, not when you're broke. Market in your good months. Coast through your slow ones. Follow Booked Job.",
+      "description": "The busy season is exactly when you should be marketing. Most shops learn this in January. #contractor #smallbusiness",
+      "video": "site/reels/slow-season.mp4"
     },
     {
       "id": "ad-summit",
@@ -283,18 +283,18 @@
       "video": "site/reels/dont-discount.mp4"
     },
     {
-      "id": "money-leaks",
-      "hook": "3 ways shops bleed money",
-      "script": "Here's three ways your shop bleeds money you never even see. Number one: change orders you never billed for. The job grew, the invoice didn't. Number two: quick favors. There's no such thing as a five minute favor on a paying job. Number three: you're not charging for the drive. Windshield time is still time. Plug those three leaks, and you just gave yourself a raise. Follow Booked Job for more.",
-      "description": "Three leaks that quietly drain your shop every month. Which one's getting you? 👇 #trades #contractor #smallbusiness",
-      "video": "site/reels/money-leaks.mp4"
-    },
-    {
       "id": "cheaper",
       "hook": "\"Can you do it cheaper?\"",
       "script": "Customer asks, can you do it cheaper? Here's the answer that stops it cold. Sure. I can use cheaper parts, skip the permit, and rush the job. Or I can do it right, once, and you never think about it again. Which one do you actually want? Cheaper isn't a price. It's a decision about who fixes it next year. Follow Booked Job for more.",
       "description": "The one-line answer to 'can you do it cheaper?' What's yours? 👇 #pricing #contractor #trades",
       "video": "site/reels/cheaper.mp4"
+    },
+    {
+      "id": "money-leaks",
+      "hook": "3 ways shops bleed money",
+      "script": "Here's three ways your shop bleeds money you never even see. Number one: change orders you never billed for. The job grew, the invoice didn't. Number two: quick favors. There's no such thing as a five minute favor on a paying job. Number three: you're not charging for the drive. Windshield time is still time. Plug those three leaks, and you just gave yourself a raise. Follow Booked Job for more.",
+      "description": "Three leaks that quietly drain your shop every month. Which one's getting you? 👇 #trades #contractor #smallbusiness",
+      "video": "site/reels/money-leaks.mp4"
     },
     {
       "id": "youtube-expert",

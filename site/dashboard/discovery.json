@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T02:25:59Z",
+  "updated": "2026-12-24T10:07:16Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -83,7 +83,7 @@
       },
       {
         "tag": "#homeimprovement",
-        "uses": 15,
+        "uses": 16,
         "link": "https://mastodon.social/tags/homeimprovement"
       },
       {
@@ -92,14 +92,14 @@
         "link": "https://mastodon.social/tags/hvac"
       },
       {
+        "tag": "#plumbing",
+        "uses": 7,
+        "link": "https://mastodon.social/tags/plumbing"
+      },
+      {
         "tag": "#hvacr",
         "uses": 6,
         "link": "https://mastodon.social/tags/hvacr"
-      },
-      {
-        "tag": "#plumbing",
-        "uses": 6,
-        "link": "https://mastodon.social/tags/plumbing"
       },
       {
         "tag": "#roofing",
@@ -175,7 +175,7 @@
       },
       {
         "handle": "@business-bloomberg@flipboard.com",
-        "followers": 2360,
+        "followers": 2359,
         "link": "https://flipboard.com/@bloomberg/business-oojh6r0lz"
       },
       {
@@ -194,7 +194,7 @@
     {
       "handle": "@handymanken.bsky.social",
       "display": "Ken",
-      "followers": 10896,
+      "followers": 10895,
       "desc": "A handyman, problem solver, husband, father, grandfather, American, democrat, disappointed person",
       "link": "https://bsky.app/profile/handymanken.bsky.social"
     },
@@ -208,7 +208,7 @@
     {
       "handle": "@hndymn.bsky.social",
       "display": "HandymanNick",
-      "followers": 4451,
+      "followers": 4453,
       "desc": "Married pig faggot growing its hole, spreading some love and ffinding its tribe| 18+ | FF | piss | cum | big toys | big ",
       "link": "https://bsky.app/profile/hndymn.bsky.social"
     },
@@ -271,7 +271,7 @@
     {
       "handle": "@thebarehandyman.bsky.social",
       "display": "The Bare Handyman",
-      "followers": 754,
+      "followers": 755,
       "desc": "professional handyman",
       "link": "https://bsky.app/profile/thebarehandyman.bsky.social"
     },

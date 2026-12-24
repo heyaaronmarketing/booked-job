@@ -2,6 +2,9 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@petipois.bsky.social**: No website? No problem. A professional business page for your trade, with a quote form, for £75 a year. lclpage.com #smallbusiness #localbusiness #trades
+  → https://bsky.app/profile/petipois.bsky.social/post/3n5e73ylwj523
+
 - **@thebossross.bsky.social**: The plumber at the door. I open wearing a mask & tell him he doesn't need to worry, I'm not ill.
 Immediately his reply: "So why are you wearing it?"
 
@@ -207,10 +210,3 @@ Which business should it run through next? (Example workflow,
 
 clientswing.com
   → https://bsky.app/profile/clientswing.bsky.social/post/3n4l5voze3a2f
-
-- **@we-run-ads.bsky.social**: Roofing owners: who actually wins the job?
-
-Not the best-reviewed roofer. Not the cheapest. Over 40% of roofing leads go to the FIRST contractor who responds.
-
-Fix: an instant reply the second a homeo
-  → https://bsky.app/profile/we-run-ads.bsky.social/post/3n4py34wtck2h

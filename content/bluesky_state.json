@@ -1,24 +1,25 @@
 {
   "done": [
-    "pricing-insurance",
-    "ba-credit",
     "lastguy-flextape",
-    "homeowner-lie",
-    "homeowner-quick",
-    "homeowner-youtube",
     "pricing-low-bid",
-    "pricing-callback",
-    "lastguy-worst",
-    "pricing-pick-two",
-    "lastguy-rate",
-    "homeowner-drain",
+    "homeowner-youtube",
     "lastguy-diy",
-    "lastguy-panel",
+    "lastguy-rate",
+    "pricing-friend-price",
+    "pricing-insurance",
+    "homeowner-neighbor",
+    "pricing-callback",
     "pricing-diagnostic-fee",
     "pricing-once-not-twice",
+    "ba-credit",
+    "pricing-pick-two",
+    "homeowner-drain",
+    "homeowner-lie",
+    "homeowner-cash",
+    "lastguy-worst",
     "ugc-before-after",
-    "homeowner-neighbor",
-    "pricing-friend-price"
+    "lastguy-panel",
+    "homeowner-quick"
   ],
-  "last_iso": "2026-12-23T20:28:56"
+  "last_iso": "2026-12-24T04:08:38"
 }

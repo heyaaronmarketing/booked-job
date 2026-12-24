@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-23T20:25",
+  "generated": "2026-12-24T04:07",
   "min_views_for_rank": 20,
   "channels": {
     "FB Reels": {
       "posts": 25,
-      "views": 4813,
-      "engagements": 1,
-      "er": 0.02
+      "views": 4873,
+      "engagements": 2,
+      "er": 0.04
     },
     "YT Shorts": {
       "posts": 25,
@@ -61,6 +61,18 @@
     },
     {
       "channel": "FB Reels",
+      "id": "1810751473339140",
+      "caption": "Real contractor marketing, no fluff. \u2014 booked-job.com #contractor #trades\n\n\ud83d\udee0\ufe0f Follow for the math nobody in marketing shows you.",
+      "views": 208,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "engagements": 1,
+      "er": 0.48,
+      "date": "2026-12-24"
+    },
+    {
+      "channel": "FB Reels",
       "id": "2121285121833649",
       "caption": "You don't lose jobs on price \u2014 you lose them on the phone. New episode 'Answer Your Phone' free at booked-job.com/podcast. \ud83c\udfa7 @PlayMorePods #",
       "views": 212,
@@ -87,7 +99,7 @@
       "channel": "FB Reels",
       "id": "1183130414598345",
       "caption": "Angi sells your \"lead\" to a dozen guys, then you race to the bottom on price. Here's the real cost per booked job \u2014 full breakdown + a free ",
-      "views": 63,
+      "views": 67,
       "reactions": 0,
       "comments": 0,
       "shares": 0,
@@ -106,33 +118,9 @@
       "engagements": 0,
       "er": 0.0,
       "date": "2026-12-22"
-    },
-    {
-      "channel": "FB Reels",
-      "id": "1495777362728424",
-      "caption": "Two old tradesmen and an idiot apprentice talking real shop marketing. Episode 1 is live \u2014 listen free, link at booked-job.com/podcast. \ud83c\udfa7 #c",
-      "views": 255,
-      "reactions": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagements": 0,
-      "er": 0.0,
-      "date": "2026-12-22"
     }
   ],
   "bottom": [
-    {
-      "channel": "FB Reels",
-      "id": "4649354675353085",
-      "caption": "Painters \u2014 109 reviews to rank #1 on Google. Every finished job is a review you forgot to ask for. Snap a photo, ask on the spot.\n\n\ud83d\udc47 Painter",
-      "views": 153,
-      "reactions": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagements": 0,
-      "er": 0.0,
-      "date": "2026-12-07"
-    },
     {
       "channel": "FB Reels",
       "id": "1721537919598757",
@@ -210,6 +198,18 @@
       "id": "1192088193273540",
       "caption": "That free HVAC check isn't free \u2014 it's a sales funnel. The tech is paid to find $4,000 of problems on a system that's fine. Honest work cost",
       "views": 749,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagements": 0,
+      "er": 0.0,
+      "date": "2026-12-16"
+    },
+    {
+      "channel": "FB Reels",
+      "id": "1712785090475572",
+      "caption": "Shady lead companies clone your Maps listing, grab your calls, and sell your customers back to you. Search your own name \u2014 if there are two ",
+      "views": 166,
       "reactions": 0,
       "comments": 0,
       "shares": 0,
