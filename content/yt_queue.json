@@ -250,22 +250,6 @@
       "thumbnail": "site/thumbs/bj-reviews-thumb.png"
     },
     {
-      "id": "bj-rev-plumb",
-      "hook": "Plumbers: 337 to rank",
-      "title": "Plumbers: 337 to rank #Shorts",
-      "description": "Plumbers — 337 reviews to rank #1 on Google. Ask every time and you lap the whole town in 18 months.\n\n👇 Plumbers — what's your review count?\n\n#plumbing #plumberlife #googlereviews #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
-      "tags": [
-        "plumbing",
-        "plumberlife",
-        "googlereviews",
-        "contractorlife",
-        "smallbusiness",
-        "tradeslife",
-        "homeservices"
-      ],
-      "video": "site/reels/bj-rev-plumb.mp4"
-    },
-    {
       "id": "bj-reviews50",
       "hook": "First 50 reviews, no begging",
       "title": "First 50 reviews, no begging #Shorts",
@@ -328,6 +312,22 @@
       ],
       "video": "site/reels/bj-anon98.mp4",
       "thumbnail": "site/thumbs/bj-anon98-thumb.png"
+    },
+    {
+      "id": "bj-rev-plumb",
+      "hook": "Plumbers: 337 to rank",
+      "title": "Plumbers: 337 to rank #Shorts",
+      "description": "Plumbers — 337 reviews to rank #1 on Google. Ask every time and you lap the whole town in 18 months.\n\n👇 Plumbers — what's your review count?\n\n#plumbing #plumberlife #googlereviews #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
+      "tags": [
+        "plumbing",
+        "plumberlife",
+        "googlereviews",
+        "contractorlife",
+        "smallbusiness",
+        "tradeslife",
+        "homeservices"
+      ],
+      "video": "site/reels/bj-rev-plumb.mp4"
     },
     {
       "id": "bj-rev-roof",
@@ -477,6 +477,19 @@
       "video": "site/reels/pod-ep01-shared.mp4"
     },
     {
+      "id": "pod-ep02-onetap",
+      "hook": "The 2 review rules nobody follows",
+      "title": "The 2 review rules nobody follows #Shorts",
+      "description": "The 2 review rules nobody follows\n\nFull episode + free playbook: https://booked-job.com #Shorts",
+      "tags": [
+        "contractor",
+        "homeservices",
+        "leadgeneration",
+        "marketing"
+      ],
+      "video": "site/reels/pod-ep02-onetap.mp4"
+    },
+    {
       "id": "pod-ep02-invisible",
       "hook": "91% won't call a shop under 4 stars",
       "title": "91% won't call a shop under 4 stars #Shorts",
@@ -573,19 +586,6 @@
       "video": "site/reels/pod-ep02-system.mp4"
     },
     {
-      "id": "pod-ep02-onetap",
-      "hook": "The 2 review rules nobody follows",
-      "title": "The 2 review rules nobody follows #Shorts",
-      "description": "The 2 review rules nobody follows\n\nFull episode + free playbook: https://booked-job.com #Shorts",
-      "tags": [
-        "contractor",
-        "homeservices",
-        "leadgeneration",
-        "marketing"
-      ],
-      "video": "site/reels/pod-ep02-onetap.mp4"
-    },
-    {
       "id": "bj-wordpress",
       "hook": "Your WordPress site loses jobs",
       "title": "Your WordPress site loses jobs #Shorts",
@@ -644,23 +644,6 @@
         "homeservices"
       ],
       "video": "site/reels/bj-scam.mp4"
-    },
-    {
-      "id": "bj-trade",
-      "hook": "Which trade prints money",
-      "title": "Which trade prints money #Shorts",
-      "description": "Ranking the trades by cash per job: HVAC $2,110, Plumbing $1,714, Electrical $1,434. Painters… we didn't have the heart.\n\n👇 Where'd your trade land? Fight about it 👇\n\n#hvac #plumbing #electrician #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
-      "tags": [
-        "hvac",
-        "plumbing",
-        "electrician",
-        "contractorlife",
-        "smallbusiness",
-        "tradeslife",
-        "homeservices"
-      ],
-      "video": "site/reels/bj-trade.mp4",
-      "thumbnail": "site/thumbs/bj-trade-thumb.png"
     },
     {
       "id": "bj-stormchaser",
@@ -736,10 +719,21 @@
       "video": "site/reels/pod-ep01-verdict.mp4"
     },
     {
-      "id": "lesson-reviews-decide",
-      "hook": "They judge you before you say a word",
-      "script": "Before a customer ever hears your voice, they've judged you by your reviews. Count, recency, and how you respond all matter. A shop with a hundred and forty recent reviews beats one with twelve, even at a higher price. Reviews aren't vanity. They're your close rate. Follow Booked Job.",
-      "title": "Reviews Decide Who Gets the Call #shorts #trades"
+      "id": "bj-trade",
+      "hook": "Which trade prints money",
+      "title": "Which trade prints money #Shorts",
+      "description": "Ranking the trades by cash per job: HVAC $2,110, Plumbing $1,714, Electrical $1,434. Painters… we didn't have the heart.\n\n👇 Where'd your trade land? Fight about it 👇\n\n#hvac #plumbing #electrician #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
+      "tags": [
+        "hvac",
+        "plumbing",
+        "electrician",
+        "contractorlife",
+        "smallbusiness",
+        "tradeslife",
+        "homeservices"
+      ],
+      "video": "site/reels/bj-trade.mp4",
+      "thumbnail": "site/thumbs/bj-trade-thumb.png"
     },
     {
       "id": "pod-ep01-wrongnum",
@@ -753,6 +747,12 @@
         "marketing"
       ],
       "video": "site/reels/pod-ep01-wrongnum.mp4"
+    },
+    {
+      "id": "lesson-reviews-decide",
+      "hook": "They judge you before you say a word",
+      "script": "Before a customer ever hears your voice, they've judged you by your reviews. Count, recency, and how you respond all matter. A shop with a hundred and forty recent reviews beats one with twelve, even at a higher price. Reviews aren't vanity. They're your close rate. Follow Booked Job.",
+      "title": "Reviews Decide Who Gets the Call #shorts #trades"
     },
     {
       "id": "money-leaks",
@@ -794,16 +794,16 @@
       "title": "Win Google's Map Pack (It's Free) #shorts #contractor"
     },
     {
-      "id": "lesson-website-job",
-      "hook": "Your website has exactly one job",
-      "script": "Your website has one job. Turn a visitor into a phone call. Most fail. The average contractor site converts two to three percent. Make it fast, make it mobile, put a giant tap to call number up top, show proof, and give one clear action. That's it. Follow Booked Job.",
-      "title": "Why 98% Leave Your Website #shorts #smallbusiness"
-    },
-    {
       "id": "markup-vs-margin",
       "hook": "A 50% markup is only a 33% margin",
       "script": "Most contractors don't lose money on the work. They lose it on the estimate. Here's the trap. A fifty percent markup is only a thirty three percent margin. Price off margin, not markup, or you'll work all year and wonder where it went. Follow Booked Job.",
       "title": "Markup vs Margin: The Money Math #shorts #contractor"
+    },
+    {
+      "id": "lesson-website-job",
+      "hook": "Your website has exactly one job",
+      "script": "Your website has one job. Turn a visitor into a phone call. Most fail. The average contractor site converts two to three percent. Make it fast, make it mobile, put a giant tap to call number up top, show proof, and give one clear action. That's it. Follow Booked Job.",
+      "title": "Why 98% Leave Your Website #shorts #smallbusiness"
     },
     {
       "id": "pod-ep03-verdict",

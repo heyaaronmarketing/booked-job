@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T21:15:35Z",
+  "updated": "2026-12-24T02:25:59Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -78,32 +78,32 @@
     "tags": [
       {
         "tag": "#contractors",
-        "uses": 23,
+        "uses": 20,
         "link": "https://mastodon.social/tags/contractors"
       },
       {
         "tag": "#homeimprovement",
-        "uses": 20,
+        "uses": 15,
         "link": "https://mastodon.social/tags/homeimprovement"
       },
       {
         "tag": "#hvac",
-        "uses": 11,
+        "uses": 7,
         "link": "https://mastodon.social/tags/hvac"
       },
       {
-        "tag": "#plumbing",
-        "uses": 9,
-        "link": "https://mastodon.social/tags/plumbing"
-      },
-      {
         "tag": "#hvacr",
-        "uses": 7,
+        "uses": 6,
         "link": "https://mastodon.social/tags/hvacr"
       },
       {
+        "tag": "#plumbing",
+        "uses": 6,
+        "link": "https://mastodon.social/tags/plumbing"
+      },
+      {
         "tag": "#roofing",
-        "uses": 5,
+        "uses": 4,
         "link": "https://mastodon.social/tags/roofing"
       },
       {
@@ -122,14 +122,14 @@
         "link": "https://mastodon.social/tags/RoofingExperts"
       },
       {
+        "tag": "#smallbusinessowners",
+        "uses": 2,
+        "link": "https://mastodon.social/tags/smallbusinessowners"
+      },
+      {
         "tag": "#PlumbingCodes",
         "uses": 1,
         "link": "https://mastodon.social/tags/PlumbingCodes"
-      },
-      {
-        "tag": "#PlumbingUpgrades",
-        "uses": 1,
-        "link": "https://mastodon.social/tags/PlumbingUpgrades"
       },
       {
         "tag": "#PlumbingPermits",
@@ -140,7 +140,7 @@
     "accounts": [
       {
         "handle": "@BusinessInsider@flipboard.com",
-        "followers": 471409,
+        "followers": 471410,
         "link": "https://flipboard.com/@BusinessInsider"
       },
       {
@@ -155,7 +155,7 @@
       },
       {
         "handle": "@homeassistant@fosstodon.org",
-        "followers": 24080,
+        "followers": 24079,
         "link": "https://fosstodon.org/@homeassistant"
       },
       {
@@ -170,12 +170,12 @@
       },
       {
         "handle": "@BusinessPunk@flipboard.com",
-        "followers": 7263,
+        "followers": 7264,
         "link": "https://flipboard.com/@BusinessPunk"
       },
       {
         "handle": "@business-bloomberg@flipboard.com",
-        "followers": 2359,
+        "followers": 2360,
         "link": "https://flipboard.com/@bloomberg/business-oojh6r0lz"
       },
       {
@@ -194,7 +194,7 @@
     {
       "handle": "@handymanken.bsky.social",
       "display": "Ken",
-      "followers": 10897,
+      "followers": 10896,
       "desc": "A handyman, problem solver, husband, father, grandfather, American, democrat, disappointed person",
       "link": "https://bsky.app/profile/handymanken.bsky.social"
     },

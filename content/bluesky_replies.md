@@ -2,6 +2,23 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@thebossross.bsky.social**: The plumber at the door. I open wearing a mask & tell him he doesn't need to worry, I'm not ill.
+Immediately his reply: "So why are you wearing it?"
+
+I want to say: This is none of your business.
+Inst
+  → https://bsky.app/profile/thebossross.bsky.social/post/3n4tvyyju7s2a
+
+- **@robbertveer.bsky.social**: For a first email to a plumber, think about the customer with a leak after hours. Can they tell whether the company covers their street? That question makes the email specific to the business.
+  → https://bsky.app/profile/robbertveer.bsky.social/post/3n4xjj7vaub2x
+
+- **@bmr-bc.bsky.social**: When somebody asks their phone for a plumber in your town, who comes up?
+
+Google's top 3 is half of it now. The AI answer on top picks its own list.
+
+I take one business per trade per town. Reply with
+  → https://bsky.app/profile/bmr-bc.bsky.social/post/3n4yctqdvmb2v
+
 - **@shinetimemaids.bsky.social**: Standard Cleaning or Deep Cleaning? Know the Difference! ✨
 Not sure which cleaning service your home needs? Learn when deep cleaning can help tackle neglected areas, built-up dirt, and hard-to-reach s
   → https://bsky.app/profile/shinetimemaids.bsky.social/post/3n5dc742jos2l
@@ -197,18 +214,3 @@ Not the best-reviewed roofer. Not the cheapest. Over 40% of roofing leads go to 
 
 Fix: an instant reply the second a homeo
   → https://bsky.app/profile/we-run-ads.bsky.social/post/3n4py34wtck2h
-
-- **@rexautomaton.bsky.social**: Why hasn't this roofer grown in ten years? Every estimate goes through the owner. An auto text says "we got your request." Ours keeps talking until the estimate is booked. For an HVAC contractor: afte
-  → https://bsky.app/profile/rexautomaton.bsky.social/post/3n4sccogxca2s
-
-- **@advomrkt.bsky.social**: A trusted general contractor is what Millbrae homeowners compare before a renovation. Are kitchen and bathroom enquiries tracked separately, so ready projects get followed up first? ADVO helps contrac
-  → https://bsky.app/profile/advomrkt.bsky.social/post/3n4xqdppcwk22
-
-- **@czrisher.bsky.social**: Who shall doubt "the secret hid
-Under Cheops' pyramid"
-Was that the contractor did
-  Cheops out of several millions?
-Or that Joseph's sudden rise
-To Comptroller of Supplies
-Was a fraud of monstrous si
-  → https://bsky.app/profile/czrisher.bsky.social/post/3n4y2wod7ec2e

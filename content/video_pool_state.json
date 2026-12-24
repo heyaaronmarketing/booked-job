@@ -52,12 +52,13 @@
       "bj-gbp",
       "bj-track",
       "ad-arctic",
-      "ad-pauls"
+      "ad-pauls",
+      "ad-summit"
     ],
-    "last_iso": "2026-12-23T09:54:24",
+    "last_iso": "2026-12-23T20:27:21",
     "day": {
       "date": "2026-12-23",
-      "count": 1
+      "count": 2
     }
   },
   "tiktok": {
@@ -95,12 +96,13 @@
       "bj-ai",
       "bj-scam",
       "bj-rev-hvac",
-      "bj-rev-plumb"
+      "bj-rev-plumb",
+      "bj-rev-roof"
     ],
-    "last_iso": "2026-12-23T15:26:59",
+    "last_iso": "2026-12-23T20:27:21",
     "day": {
       "date": "2026-12-23",
-      "count": 2
+      "count": 3
     }
   },
   "linkedin": {
@@ -137,12 +139,13 @@
       "bj-stars",
       "bj-ai",
       "bj-scam",
-      "bj-rev-hvac"
+      "bj-rev-hvac",
+      "bj-rev-plumb"
     ],
-    "last_iso": "2026-12-23T15:26:59",
+    "last_iso": "2026-12-23T20:27:21",
     "day": {
       "date": "2026-12-23",
-      "count": 2
+      "count": 3
     }
   },
   "facebook": {
@@ -207,12 +210,13 @@
       "clip2-game",
       "clip3-onestar",
       "is-angi-worth-it",
-      "money-leaks-torque"
+      "money-leaks-torque",
+      "money-leaks"
     ],
-    "last_iso": "2026-12-23T15:26:59",
+    "last_iso": "2026-12-23T20:27:21",
     "day": {
       "date": "2026-12-23",
-      "count": 2
+      "count": 3
     }
   },
   "pinterest": {
@@ -273,12 +277,13 @@
       "bj-fakemaps",
       "bj-agency12k",
       "bj-reviews50",
-      "bj-gbp"
+      "bj-gbp",
+      "bj-track"
     ],
-    "last_iso": "2026-12-23T15:26:59",
+    "last_iso": "2026-12-23T20:27:21",
     "day": {
       "date": "2026-12-23",
-      "count": 2
+      "count": 3
     }
   },
   "telegram": {
@@ -348,12 +353,13 @@
       "bj-reviews50",
       "bj-gbp",
       "bj-track",
-      "ad-arctic"
+      "ad-arctic",
+      "ad-pauls"
     ],
-    "last_iso": "2026-12-23T15:26:59",
+    "last_iso": "2026-12-23T20:27:21",
     "day": {
       "date": "2026-12-23",
-      "count": 2
+      "count": 3
     }
   }
 }
