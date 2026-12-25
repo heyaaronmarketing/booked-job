@@ -2,6 +2,11 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@exadyto.bsky.social**: I discovered that my dad, a retired general contractor, has no idea about trigonometric functions. 
+
+He was like “I just did everything with angles and slope” and I was like “What if there was a funct
+  → https://bsky.app/profile/exadyto.bsky.social/post/3n5hpcxpqek2x
+
 - **@gohirevirtual.bsky.social**: Electricians: if you could hand off one back-office task tomorrow, which would it be? Scheduling, quote follow-ups, or paperwork? A virtual assistant can take any of them. https://gohirevirtual.com/so
   → https://bsky.app/profile/gohirevirtual.bsky.social/post/3n5hduz2xad2o
 
@@ -204,9 +209,3 @@ https://ohsem.me/2026/12/remote-latin
 Four simple accessibility checks that reveal problems a performance score might miss.
 #
   → https://bsky.app/profile/crawlnine.bsky.social/post/3n4dhjlxhhi2j
-
-- **@extremecdnliberal.bsky.social**: Former spy chiefs warn #Carney to tread carefully with new FOREIGN SPY SERVICE
-Yeah, because the rest of the world isn’t used to Canada being in the know …
-
-Anyone who’s insecure about this has someth
-  → https://bsky.app/profile/extremecdnliberal.bsky.social/post/3n4hbitl4wk2p

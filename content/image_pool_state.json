@@ -13,21 +13,22 @@
       "card-stars",
       "card-ai",
       "card-anon98",
-      "card-missedcall"
+      "card-missedcall",
+      "card-trade"
     ],
-    "last_iso": "2026-12-24T16:57:29",
+    "last_iso": "2026-12-25T11:51:40",
     "day": {
-      "date": "2026-12-24",
-      "count": 2
+      "date": "2026-12-25",
+      "count": 1
     }
   },
   "ig": {
     "posted": [
       "carousel-leadsites"
     ],
-    "last_iso": "2026-12-24T11:53:05",
+    "last_iso": "2026-12-25T11:51:40",
     "day": {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "count": 1
     }
   },
@@ -40,11 +41,12 @@
       "card-rev-roof",
       "card-rev-elec",
       "card-rev-paint",
-      "card-speed"
+      "card-speed",
+      "card-ftc"
     ],
-    "last_iso": "2026-12-24T11:53:05",
+    "last_iso": "2026-12-25T11:51:40",
     "day": {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "count": 1
     }
   }
