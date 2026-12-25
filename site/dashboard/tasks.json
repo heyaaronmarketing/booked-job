@@ -55,13 +55,22 @@
       "id": "bluesky-q0",
       "platform": "Bluesky",
       "emoji": "🦋",
+      "task": "Reply to @exadyto.bsky.social: “I discovered that my dad, a retired general contractor, has no idea about trigonometric fu…”",
+      "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
+      "link": "https://bsky.app/profile/exadyto.bsky.social/post/3n5hpcxpqek2x",
+      "est": "2 min"
+    },
+    {
+      "id": "bluesky-q1",
+      "platform": "Bluesky",
+      "emoji": "🦋",
       "task": "Reply to @gohirevirtual.bsky.social: “Electricians: if you could hand off one back-office task tomorrow, which would it be? Sche…”",
       "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
       "link": "https://bsky.app/profile/gohirevirtual.bsky.social/post/3n5hduz2xad2o",
       "est": "2 min"
     },
     {
-      "id": "bluesky-q1",
+      "id": "bluesky-q2",
       "platform": "Bluesky",
       "emoji": "🦋",
       "task": "Reply to @websitebuilders.bsky.social: “Your landscaping/roofing/HVAC business deserves a website that actually converts. We handl…”",
@@ -70,7 +79,7 @@
       "est": "2 min"
     },
     {
-      "id": "bluesky-q2",
+      "id": "bluesky-q3",
       "platform": "Bluesky",
       "emoji": "🦋",
       "task": "Reply to @roofingleadshq.bsky.social: “Google business profile without address? Hide it, use a real place, film your truck and to…”",
@@ -79,21 +88,12 @@
       "est": "2 min"
     },
     {
-      "id": "bluesky-q3",
+      "id": "bluesky-q4",
       "platform": "Bluesky",
       "emoji": "🦋",
       "task": "Reply to @lanehouseroofing.bsky.social: “Lane House Roofing & Exteriors  3814 Lemay Ferry Rd St. Louis, MO 63125  Phone: (314) 845-…”",
       "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
       "link": "https://bsky.app/profile/lanehouseroofing.bsky.social/post/3n5eaz5k4cx2i",
-      "est": "2 min"
-    },
-    {
-      "id": "bluesky-q4",
-      "platform": "Bluesky",
-      "emoji": "🦋",
-      "task": "Reply to @roofingleadshq.bsky.social: “Google business profile categories: is yours roofing contractor or something broader? Narr…”",
-      "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
-      "link": "https://bsky.app/profile/roofingleadshq.bsky.social/post/3n5gzrkzbsn2a",
       "est": "2 min"
     },
     {

@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-25T11:39",
+  "generated": "2026-12-25T16:45",
   "min_views_for_rank": 20,
   "channels": {
     "FB Reels": {
       "posts": 25,
-      "views": 4880,
-      "engagements": 2,
-      "er": 0.04
+      "views": 4878,
+      "engagements": 3,
+      "er": 0.06
     },
     "YT Shorts": {
       "posts": 25,
@@ -85,6 +85,18 @@
     },
     {
       "channel": "FB Reels",
+      "id": "29584281004533881",
+      "caption": "Want to rank #1 for HVAC in your town? The top shop has 519 Google reviews. Here's the real bar by trade. #hvac #contractor #googlereviews\n\n",
+      "views": 261,
+      "reactions": 1,
+      "comments": 0,
+      "shares": 0,
+      "engagements": 1,
+      "er": 0.38,
+      "date": "2026-12-25"
+    },
+    {
+      "channel": "FB Reels",
       "id": "2348217742638792",
       "caption": "Angi sells your lead to a dozen guys, then you race to the bottom. The real cost per booked job? $542. #contractor #angi #trades\n\n\ud83d\udd27 Follow B",
       "views": 229,
@@ -99,19 +111,7 @@
       "channel": "FB Reels",
       "id": "1023640686998789",
       "caption": "Real contractor marketing, no fluff. \u2014 booked-job.com #contractor #trades\n\n\ud83d\udee0\ufe0f Follow for the math nobody in marketing shows you.",
-      "views": 209,
-      "reactions": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagements": 0,
-      "er": 0.0,
-      "date": "2026-12-23"
-    },
-    {
-      "channel": "FB Reels",
-      "id": "1183130414598345",
-      "caption": "Angi sells your \"lead\" to a dozen guys, then you race to the bottom on price. Here's the real cost per booked job \u2014 full breakdown + a free ",
-      "views": 69,
+      "views": 210,
       "reactions": 0,
       "comments": 0,
       "shares": 0,
@@ -121,18 +121,6 @@
     }
   ],
   "bottom": [
-    {
-      "channel": "FB Reels",
-      "id": "1471211434525826",
-      "caption": "Don't hand it to an agency. Fix your Google profile (free), get 50 reviews (free), then put money into Local Service Ads. Foundation first, ",
-      "views": 264,
-      "reactions": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagements": 0,
-      "er": 0.0,
-      "date": "2026-12-11"
-    },
     {
       "channel": "FB Reels",
       "id": "1884141869195764",
@@ -210,6 +198,18 @@
       "id": "1491833065659196",
       "caption": "Text every happy customer the day after with a direct link. Ask in person before you pull off the drive. People say yes when you make it eas",
       "views": 232,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagements": 0,
+      "er": 0.0,
+      "date": "2026-12-18"
+    },
+    {
+      "channel": "FB Reels",
+      "id": "2084008205638357",
+      "caption": "Most contractors set up their Google Business Profile once and never touch it. Post weekly, answer every review, load photos, list every ser",
+      "views": 214,
       "reactions": 0,
       "comments": 0,
       "shares": 0,

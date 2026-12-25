@@ -1,70 +1,40 @@
 {
-  "updated": "2026-12-25T11:54",
+  "updated": "2026-12-25T16:59",
   "posts": [
     {
-      "ts": "2026-12-25T11:52:21",
-      "channel": "facebook",
-      "item": "card-ftc",
-      "url": null
-    },
-    {
-      "ts": "2026-12-25T11:52:18",
-      "channel": "ig",
+      "ts": "2026-12-25T16:57:49",
+      "channel": "mastodon",
       "item": "carousel-leadsites",
       "url": null
     },
     {
-      "ts": "2026-12-25T11:51:41",
-      "channel": "mastodon",
-      "item": "card-trade",
-      "url": null
-    },
-    {
-      "ts": "2026-12-25T11:51:39",
-      "channel": "mastodon",
-      "item": "software-you-dont-need-yet",
-      "url": "https://mastodon.social/@bookedjob/117848217989096116"
-    },
-    {
-      "ts": "2026-12-25T11:51:37",
-      "channel": "telegraph",
-      "item": "software-you-dont-need-yet",
-      "url": "https://telegra.ph/Software-You-Dont-Need-Yet-Stop-Overspending-12-25"
-    },
-    {
-      "ts": "2026-12-25T11:51:36",
+      "ts": "2026-12-25T16:57:39",
       "channel": "tumblr",
-      "item": "clip2-game",
+      "item": "clip3-onestar",
       "url": null
     },
     {
-      "ts": "2026-12-25T11:51:35",
+      "ts": "2026-12-25T16:57:37",
       "channel": "bluesky",
-      "item": "clip-porno2",
+      "item": "clip-porno3",
       "url": null
     },
     {
-      "ts": "2026-12-25T11:51:33",
+      "ts": "2026-12-25T16:57:35",
       "channel": "linkedin",
-      "item": "bj-cheapbid",
-      "url": null
-    },
-    {
-      "ts": "2026-12-25T11:51:32",
-      "channel": "tiktok",
       "item": "bj-wordpress",
       "url": null
     },
     {
-      "ts": "2026-12-25T11:51:31",
-      "channel": "ig",
-      "item": "clip-speed",
+      "ts": "2026-12-25T16:57:34",
+      "channel": "tiktok",
+      "item": "bj-first10k",
       "url": null
     },
     {
-      "ts": "2026-12-25T11:50:44",
+      "ts": "2026-12-25T16:57:33",
       "channel": "facebook",
-      "item": "rip-reviews-rip",
+      "item": "rip-speed-rip",
       "url": null
     }
   ]

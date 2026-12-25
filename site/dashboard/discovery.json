@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T17:39:02Z",
+  "updated": "2026-12-25T22:45:50Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -77,24 +77,29 @@
   "mastodon": {
     "tags": [
       {
+        "tag": "#contractors",
+        "uses": 20,
+        "link": "https://mastodon.social/tags/contractors"
+      },
+      {
         "tag": "#homeimprovement",
         "uses": 20,
         "link": "https://mastodon.social/tags/homeimprovement"
       },
       {
-        "tag": "#contractors",
-        "uses": 19,
-        "link": "https://mastodon.social/tags/contractors"
-      },
-      {
         "tag": "#hvacr",
-        "uses": 6,
+        "uses": 7,
         "link": "https://mastodon.social/tags/hvacr"
       },
       {
         "tag": "#plumbing",
         "uses": 6,
         "link": "https://mastodon.social/tags/plumbing"
+      },
+      {
+        "tag": "#hvac",
+        "uses": 4,
+        "link": "https://mastodon.social/tags/hvac"
       },
       {
         "tag": "#roofing",
@@ -110,11 +115,6 @@
         "tag": "#contractor",
         "uses": 4,
         "link": "https://mastodon.social/tags/contractor"
-      },
-      {
-        "tag": "#hvac",
-        "uses": 3,
-        "link": "https://mastodon.social/tags/hvac"
       },
       {
         "tag": "#RoofingExperts",
@@ -155,12 +155,12 @@
       },
       {
         "handle": "@officialhomeofhorror@threads.net",
-        "followers": 34192,
+        "followers": 34249,
         "link": "https://threads.net/@officialhomeofhorror/"
       },
       {
         "handle": "@homeassistant@fosstodon.org",
-        "followers": 24096,
+        "followers": 24097,
         "link": "https://fosstodon.org/@homeassistant"
       },
       {
@@ -170,7 +170,7 @@
       },
       {
         "handle": "@home-page-newyorktimes@flipboard.com",
-        "followers": 8442,
+        "followers": 8443,
         "link": "https://flipboard.com/@newyorktimes/home-page-91uottdbz"
       },
       {
@@ -201,7 +201,7 @@
     {
       "handle": "@hungcontractor.bsky.social",
       "display": "Hung contractor",
-      "followers": 8706,
+      "followers": 8708,
       "desc": "…",
       "link": "https://bsky.app/profile/hungcontractor.bsky.social"
     },

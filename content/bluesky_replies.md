@@ -2,6 +2,13 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@kazwan.bsky.social**: Electrical Contractor Content Marketing for AI Visibility: DFY Service Updated
+
+Northern Media Services announces an update to Eightavision, a "done-fo...
+
+https://ohsem.me/2026/12/electrical-contract
+  → https://bsky.app/profile/kazwan.bsky.social/post/3n57unwsair2l
+
 - **@exadyto.bsky.social**: I discovered that my dad, a retired general contractor, has no idea about trigonometric functions. 
 
 He was like “I just did everything with angles and slope” and I was like “What if there was a funct
@@ -199,13 +206,3 @@ A remote-staffing service for home-services, real-estate, healthcare, and agency
 
 https://ohsem.me/2026/12/remote-latin
   → https://bsky.app/profile/kazwan.bsky.social/post/3n56bq7l27w2w
-
-- **@crawlnine.bsky.social**: Try using your business website without a mouse.
-
-- Can you navigate it?
-- Find a service?
-- Submit an enquiry?
-
-Four simple accessibility checks that reveal problems a performance score might miss.
-#
-  → https://bsky.app/profile/crawlnine.bsky.social/post/3n4dhjlxhhi2j

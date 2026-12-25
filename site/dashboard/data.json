@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T11:38",
+  "updated": "2026-12-25T16:45",
   "goals": {
     "label": "Month 2 \u2014 Convert the audience we built",
     "end": "2026-08-27",
@@ -41,9 +41,9 @@
       {
         "label": "FB engagement",
         "icon": "\ud83d\udd25",
-        "current": 2,
+        "current": 3,
         "target": 60,
-        "pct": 3,
+        "pct": 5,
         "on_track": false
       },
       {
@@ -111,7 +111,7 @@
   },
   "content": {
     "posts_published": 73,
-    "reactions": 2,
+    "reactions": 3,
     "comments": 0,
     "shares": 0,
     "reels_published": 57,
@@ -137,7 +137,7 @@
   "instagram": {
     "connected": true,
     "followers": 1,
-    "media": 827
+    "media": 829
   },
   "email": {
     "subscribers": 165
@@ -172,8 +172,8 @@
     },
     "cloudflare": {
       "pageviews_daily": 634,
-      "pageviews_weekly": 7087,
-      "pageviews_monthly": 20881
+      "pageviews_weekly": 7228,
+      "pageviews_monthly": 21022
     },
     "total_clicks": 0,
     "total_impressions": 5,
@@ -190,7 +190,7 @@
     },
     "tiktok": {
       "name": "bookedjob",
-      "posts": 50,
+      "posts": 49,
       "views": 18,
       "reactions": 0,
       "comments": 0,
@@ -437,7 +437,7 @@
       "group": "social",
       "views": 1800,
       "followers": 21,
-      "likes": 2
+      "likes": 3
     },
     {
       "name": "Instagram",
@@ -446,7 +446,7 @@
       "unit": "posts",
       "grade": "B",
       "group": "social",
-      "views": 472,
+      "views": 475,
       "followers": 1
     },
     {
@@ -463,7 +463,7 @@
     {
       "name": "Blogger",
       "status": "live",
-      "count": 164,
+      "count": 165,
       "unit": "posts",
       "grade": "B",
       "group": "content"
@@ -479,7 +479,7 @@
     {
       "name": "Telegraph",
       "status": "live",
-      "count": 164,
+      "count": 165,
       "unit": "posts",
       "grade": "B",
       "group": "content"
@@ -487,7 +487,7 @@
     {
       "name": "Bluesky",
       "status": "live",
-      "count": 24,
+      "count": 25,
       "unit": "posts",
       "followers": 424,
       "grade": "A",
@@ -497,7 +497,7 @@
     {
       "name": "Mastodon",
       "status": "live",
-      "count": 164,
+      "count": 165,
       "unit": "posts",
       "followers": 0,
       "grade": "F",
@@ -599,7 +599,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 16
+        "count": 14
       },
       {
         "type": "Polls",
@@ -629,7 +629,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 16
+        "count": 14
       },
       {
         "type": "Long video",
@@ -685,7 +685,7 @@
       {
         "type": "Native video",
         "status": "live",
-        "count": 37
+        "count": 38
       },
       {
         "type": "Articles",
@@ -716,19 +716,19 @@
       {
         "type": "Posts",
         "status": "live",
-        "count": 24
+        "count": 25
       },
       {
         "type": "Video",
         "status": "live",
-        "count": 53
+        "count": 54
       }
     ],
     "Mastodon": [
       {
         "type": "Posts",
         "status": "live",
-        "count": 164
+        "count": 165
       },
       {
         "type": "Video",
@@ -780,7 +780,7 @@
       {
         "type": "Video",
         "status": "live",
-        "count": 55
+        "count": 56
       }
     ]
   },
@@ -822,16 +822,16 @@
     }
   ],
   "funnel": {
-    "reach": 33728,
-    "engagement": 2,
+    "reach": 33733,
+    "engagement": 3,
     "audience": 614,
     "cr_clicks": 269
   },
   "trends": {
     "audience": 5,
-    "engagement": -1,
+    "engagement": 0,
     "email": 0,
-    "reach": -4
+    "reach": 1
   },
   "mafia": {
     "metrics": [
@@ -847,7 +847,7 @@
       },
       {
         "label": "Total Posts",
-        "value": 1753,
+        "value": 1757,
         "grade": "A"
       },
       {
@@ -862,7 +862,7 @@
       },
       {
         "label": "Engagement",
-        "value": 2,
+        "value": 3,
         "grade": "F"
       }
     ],
