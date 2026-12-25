@@ -646,21 +646,6 @@
       "thumbnail": "site/thumbs/bj-missedcall-thumb.png"
     },
     {
-      "id": "bj-stormchaser",
-      "hook": "The storm-chaser scam",
-      "title": "The storm-chaser scam #Shorts",
-      "description": "After every big storm the roofing scammers roll in — free inspection, out-of-state plates, sign today, insurance games. Real roofers don't chase storms door to door.\n\n👇 Seen the storm-chasers in your area?\n\n#roofing #scamalert #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
-      "tags": [
-        "roofing",
-        "scamalert",
-        "contractorlife",
-        "smallbusiness",
-        "tradeslife",
-        "homeservices"
-      ],
-      "video": "site/reels/bj-stormchaser.mp4"
-    },
-    {
       "id": "pod-ep01-starter",
       "hook": "The ONE time Angi actually makes sense",
       "title": "The ONE time Angi actually makes sense #Shorts",
@@ -717,6 +702,21 @@
         "marketing"
       ],
       "video": "site/reels/pod-ep01-verdict.mp4"
+    },
+    {
+      "id": "bj-stormchaser",
+      "hook": "The storm-chaser scam",
+      "title": "The storm-chaser scam #Shorts",
+      "description": "After every big storm the roofing scammers roll in — free inspection, out-of-state plates, sign today, insurance games. Real roofers don't chase storms door to door.\n\n👇 Seen the storm-chasers in your area?\n\n#roofing #scamalert #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
+      "tags": [
+        "roofing",
+        "scamalert",
+        "contractorlife",
+        "smallbusiness",
+        "tradeslife",
+        "homeservices"
+      ],
+      "video": "site/reels/bj-stormchaser.mp4"
     },
     {
       "id": "bj-trade",

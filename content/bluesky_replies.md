@@ -2,6 +2,9 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@allvirginianews.bsky.social**: Read more: https://allvirginia.news/news/henrico-county-school-board-meeting-explores-competitive-pay-for-skilled-trades?utm_source=bluesky&utm_medium=social&utm_campaign=post_comment&utm_content=arti
+  → https://bsky.app/profile/allvirginianews.bsky.social/post/3n5fp43wgs72n
+
 - **@barlodigital.bsky.social**: Would you pay twice as much for a lead? At $600 per source, 20 leads with 3 bookings cost $200 per booking. Ten with 4 cost $150. Then check jobs won. An example for our contractor guide.
 blog.barlodi
   → https://bsky.app/profile/barlodigital.bsky.social/post/3n4kixcs3zc2g
@@ -201,10 +204,3 @@ For more and more buyers, that answer is the shortlist. Checking a handful of re
 
 - **@cleanwindows.bsky.social**: does my HVAC tech know theis stuff well enough to fabricate THAT part? how do you as a business owner or, worse, manager, assess that and the risks it carries?
   → https://bsky.app/profile/cleanwindows.bsky.social/post/3n55k7v6tls2d
-
-- **@stylelib.org**: Pikocon – Construction WordPress Theme
-
- https://stylelib.org/?p=191878 
-
-#constructor #renovation #themeforest #visualcomposer #wordpress #architecture #business #plumber #building #interior #company
-  → https://bsky.app/profile/stylelib.org/post/3n4pzzr6nvm2a

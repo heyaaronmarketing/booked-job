@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T22:45:39Z",
+  "updated": "2026-12-25T03:00:33Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -77,33 +77,28 @@
   "mastodon": {
     "tags": [
       {
-        "tag": "#contractors",
-        "uses": 21,
-        "link": "https://mastodon.social/tags/contractors"
-      },
-      {
         "tag": "#homeimprovement",
         "uses": 20,
         "link": "https://mastodon.social/tags/homeimprovement"
       },
       {
-        "tag": "#hvac",
-        "uses": 7,
-        "link": "https://mastodon.social/tags/hvac"
+        "tag": "#contractors",
+        "uses": 16,
+        "link": "https://mastodon.social/tags/contractors"
       },
       {
         "tag": "#hvacr",
-        "uses": 7,
+        "uses": 6,
         "link": "https://mastodon.social/tags/hvacr"
       },
       {
         "tag": "#plumbing",
-        "uses": 7,
+        "uses": 6,
         "link": "https://mastodon.social/tags/plumbing"
       },
       {
         "tag": "#roofing",
-        "uses": 5,
+        "uses": 4,
         "link": "https://mastodon.social/tags/roofing"
       },
       {
@@ -117,14 +112,14 @@
         "link": "https://mastodon.social/tags/contractor"
       },
       {
+        "tag": "#hvac",
+        "uses": 3,
+        "link": "https://mastodon.social/tags/hvac"
+      },
+      {
         "tag": "#RoofingExperts",
         "uses": 2,
         "link": "https://mastodon.social/tags/RoofingExperts"
-      },
-      {
-        "tag": "#smallbusinessowners",
-        "uses": 2,
-        "link": "https://mastodon.social/tags/smallbusinessowners"
       },
       {
         "tag": "#PlumbingCodes",
@@ -135,12 +130,17 @@
         "tag": "#PlumbingPermits",
         "uses": 1,
         "link": "https://mastodon.social/tags/PlumbingPermits"
+      },
+      {
+        "tag": "#RoofingMiami",
+        "uses": 1,
+        "link": "https://mastodon.social/tags/RoofingMiami"
       }
     ],
     "accounts": [
       {
         "handle": "@BusinessInsider@flipboard.com",
-        "followers": 471445,
+        "followers": 471446,
         "link": "https://flipboard.com/@BusinessInsider"
       },
       {
@@ -175,7 +175,7 @@
       },
       {
         "handle": "@business-bloomberg@flipboard.com",
-        "followers": 2359,
+        "followers": 2360,
         "link": "https://flipboard.com/@bloomberg/business-oojh6r0lz"
       },
       {
@@ -208,7 +208,7 @@
     {
       "handle": "@hndymn.bsky.social",
       "display": "HandymanNick",
-      "followers": 4453,
+      "followers": 4454,
       "desc": "Married pig faggot growing its hole, spreading some love and ffinding its tribe| 18+ | FF | piss | cum | big toys | big ",
       "link": "https://bsky.app/profile/hndymn.bsky.social"
     },
@@ -278,7 +278,7 @@
     {
       "handle": "@hvacdave.bsky.social",
       "display": "Time Out",
-      "followers": 722,
+      "followers": 721,
       "desc": "If we don't solve climate change then nothing else matters.",
       "link": "https://bsky.app/profile/hvacdave.bsky.social"
     },
