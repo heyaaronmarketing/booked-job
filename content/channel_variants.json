@@ -4213,5 +4213,25 @@
   "linkedin": {
    "text": "A bot books nobody at 2 AM. A human who calls back in 5 minutes is up to 100x more likely to connect (Lead Response Management study). Fire the bot. booked-job.com"
   }
+ },
+ "software-you-dont-need-yet": {
+  "threads": {
+   "text": "Half the features in your software plan are built for shops twice your size. Buy the boring stuff first — here's what to skip."
+  },
+  "bluesky": {
+   "text": "Half the features in your software plan are built for shops twice your size. Buy the boring stuff first — here's what to skip."
+  },
+  "mastodon": {
+   "text": "Half the features in your software plan are built for shops twice your size. Buy the boring stuff first — here's what to skip."
+  },
+  "telegram": {
+   "text": "Half the features in your software plan are built for shops twice your size. Buy the boring stuff first — here's what to skip."
+  },
+  "tumblr": {
+   "text": "Half the features in your software plan are built for shops twice your size. Buy the boring stuff first — here's what to skip."
+  },
+  "linkedin": {
+   "text": "Half the features in your software plan are built for shops twice your size. Buy the boring stuff first — here's what to skip."
+  }
  }
 }

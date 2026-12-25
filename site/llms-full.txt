@@ -2877,3 +2877,35 @@ A: It does, but at 2 AM the homeowner isn't getting a plumber regardless. They j
 A: Automate the cheap, safe part — capturing the lead instantly with missed-call text-back — and put a real human on the callback, which is the part that wins and keeps the job. If you can't always do the callback yourself, that's the problem to solve, and it doesn't require a $300-a-month bot.
 
 ---
+## Software You Don't Need Yet (Stop Overspending)
+URL: https://booked-job.com/blog/software-you-dont-need-yet/
+
+**Short answer:** Half the features in your plan are for shops twice your size. Here's what to skip until you actually need it.
+
+### 
+*Most small shops overpay for advanced features they never open — buy the boring core first and add the rest only when you hit a real wall.*
+Software companies are very good at selling you the future. "Imagine when you have ten trucks and need advanced routing." Sure. But you have one truck today, and that advanced routing is a feature you'll pay for every month and open exactly never. The flashy stuff gathers dust. The boring stuff pays for itself. Buy boring first.This is the article the vendors won't write, because it tells you to spend less. We will, because Booked Job only makes money recommending things that actually fit, and half of what gets upsold doesn't.
+
+### The boring core that actually earns
+*Scheduling, quoting, invoicing and getting paid are the only features that move money for a small shop — nail those first.*
+Here's what actually earns its place in a small shop: scheduling so you don't double-book, quoting so you're fast and professional, invoicing so you get paid without chasing, and payment so the money lands. That's it. That's the engine. Everything on that list touches a dollar directly. If a feature doesn't clearly help you book a job, do a job, or get paid for a job, it's not core, it's a someday.Nail those four and you've got most of the value of any platform. The rest is what the sales rep adds to justify a bigger plan.The test for any feature is dead simple: does it help you book a job, do a job, or get paid for a job? If yes, it's core. If it only helps you analyze, optimize, or automate something you're not even doing at volume yet, it's a someday. Run every line of that plan comparison through that one question and most of the "premium" tier falls away on its own.
+
+### The stuff to skip until you're bigger
+*Advanced routing, deep reporting dashboards, multi-crew dispatch and marketing automation suites are for shops several sizes up — skip them for now.*
+Here's what small shops pay for and don't use. Advanced multi-crew dispatch, when you are the crew. Deep analytics dashboards, when you can see your whole business in your head. Complex routing optimization, when you run a tight local radius. Full marketing automation suites, when a simple review request would do. None of these are bad features. They're just answers to problems you don't have yet.The pattern: if a feature solves a problem that only exists at five or ten trucks, it's not for your two. Pay for your size, not your fantasy. When you genuinely grow into those problems, upgrade then, the tools will still be there.
+
+### Spend the savings where it matters
+*Pick the cheapest plan that covers the boring core, and put the money you saved toward actually getting more customers.*
+So here's the move. Pick the lowest plan that covers scheduling, quoting, invoicing, and payments, cleanly. Skip the tier that unlocks features you can't yet use. Compare plans honestly in the reviews hub, and when you're genuinely unsure whether a feature is core or fluff for your stage, ask someone who's been there.The money you save by not over-buying software is better spent getting more customers through the door. If you want a straight answer on which plan fits, or where to put that saved money, talk to a human. No upsell, because we're not selling you the software.
+
+### FAQ
+**Q: What software features do small shops actually need?**
+A: Four: scheduling, quoting, invoicing and payment. Those are the only features that touch a dollar directly for a small shop. Nail them and you've got most of the value of any platform.
+
+**Q: What should I skip to save money?**
+A: Advanced routing, deep analytics dashboards, multi-crew dispatch and full marketing automation suites. They solve problems that only exist at five or ten trucks. Pay for your size, not your fantasy.
+
+**Q: Won't I regret picking a cheaper plan later?**
+A: No — you can upgrade the day you actually hit the wall, and the advanced features will still be there. Paying now for a problem you don't have yet is just a monthly donation to the software company.
+
+---

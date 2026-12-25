@@ -2,6 +2,36 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@gohirevirtual.bsky.social**: Electricians: if you could hand off one back-office task tomorrow, which would it be? Scheduling, quote follow-ups, or paperwork? A virtual assistant can take any of them. https://gohirevirtual.com/so
+  → https://bsky.app/profile/gohirevirtual.bsky.social/post/3n5hduz2xad2o
+
+- **@websitebuilders.bsky.social**: Your landscaping/roofing/HVAC business deserves a website that actually converts. We handle the whole thing: custom site, local SEO, AI chatbot answering calls 24/7, automated lead follow-ups. Result?
+  → https://bsky.app/profile/websitebuilders.bsky.social/post/3n4y7cobvyz2m
+
+- **@roofingleadshq.bsky.social**: Google business profile without address? Hide it, use a real place, film your truck and tools. Did yours pass the first time?
+
+https://roofingleadscompany.com/guides/get-more-roofing-calls-from-google
+  → https://bsky.app/profile/roofingleadshq.bsky.social/post/3n57ier2gi72x
+
+- **@lanehouseroofing.bsky.social**: Lane House Roofing & Exteriors
+
+3814 Lemay Ferry Rd St. Louis, MO 63125
+
+Phone: (314) 845-2166
+
+Google Business Profile: https://www.google.com/maps?cid=4493239553136043337
+
+Website: https://lanehouse
+  → https://bsky.app/profile/lanehouseroofing.bsky.social/post/3n5eaz5k4cx2i
+
+- **@roofingleadshq.bsky.social**: Google business profile categories: is yours roofing contractor or something broader? Narrow wins.
+
+https://roofingleadscompany.com/guides/get-more-roofing-calls-from-google-maps?utm_source=bluesky&ut
+  → https://bsky.app/profile/roofingleadshq.bsky.social/post/3n5gzrkzbsn2a
+
+- **@websitebuilders.bsky.social**: Your landscaping/roofing/HVAC business deserves a website that actually converts. We build it, optimize it for local SEO, add an AI chatbot to answer questions 24/7, and automate your lead follow-up. 
+  → https://bsky.app/profile/websitebuilders.bsky.social/post/3n5hc46y4l72o
+
 - **@allvirginianews.bsky.social**: Read more: https://allvirginia.news/news/henrico-county-school-board-meeting-explores-competitive-pay-for-skilled-trades?utm_source=bluesky&utm_medium=social&utm_campaign=post_comment&utm_content=arti
   → https://bsky.app/profile/allvirginianews.bsky.social/post/3n5fp43wgs72n
 
@@ -180,27 +210,3 @@ Yeah, because the rest of the world isn’t used to Canada being in the know …
 
 Anyone who’s insecure about this has someth
   → https://bsky.app/profile/extremecdnliberal.bsky.social/post/3n4hbitl4wk2p
-
-- **@babayaga25.bsky.social**: Sure. But you could say that about any company in a high demand field.
-
-"Don't use this service because the business might become a monopoly eventually" isn't going to seriously dissuade anyone in dem
-  → https://bsky.app/profile/babayaga25.bsky.social/post/3n4xp2264ws22
-
-- **@quiborafortrades.bsky.social**: An electrician's website answering the after-hours fee from its own facts, with...
-
-https://www.quibora.com/request-demo/?utm_source=bluesky&utm_medium=social&utm_campaign=set1&utm_content=s1-0030-wha
-  → https://bsky.app/profile/quiborafortrades.bsky.social/post/3n4dpsmln3x2e
-
-- **@sakibquraisheseo.bsky.social**: Try asking ChatGPT 'who's the best electrician in Denver?' and see who it names.
-
-For more and more buyers, that answer is the shortlist. Checking a handful of real customer questions every month show
-  → https://bsky.app/profile/sakibquraisheseo.bsky.social/post/3n4ibp2jfri2l
-
-- **@websitebuilders.bsky.social**: Your landscaping/roofing/plumbing business is leaving money on the table. No website = no calls from Google. We build done-for-you sites + SEO + AI chatbots that answer calls 24/7. Local service owner
-  → https://bsky.app/profile/websitebuilders.bsky.social/post/3n4o5gz33nd25
-
-- **@websitebuilders.bsky.social**: Your landscaping/roofing/HVAC business gets 3-5 calls a week from your website. We build done-for-you sites with SEO, AI chatbots that answer questions 24/7, and automations that actually convert. Rea
-  → https://bsky.app/profile/websitebuilders.bsky.social/post/3n4qnvw3mhs2x
-
-- **@cleanwindows.bsky.social**: does my HVAC tech know theis stuff well enough to fabricate THAT part? how do you as a business owner or, worse, manager, assess that and the risks it carries?
-  → https://bsky.app/profile/cleanwindows.bsky.social/post/3n55k7v6tls2d

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T03:00:33Z",
+  "updated": "2026-12-25T10:15:57Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -83,7 +83,7 @@
       },
       {
         "tag": "#contractors",
-        "uses": 16,
+        "uses": 17,
         "link": "https://mastodon.social/tags/contractors"
       },
       {
@@ -122,6 +122,11 @@
         "link": "https://mastodon.social/tags/RoofingExperts"
       },
       {
+        "tag": "#smallbusinessowners",
+        "uses": 2,
+        "link": "https://mastodon.social/tags/smallbusinessowners"
+      },
+      {
         "tag": "#PlumbingCodes",
         "uses": 1,
         "link": "https://mastodon.social/tags/PlumbingCodes"
@@ -130,14 +135,14 @@
         "tag": "#PlumbingPermits",
         "uses": 1,
         "link": "https://mastodon.social/tags/PlumbingPermits"
-      },
-      {
-        "tag": "#RoofingMiami",
-        "uses": 1,
-        "link": "https://mastodon.social/tags/RoofingMiami"
       }
     ],
     "accounts": [
+      {
+        "handle": "@xbusiness@x-bridge.me.2vt.org",
+        "followers": 1455466,
+        "link": "https://x-bridge.me.2vt.org/@xbusiness"
+      },
       {
         "handle": "@BusinessInsider@flipboard.com",
         "followers": 471446,
@@ -155,7 +160,7 @@
       },
       {
         "handle": "@homeassistant@fosstodon.org",
-        "followers": 24092,
+        "followers": 24093,
         "link": "https://fosstodon.org/@homeassistant"
       },
       {
@@ -170,23 +175,18 @@
       },
       {
         "handle": "@BusinessPunk@flipboard.com",
-        "followers": 7264,
+        "followers": 7265,
         "link": "https://flipboard.com/@BusinessPunk"
       },
       {
         "handle": "@business-bloomberg@flipboard.com",
-        "followers": 2360,
+        "followers": 2359,
         "link": "https://flipboard.com/@bloomberg/business-oojh6r0lz"
       },
       {
         "handle": "@cmstudio.idn@threads.net",
         "followers": 1430,
         "link": "https://threads.net/@cmstudio.idn/"
-      },
-      {
-        "handle": "@Noshir",
-        "followers": 737,
-        "link": "https://mastodon.social/@Noshir"
       }
     ]
   },
@@ -229,7 +229,7 @@
     {
       "handle": "@cocksroade.bsky.social",
       "display": "Handyman",
-      "followers": 1934,
+      "followers": 1936,
       "desc": "In Palm Springs  February -March ish Hit me up  if you need a handyman work in the future.    Also  started Loveseat . A",
       "link": "https://bsky.app/profile/cocksroade.bsky.social"
     },
@@ -257,7 +257,7 @@
     {
       "handle": "@dndwithplumbing.bsky.social",
       "display": "Dungeons With Plumbing (Runic Press)",
-      "followers": 1080,
+      "followers": 1079,
       "desc": "TTRPG content creator (Danny), a little too obsessed with the details. Part of the Runic Press collective. Wokeness is j",
       "link": "https://bsky.app/profile/dndwithplumbing.bsky.social"
     },

@@ -1,17 +1,5 @@
 [
   {
-    "date": "2026-08-27",
-    "articles": 142,
-    "reels": 51,
-    "social_posts": 1070,
-    "followers": 155,
-    "engagement": 2,
-    "yt_views": 1340,
-    "yt_shorts": 44,
-    "email_subs": 7,
-    "traffic": 0
-  },
-  {
     "date": "2026-08-28",
     "articles": 142,
     "reels": 51,
@@ -1432,6 +1420,18 @@
     "articles": 161,
     "reels": 57,
     "social_posts": 1146,
+    "followers": 448,
+    "engagement": 2,
+    "yt_views": 2631,
+    "yt_shorts": 73,
+    "email_subs": 165,
+    "traffic": 0
+  },
+  {
+    "date": "2026-12-25",
+    "articles": 162,
+    "reels": 57,
+    "social_posts": 1147,
     "followers": 448,
     "engagement": 2,
     "yt_views": 2631,

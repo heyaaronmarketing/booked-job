@@ -585,7 +585,8 @@
       "slug": "software-you-dont-need-yet",
       "series": "The Software Desk",
       "go_live": "2026-12-25",
-      "status": "pending"
+      "status": "live",
+      "published": "2026-12-25"
     },
     {
       "slug": "slow-season-moves-that-actually-pay-off",

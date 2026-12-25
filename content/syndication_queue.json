@@ -2347,6 +2347,19 @@
       "blurb": "The campaign anchor. A real human who answers fast beats a bot that books nobody. Here's why speed-to-lead wins.",
       "url": "https://booked-job.com/blog/fire-the-bot-put-a-human-on-your-phone/",
       "posted": {}
+    },
+    {
+      "id": "software-you-dont-need-yet",
+      "title": "Software You Don't Need Yet (Stop Overspending)",
+      "labels": [
+        "The Software Desk",
+        "Field Service Software",
+        "Spending"
+      ],
+      "short_title": "The Software Desk",
+      "blurb": "Half the features in your plan are for shops twice your size. Here's what to skip until you actually need it.",
+      "url": "https://booked-job.com/blog/software-you-dont-need-yet/",
+      "posted": {}
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "daily": [
     {
       "id": "fb-share",
@@ -55,13 +55,22 @@
       "id": "bluesky-q0",
       "platform": "Bluesky",
       "emoji": "🦋",
+      "task": "Reply to @allvirginianews.bsky.social: “Read more: https://allvirginia.news/news/henrico-county-school-board-meeting-explores-comp…”",
+      "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
+      "link": "https://bsky.app/profile/allvirginianews.bsky.social/post/3n5fp43wgs72n",
+      "est": "2 min"
+    },
+    {
+      "id": "bluesky-q1",
+      "platform": "Bluesky",
+      "emoji": "🦋",
       "task": "Reply to @barlodigital.bsky.social: “Would you pay twice as much for a lead? At $600 per source, 20 leads with 3 bookings cost …”",
       "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
       "link": "https://bsky.app/profile/barlodigital.bsky.social/post/3n4kixcs3zc2g",
       "est": "2 min"
     },
     {
-      "id": "bluesky-q1",
+      "id": "bluesky-q2",
       "platform": "Bluesky",
       "emoji": "🦋",
       "task": "Reply to @clientswing.bsky.social: “Everyone says \"exclusive.\" Why is ClientSwing different? We don't sell leads, so we gain n…”",
@@ -70,7 +79,7 @@
       "est": "2 min"
     },
     {
-      "id": "bluesky-q2",
+      "id": "bluesky-q3",
       "platform": "Bluesky",
       "emoji": "🦋",
       "task": "Reply to @we-run-ads.bsky.social: “Roofing owners: who actually wins the job?  Not the best-reviewed roofer. Not the cheapest…”",
@@ -79,21 +88,12 @@
       "est": "2 min"
     },
     {
-      "id": "bluesky-q3",
+      "id": "bluesky-q4",
       "platform": "Bluesky",
       "emoji": "🦋",
       "task": "Reply to @rexautomaton.bsky.social: “Why hasn't this roofer grown in ten years? Every estimate goes through the owner. An auto …”",
       "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
       "link": "https://bsky.app/profile/rexautomaton.bsky.social/post/3n4sccogxca2s",
-      "est": "2 min"
-    },
-    {
-      "id": "bluesky-q4",
-      "platform": "Bluesky",
-      "emoji": "🦋",
-      "task": "Reply to @novixforge.com: “2:04 AM. A pipe bursts. The plumber is asleep. His system is not.  Follow the gold line fr…”",
-      "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
-      "link": "https://bsky.app/profile/novixforge.com/post/3n54gsjv5t22q",
       "est": "2 min"
     },
     {
