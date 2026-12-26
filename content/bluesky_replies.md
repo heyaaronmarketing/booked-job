@@ -2,6 +2,16 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@alamancepulse.bsky.social**: Up to 250 HVAC/plumbing trades jobs are planned just over the Alamance line: employee-owned SPC Mechanical is taking over the former Prepac plant in Whitsett (Guilford Co.), adding to its Elon shop. D
+  → https://bsky.app/profile/alamancepulse.bsky.social/post/3n5lqhuc3gn2k
+
+- **@kazwan.bsky.social**: Roofing Contractor Marketing Plan With Revenue Projections: Service Announced
+
+Roofing contractors can now access a customized 12-month marketing plan f...
+
+https://ohsem.me/2026/12/roofing-contractor
+  → https://bsky.app/profile/kazwan.bsky.social/post/3n4ncmlkcgh2w
+
 - **@dynasum.bsky.social**: What happens when AI agents move from answering questions to running business processes?
 Explore how Dynamics 365 and Microsoft Copilot are reshaping sales, finance, procurement and field service, wit
   → https://bsky.app/profile/dynasum.bsky.social/post/3n56gsdqad22c
@@ -195,13 +205,3 @@ https://ohsem.me/2026/12/meet-evie-hughes-the-columbus-plumber-br
 
 If anything, the writing is the labor rather than the $$$, which is an argument for having in-house writers paid a good wage, rather than off-loading it to a 
   → https://bsky.app/profile/cyranothe2nd.bsky.social/post/3n5cj4zc33k2d
-
-- **@basin.zone**: Classic noise trading. 0DTE OTM? Screenshots from a recent Matt Levine post you might find relevant.
-  → https://bsky.app/profile/basin.zone/post/3n5ak4yl6lc2x
-
-- **@stylelib.org**: Fouens – Carpet Cleaning WordPress Theme
-
- https://stylelib.org/?p=208599 
-
-#cleaning #cleaningcompany #electrician #handyman #themeforest #wordpress #business #plumber #corporate #maintenance
-  → https://bsky.app/profile/stylelib.org/post/3n4ilybi35n25
