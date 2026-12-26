@@ -88,6 +88,12 @@
       "description": "78% hire whoever responds first. How fast do you actually get back? 👇 #speedtolead #contractor #trades"
     },
     {
+      "id": "rip-speed-rip",
+      "hook": "78% hire the first",
+      "description": "78% of homeowners hire whoever responds first — not the cheapest, not the best. If it rings to voicemail, that job's gone. #speedtolead #contractor #trades",
+      "video": "site/reels/rip-speed-rip.mp4"
+    },
+    {
       "id": "af-ai-loop",
       "hook": "AI receptionist fail",
       "description": "These goddamn AI bots. 😤 Watch an “AI receptionist” loop a customer right out the door. We reviewed every AI receptionist — honest verdict + what to use instead: booked-job.com/reviews/is-an-ai-receptionist-worth-it 👉 A real human answers your leads: aaron.chat #contractor #trades #smallbusiness (dramatization of a documented AI failure)",
@@ -98,12 +104,6 @@
       "hook": "20 minutes on Monday buys back real money",
       "script": "Twenty minutes every Monday. That's it. Pull up every lead you paid for last week and file a refund on the junk ones. Wrong town, wrong trade, dead phone number, same customer billed twice. That's usually all that qualifies, and there's a clock on it, so waiting till the statement looks weird means it's already gone. Most shops never file a single one. They just complain about the bill. Twenty minutes of paperwork is the difference between a channel that pays and one that quietly doesn't. Follow Booked Job.",
       "description": "Do you actually file lead refunds, or just eat them? 20 minutes a week is real money. 👇 #contractor #leads #smallbusiness"
-    },
-    {
-      "id": "rip-speed-rip",
-      "hook": "78% hire the first",
-      "description": "78% of homeowners hire whoever responds first — not the cheapest, not the best. If it rings to voicemail, that job's gone. #speedtolead #contractor #trades",
-      "video": "site/reels/rip-speed-rip.mp4"
     },
     {
       "id": "review-timing",
@@ -146,6 +146,12 @@
       "video": "site/reels/repeat-customer.mp4"
     },
     {
+      "id": "eight-automations",
+      "hook": "8 automations, zero leads",
+      "script": "Saw a plumbing owner online describe his marketing setup. Eight automations. Three funnels. A membership area. A chat widget on the site. And he admitted he never actually ran a single lead through any of it. That's not a marketing problem, that's a hiding problem. Building the system feels like work. Answering the phone feels like work you already know how to do. Pick up the phone, ask for the review, send the invoice. The boring three beat the whole stack. Follow Booked Job.",
+      "description": "Anybody else build the whole system before getting the first lead? 👇 #contractor #smallbusiness #marketing"
+    },
+    {
       "id": "pod-clip-turd",
       "hook": "New podcast: Get Booked, Not F***ed",
       "description": "Two old tradesmen and an idiot apprentice talking real shop marketing. Episode 1 is live — listen free, link/podcast. 🎧 #contractor #trades #podcast @PlayMorePods #PodcastsOnAmazonMusic",
@@ -156,12 +162,6 @@
       "hook": "Porno or Plumbing?",
       "description": "The dumbest, funniest game on the trades internet. From our new podcast Get Booked, Not F***ed — full episodes free/podcast. 🎧 #contractor #plumbing #trades @PlayMorePods #PodcastsOnAmazonMusic",
       "video": "content/podcast/clips/clip2-game.mp4"
-    },
-    {
-      "id": "eight-automations",
-      "hook": "8 automations, zero leads",
-      "script": "Saw a plumbing owner online describe his marketing setup. Eight automations. Three funnels. A membership area. A chat widget on the site. And he admitted he never actually ran a single lead through any of it. That's not a marketing problem, that's a hiding problem. Building the system feels like work. Answering the phone feels like work you already know how to do. Pick up the phone, ask for the review, send the invoice. The boring three beat the whole stack. Follow Booked Job.",
-      "description": "Anybody else build the whole system before getting the first lead? 👇 #contractor #smallbusiness #marketing"
     },
     {
       "id": "rented-pipeline",
@@ -217,6 +217,13 @@
       "video": "site/reels/gbp-billboard.mp4"
     },
     {
+      "id": "referrals",
+      "hook": "Your best lead just left your driveway",
+      "script": "Here's the lead source everybody sleeps on. The customer whose job you just finished. They trust you, they've seen your work, and they know three neighbors with the same problem. But you have to ask. Hey, if you know anyone who needs this done, I'd appreciate the intro. Say it every single time. The cheapest lead you'll ever get is the one you already earned. Follow Booked Job.",
+      "description": "The customer you just finished is your cheapest lead — if you ask. Do you? 👇 #referrals #contractor #smallbusiness",
+      "video": "site/reels/referrals.mp4"
+    },
+    {
       "id": "ad-pauls",
       "hook": "The spite ad that opens the show",
       "description": "We hated our competitor, so we paid to have his radio ad made. Pure vendetta. From Get Booked, Not F***ed — free/podcast. 🎧 @PlayMorePods #PodcastsOnAmazonMusic",
@@ -256,13 +263,6 @@
       "video": "site/reels/estimate-noshow.mp4"
     },
     {
-      "id": "referrals",
-      "hook": "Your best lead just left your driveway",
-      "script": "Here's the lead source everybody sleeps on. The customer whose job you just finished. They trust you, they've seen your work, and they know three neighbors with the same problem. But you have to ask. Hey, if you know anyone who needs this done, I'd appreciate the intro. Say it every single time. The cheapest lead you'll ever get is the one you already earned. Follow Booked Job.",
-      "description": "The customer you just finished is your cheapest lead — if you ask. Do you? 👇 #referrals #contractor #smallbusiness",
-      "video": "site/reels/referrals.mp4"
-    },
-    {
       "id": "diagnostic-fee",
       "hook": "Stop waiving the diagnostic fee",
       "script": "Customer says, since you're already here, can you just waive the service fee? Here's why you don't. That fee isn't for showing up. It's for knowing exactly what's wrong in ten minutes when it'd take them ten hours and a wrecked weekend. The knowledge is the product. You spent years learning to make it look easy. Charge for the easy. Follow Booked Job.",
@@ -291,17 +291,24 @@
       "video": "site/reels/last-guy.mp4"
     },
     {
-      "id": "ad-summit",
-      "hook": "Roofing spite ad",
-      "description": "We made our least-favorite roofer a radio ad he'll hate. From the podcast — free/podcast. 🎧 @PlayMorePods #PodcastsOnAmazonMusic",
-      "video": "content/podcast/clips/ad-summit.mp4"
-    },
-    {
       "id": "dont-discount",
       "hook": "Don't drop the price — add value",
       "script": "Customer's on the fence about the price. Do not discount. The second you drop your number, you just told them your first one was made up. Instead, add value. Throw in the extra year of warranty, the follow-up visit, the priority scheduling. Same price, more reasons to say yes. Discounting trains customers to haggle. Adding value trains them to trust you. Follow Booked Job.",
       "description": "Discounting says your first price was fake. Add value instead. How do you hold your number? 👇 #pricing #contractor #sales",
       "video": "site/reels/dont-discount.mp4"
+    },
+    {
+      "id": "ten-mm",
+      "hook": "The 10mm socket conspiracy",
+      "script": "Let's talk about the greatest mystery in the trades. The 10mm socket. You buy a set, and within a week the 10 is gone. Not the 8, not the 12. Always the 10. It's the most-used size and it vanishes like it's got somewhere to be. I'm convinced there's a landfill somewhere made entirely of 10mm sockets. Where do they go? Tell me your theory. Follow Booked Job.",
+      "description": "Where do all the 10mm sockets GO? Drop your best theory. 👇 #tools #trades #contractorlife",
+      "video": "site/reels/ten-mm.mp4"
+    },
+    {
+      "id": "ad-summit",
+      "hook": "Roofing spite ad",
+      "description": "We made our least-favorite roofer a radio ad he'll hate. From the podcast — free/podcast. 🎧 @PlayMorePods #PodcastsOnAmazonMusic",
+      "video": "content/podcast/clips/ad-summit.mp4"
     },
     {
       "id": "youtube-expert",
@@ -344,13 +351,6 @@
       "script": "Customer wants it fast, cheap, and perfect. Here's the line that resets the whole conversation. You can have any two of those. Fast and cheap won't be perfect. Cheap and perfect won't be fast. Fast and perfect won't be cheap. That's not me being difficult. That's just physics. Pick your two and I'll deliver them. Follow Booked Job.",
       "description": "Fast, cheap, perfect — pick two. Which two do your customers pick? 👇 #pricing #contractor #trades",
       "video": "site/reels/pick-two.mp4"
-    },
-    {
-      "id": "ten-mm",
-      "hook": "The 10mm socket conspiracy",
-      "script": "Let's talk about the greatest mystery in the trades. The 10mm socket. You buy a set, and within a week the 10 is gone. Not the 8, not the 12. Always the 10. It's the most-used size and it vanishes like it's got somewhere to be. I'm convinced there's a landfill somewhere made entirely of 10mm sockets. Where do they go? Tell me your theory. Follow Booked Job.",
-      "description": "Where do all the 10mm sockets GO? Drop your best theory. 👇 #tools #trades #contractorlife",
-      "video": "site/reels/ten-mm.mp4"
     },
     {
       "id": "milwaukee-dewalt",

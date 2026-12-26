@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-25T16:45",
+  "generated": "2026-12-25T20:54",
   "min_views_for_rank": 20,
   "channels": {
     "FB Reels": {
       "posts": 25,
-      "views": 4878,
+      "views": 4844,
       "engagements": 3,
       "er": 0.06
     },
@@ -16,7 +16,7 @@
     },
     "TikTok": {
       "posts": 1,
-      "views": 18,
+      "views": 20,
       "engagements": 0,
       "er": 0.0
     }
@@ -97,6 +97,18 @@
     },
     {
       "channel": "FB Reels",
+      "id": "1378959387596579",
+      "caption": "78% of homeowners hire whoever responds first \u2014 not the cheapest, not the best. If it rings to voicemail, that job's gone. #speedtolead #con",
+      "views": 206,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagements": 0,
+      "er": 0.0,
+      "date": "2026-12-25"
+    },
+    {
+      "channel": "FB Reels",
       "id": "2348217742638792",
       "caption": "Angi sells your lead to a dozen guys, then you race to the bottom. The real cost per booked job? $542. #contractor #angi #trades\n\n\ud83d\udd27 Follow B",
       "views": 229,
@@ -106,33 +118,9 @@
       "engagements": 0,
       "er": 0.0,
       "date": "2026-12-24"
-    },
-    {
-      "channel": "FB Reels",
-      "id": "1023640686998789",
-      "caption": "Real contractor marketing, no fluff. \u2014 booked-job.com #contractor #trades\n\n\ud83d\udee0\ufe0f Follow for the math nobody in marketing shows you.",
-      "views": 210,
-      "reactions": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagements": 0,
-      "er": 0.0,
-      "date": "2026-12-23"
     }
   ],
   "bottom": [
-    {
-      "channel": "FB Reels",
-      "id": "1884141869195764",
-      "caption": "For most trades, no. Pay-to-play, free leads dry up, reviews get hidden if you don't advertise. Put that energy into Google.\n\n\ud83d\udc47 Yelp: worth ",
-      "views": 240,
-      "reactions": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagements": 0,
-      "er": 0.0,
-      "date": "2026-12-11"
-    },
     {
       "channel": "FB Reels",
       "id": "1041027419046985",
@@ -210,6 +198,18 @@
       "id": "2084008205638357",
       "caption": "Most contractors set up their Google Business Profile once and never touch it. Post weekly, answer every review, load photos, list every ser",
       "views": 214,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagements": 0,
+      "er": 0.0,
+      "date": "2026-12-18"
+    },
+    {
+      "channel": "FB Reels",
+      "id": "1583510426978114",
+      "caption": "You can't fix marketing you don't track. Put a different number or QR code on every truck, sign, and ad. Guessing is how you burn $10k a yea",
+      "views": 206,
       "reactions": 0,
       "comments": 0,
       "shares": 0,

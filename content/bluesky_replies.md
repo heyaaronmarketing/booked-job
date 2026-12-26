@@ -2,6 +2,36 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@bizfuel.bsky.social**: Still giving customers your personal cell number on every truck and yard sign?
+
+If you are a plumber or home-service pro, that feels simple… until it does not.
+
+Here is a quick gut-check to see if you
+  → https://bsky.app/profile/bizfuel.bsky.social/post/3n5i4wnv6do2g
+
+- **@nozme.ai**: 'Plumber near me.' Who shows up?
+
+We'd give your business a team of digital employees that work around the clock.
+
+They'd get your business found everywhere people look: Google, maps, reviews, and AI 
+  → https://bsky.app/profile/nozme.ai/post/3n5jndlrghk2i
+
+- **@handle.invalid**: If you own an HVAC, plumbing, or electrical company, when did you last check your Google Business Profile yourself?
+
+You know, a lot of times an owner tells me, “We already had somebody set that up.” 
+  → https://bsky.app/profile/handle.invalid/post/3mx7ssrdqs52g
+
+- **@sarkisz.bsky.social**: What have you built? Statistically speaking you're a wagecuck or at best an HVAC business owner like the people who stormed the capitol on January 6th
+  → https://bsky.app/profile/sarkisz.bsky.social/post/3mybbospbzs2x
+
+- **@rutherfordsource.bsky.social**: Retrofitting Older Commercial HVAC Systems: What's the ROI on Aging Equipment Upgrades?- https://rutherfordsource.com/retrofitting-older-commercial-hvac-systems-whats-the-roi-on-aging-equipment-upgrad
+  → https://bsky.app/profile/rutherfordsource.bsky.social/post/3n2t32mvobn2e
+
+- **@leadvalets.bsky.social**: An HVAC owner reviews a maintenance plan while a technician is between calls. The customer asks, “Does this cover both visits, or is that extra?”
+
+If the answer takes a minute to explain, the plan may
+  → https://bsky.app/profile/leadvalets.bsky.social/post/3n5dpavajmt2u
+
 - **@kazwan.bsky.social**: Electrical Contractor Content Marketing for AI Visibility: DFY Service Updated
 
 Northern Media Services announces an update to Eightavision, a "done-fo...
@@ -171,38 +201,3 @@ AI answers draw on your website, your Google listing and what other sites say ab
 
 - **@bivincoelectric.bsky.social**: ⚡🔧 What's the Difference Between a Commercial and Industrial Electrician? Explains key differences in job responsibilities, work environments, electrical systems, specialized skills. #CommercialElectr
   → https://bsky.app/profile/bivincoelectric.bsky.social/post/3n4z2my4ugc2f
-
-- **@natlantastar.bsky.social**: A Sandy Springs HVAC company builds its business one referral at a time
-
-Dana Marek sometimes hears a question from customers: Why haven’t we heard of your company before?...
-  → https://bsky.app/profile/natlantastar.bsky.social/post/3mxra5dbutq2a
-
-- **@whatagentscando.com**: Own a small business? Your old quotes might be money.
-
-An HVAC owner had Grok Bot send 100+ personal follow-ups from his phone, each using the customer's real appointment. He says one became a $2,000 
-  → https://bsky.app/profile/whatagentscando.com/post/3mz6wxrgndd2z
-
-- **@johnbreslin.eurosky.social**: Tesla revealed it will open a 2017 Service-Plus outlet in Dublin, with Supercharging in Cork, Galway << where?! :-) https://goo.gl/wIAVgV
-  → https://bsky.app/profile/johnbreslin.eurosky.social/post/3n57a5sdf6c2b
-
-- **@geckomodeai.bsky.social**: Our essay on how market makers like Jane Street actually earn, and what that means for whoever is on the other side:
-www.geckomode.ai/blog/jane-s...
-
-Full disclosure: Gecko, the trading journal, is ou
-  → https://bsky.app/profile/geckomodeai.bsky.social/post/3n57dayzmdx2w
-
-- **@premarcu.bsky.social**: Rebuilt a quote-drafting flow for a small trades business.
-
-V1 wrote clean professional quotes. The owner rewrote every one.
-
-So I fed it his own past emails and had it copy his phrasing, not mine.
-
-A
-  → https://bsky.app/profile/premarcu.bsky.social/post/3mzuhohmb6x26
-
-- **@kazwan.bsky.social**: Remote Latinos Launches Remote Latinos Pro at Build It To Sell It 2026
-
-A remote-staffing service for home-services, real-estate, healthcare, and agency owner...
-
-https://ohsem.me/2026/12/remote-latin
-  → https://bsky.app/profile/kazwan.bsky.social/post/3n56bq7l27w2w

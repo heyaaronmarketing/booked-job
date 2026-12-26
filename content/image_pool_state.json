@@ -1,26 +1,12 @@
 {
   "mastodon": {
     "posted": [
-      "card-cpbj",
-      "card-angi",
-      "card-reviews",
-      "card-rev-plumb",
-      "card-rev-roof",
-      "card-rev-elec",
-      "card-rev-paint",
-      "card-speed",
-      "card-ftc",
-      "card-stars",
-      "card-ai",
-      "card-anon98",
-      "card-missedcall",
-      "card-trade",
-      "carousel-leadsites"
+      "card-cpbj"
     ],
-    "last_iso": "2026-12-25T16:57:40",
+    "last_iso": "2026-12-25T20:56:53",
     "day": {
       "date": "2026-12-25",
-      "count": 2
+      "count": 3
     }
   },
   "ig": {
@@ -43,12 +29,13 @@
       "card-rev-elec",
       "card-rev-paint",
       "card-speed",
-      "card-ftc"
+      "card-ftc",
+      "card-stars"
     ],
-    "last_iso": "2026-12-25T11:51:40",
+    "last_iso": "2026-12-25T20:56:53",
     "day": {
       "date": "2026-12-25",
-      "count": 1
+      "count": 2
     }
   }
 }
