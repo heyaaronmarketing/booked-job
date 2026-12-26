@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T02:54:39Z",
+  "updated": "2026-12-26T09:44:42Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -78,7 +78,7 @@
     "tags": [
       {
         "tag": "#contractors",
-        "uses": 18,
+        "uses": 24,
         "link": "https://mastodon.social/tags/contractors"
       },
       {
@@ -87,14 +87,14 @@
         "link": "https://mastodon.social/tags/homeimprovement"
       },
       {
+        "tag": "#plumbing",
+        "uses": 7,
+        "link": "https://mastodon.social/tags/plumbing"
+      },
+      {
         "tag": "#hvacr",
         "uses": 6,
         "link": "https://mastodon.social/tags/hvacr"
-      },
-      {
-        "tag": "#plumbing",
-        "uses": 5,
-        "link": "https://mastodon.social/tags/plumbing"
       },
       {
         "tag": "#hvac",
@@ -139,11 +139,6 @@
     ],
     "accounts": [
       {
-        "handle": "@xbusiness@x-bridge.me.2vt.org",
-        "followers": 1455466,
-        "link": "https://x-bridge.me.2vt.org/@xbusiness"
-      },
-      {
         "handle": "@BusinessInsider@flipboard.com",
         "followers": 471447,
         "link": "https://flipboard.com/@BusinessInsider"
@@ -180,13 +175,18 @@
       },
       {
         "handle": "@business-bloomberg@flipboard.com",
-        "followers": 2359,
+        "followers": 2358,
         "link": "https://flipboard.com/@bloomberg/business-oojh6r0lz"
       },
       {
         "handle": "@cmstudio.idn@threads.net",
         "followers": 1430,
         "link": "https://threads.net/@cmstudio.idn/"
+      },
+      {
+        "handle": "@Noshir",
+        "followers": 735,
+        "link": "https://mastodon.social/@Noshir"
       }
     ]
   },
@@ -194,21 +194,21 @@
     {
       "handle": "@handymanken.bsky.social",
       "display": "Ken",
-      "followers": 10896,
+      "followers": 10897,
       "desc": "A handyman, problem solver, husband, father, grandfather, American, democrat, disappointed person",
       "link": "https://bsky.app/profile/handymanken.bsky.social"
     },
     {
       "handle": "@hungcontractor.bsky.social",
       "display": "Hung contractor",
-      "followers": 8708,
+      "followers": 8709,
       "desc": "…",
       "link": "https://bsky.app/profile/hungcontractor.bsky.social"
     },
     {
       "handle": "@hndymn.bsky.social",
       "display": "HandymanNick",
-      "followers": 4455,
+      "followers": 4457,
       "desc": "Married pig faggot growing its hole, spreading some love and ffinding its tribe| 18+ | FF | piss | cum | big toys | big ",
       "link": "https://bsky.app/profile/hndymn.bsky.social"
     },
