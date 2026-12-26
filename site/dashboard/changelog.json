@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "ts": "2026-12-26T10:28",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Posted engagement to Bluesky: tools borrowed"
+    },
+    {
       "ts": "2026-12-26T03:45",
       "kind": "site",
       "icon": "🌐",
@@ -1193,12 +1199,6 @@
       "kind": "site",
       "icon": "🌐",
       "text": "Syndicated to Blogger (backlink): AI Receptionist vs Missed-Call Text-Back: Do the Math"
-    },
-    {
-      "ts": "2026-11-12T12:22",
-      "kind": "reel",
-      "icon": "🎬",
-      "text": "Published Reel: AI receptionist fail"
     }
   ]
 }

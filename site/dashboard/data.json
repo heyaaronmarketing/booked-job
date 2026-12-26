@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T03:44",
+  "updated": "2026-12-26T10:15",
   "goals": {
     "label": "Month 2 \u2014 Convert the audience we built",
     "end": "2026-08-27",
@@ -172,8 +172,8 @@
     },
     "cloudflare": {
       "pageviews_daily": 592,
-      "pageviews_weekly": 6587,
-      "pageviews_monthly": 21468
+      "pageviews_weekly": 6944,
+      "pageviews_monthly": 21825
     },
     "total_clicks": 0,
     "total_impressions": 5,
@@ -446,7 +446,7 @@
       "unit": "posts",
       "grade": "B",
       "group": "social",
-      "views": 456,
+      "views": 459,
       "followers": 1
     },
     {
@@ -487,7 +487,7 @@
     {
       "name": "Bluesky",
       "status": "live",
-      "count": 27,
+      "count": 28,
       "unit": "posts",
       "followers": 424,
       "grade": "A",
@@ -599,7 +599,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 18
+        "count": 20
       },
       {
         "type": "Polls",
@@ -629,7 +629,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 18
+        "count": 20
       },
       {
         "type": "Long video",
@@ -716,7 +716,7 @@
       {
         "type": "Posts",
         "status": "live",
-        "count": 27
+        "count": 28
       },
       {
         "type": "Video",
@@ -822,16 +822,16 @@
     }
   ],
   "funnel": {
-    "reach": 33616,
+    "reach": 33621,
     "engagement": 3,
     "audience": 614,
-    "cr_clicks": 271
+    "cr_clicks": 272
   },
   "trends": {
     "audience": 4,
     "engagement": 0,
     "email": 0,
-    "reach": 15
+    "reach": 20
   },
   "mafia": {
     "metrics": [
@@ -842,12 +842,12 @@
       },
       {
         "label": "Total Clicks",
-        "value": 271,
+        "value": 272,
         "grade": "B"
       },
       {
         "label": "Total Posts",
-        "value": 1759,
+        "value": 1760,
         "grade": "A"
       },
       {
@@ -867,6 +867,6 @@
       }
     ],
     "overall": "B",
-    "summary": "Strong. 614 audience and 271 clicks to Consent Resolve \u2014 this is working. To hit an A: scale the winning channels, push reach (ads + video), and fix the funnel's weakest stage."
+    "summary": "Strong. 614 audience and 272 clicks to Consent Resolve \u2014 this is working. To hit an A: scale the winning channels, push reach (ads + video), and fix the funnel's weakest stage."
   }
 }

@@ -2,6 +2,17 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@dynasum.bsky.social**: What happens when AI agents move from answering questions to running business processes?
+Explore how Dynamics 365 and Microsoft Copilot are reshaping sales, finance, procurement and field service, wit
+  → https://bsky.app/profile/dynasum.bsky.social/post/3n56gsdqad22c
+
+- **@citizenptnewsnj.bsky.social**: The Elizabeth City Council is set to tackle a staggering $375.2 million budget and crucial city contracts at their upcoming meeting—what's on the line for residents? 
+
+Click to read more!
+
+#ElizabethU
+  → https://bsky.app/profile/citizenptnewsnj.bsky.social/post/3n5j3f4m5j72l
+
 - **@sakibquraisheseo.bsky.social**: Try asking ChatGPT 'who's the best electrician in Denver?' and see who it names.
 
 For more and more buyers, that answer is the shortlist. Checking a handful of real customer questions every month show
@@ -194,17 +205,3 @@ If anything, the writing is the labor rather than the $$$, which is an argument 
 
 #cleaning #cleaningcompany #electrician #handyman #themeforest #wordpress #business #plumber #corporate #maintenance
   → https://bsky.app/profile/stylelib.org/post/3n4ilybi35n25
-
-- **@stylelib.org**: Renovation – Repair Service, Home Maintenance Elementor WP Theme
-
- https://stylelib.org/?p=95931 
-
-#constructor #electrician #renovation #service #themeforest #wordpress #business #building #company #
-  → https://bsky.app/profile/stylelib.org/post/3n4isoucbod2m
-
-- **@stylelib.org**: The Qlean – Housekeeping  Cleaning Company WordPress Theme
-
- https://stylelib.org/?p=95925 
-
-#cleaning #electrician #handyman #plumbing #renovation #service #themeforest #themerex #wordpress #agency #
-  → https://bsky.app/profile/stylelib.org/post/3n4meonv2hf2w

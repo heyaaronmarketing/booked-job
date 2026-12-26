@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T09:44:42Z",
+  "updated": "2026-12-26T16:15:35Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -78,28 +78,28 @@
     "tags": [
       {
         "tag": "#contractors",
-        "uses": 24,
+        "uses": 29,
         "link": "https://mastodon.social/tags/contractors"
       },
       {
         "tag": "#homeimprovement",
-        "uses": 18,
+        "uses": 20,
         "link": "https://mastodon.social/tags/homeimprovement"
       },
       {
         "tag": "#plumbing",
-        "uses": 7,
+        "uses": 10,
         "link": "https://mastodon.social/tags/plumbing"
+      },
+      {
+        "tag": "#hvac",
+        "uses": 7,
+        "link": "https://mastodon.social/tags/hvac"
       },
       {
         "tag": "#hvacr",
         "uses": 6,
         "link": "https://mastodon.social/tags/hvacr"
-      },
-      {
-        "tag": "#hvac",
-        "uses": 4,
-        "link": "https://mastodon.social/tags/hvac"
       },
       {
         "tag": "#roofing",
@@ -127,20 +127,20 @@
         "link": "https://mastodon.social/tags/RoofingExperts"
       },
       {
+        "tag": "#HVACControls",
+        "uses": 1,
+        "link": "https://mastodon.social/tags/HVACControls"
+      },
+      {
         "tag": "#PlumbingCodes",
         "uses": 1,
         "link": "https://mastodon.social/tags/PlumbingCodes"
-      },
-      {
-        "tag": "#PlumbingPermits",
-        "uses": 1,
-        "link": "https://mastodon.social/tags/PlumbingPermits"
       }
     ],
     "accounts": [
       {
         "handle": "@BusinessInsider@flipboard.com",
-        "followers": 471447,
+        "followers": 471509,
         "link": "https://flipboard.com/@BusinessInsider"
       },
       {
@@ -150,12 +150,12 @@
       },
       {
         "handle": "@officialhomeofhorror@threads.net",
-        "followers": 34249,
+        "followers": 34250,
         "link": "https://threads.net/@officialhomeofhorror/"
       },
       {
         "handle": "@homeassistant@fosstodon.org",
-        "followers": 24098,
+        "followers": 24113,
         "link": "https://fosstodon.org/@homeassistant"
       },
       {
@@ -208,7 +208,7 @@
     {
       "handle": "@hndymn.bsky.social",
       "display": "HandymanNick",
-      "followers": 4457,
+      "followers": 4458,
       "desc": "Married pig faggot growing its hole, spreading some love and ffinding its tribe| 18+ | FF | piss | cum | big toys | big ",
       "link": "https://bsky.app/profile/hndymn.bsky.social"
     },
@@ -229,7 +229,7 @@
     {
       "handle": "@cocksroade.bsky.social",
       "display": "Handyman",
-      "followers": 1937,
+      "followers": 1939,
       "desc": "In Palm Springs  February -March ish Hit me up  if you need a handyman work in the future.    Also  started Loveseat . A",
       "link": "https://bsky.app/profile/cocksroade.bsky.social"
     },
