@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T14:27:25Z",
+  "updated": "2026-12-27T19:38:21Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -93,7 +93,7 @@
       },
       {
         "tag": "#hvac",
-        "uses": 9,
+        "uses": 12,
         "link": "https://mastodon.social/tags/hvac"
       },
       {
@@ -105,6 +105,11 @@
         "tag": "#contractor",
         "uses": 6,
         "link": "https://mastodon.social/tags/contractor"
+      },
+      {
+        "tag": "#HVACControls",
+        "uses": 4,
+        "link": "https://mastodon.social/tags/HVACControls"
       },
       {
         "tag": "#RoofingServices",
@@ -120,11 +125,6 @@
         "tag": "#smallbusinessowners",
         "uses": 3,
         "link": "https://mastodon.social/tags/smallbusinessowners"
-      },
-      {
-        "tag": "#HVACControls",
-        "uses": 2,
-        "link": "https://mastodon.social/tags/HVACControls"
       },
       {
         "tag": "#RoofingExperts",
@@ -185,7 +185,7 @@
       },
       {
         "handle": "@Noshir",
-        "followers": 735,
+        "followers": 734,
         "link": "https://mastodon.social/@Noshir"
       }
     ]
@@ -201,14 +201,14 @@
     {
       "handle": "@hungcontractor.bsky.social",
       "display": "Hung contractor",
-      "followers": 8709,
+      "followers": 8710,
       "desc": "…",
       "link": "https://bsky.app/profile/hungcontractor.bsky.social"
     },
     {
       "handle": "@hndymn.bsky.social",
       "display": "HandymanNick",
-      "followers": 4458,
+      "followers": 4457,
       "desc": "Married pig faggot growing its hole, spreading some love and ffinding its tribe| 18+ | FF | piss | cum | big toys | big ",
       "link": "https://bsky.app/profile/hndymn.bsky.social"
     },
@@ -222,7 +222,7 @@
     {
       "handle": "@john-is-naked.bsky.social",
       "display": "Handyman John",
-      "followers": 2277,
+      "followers": 2278,
       "desc": "I'm working on my bucket list project.   I'm trying to video myself Cumming in 100 different places.   I plan to post th",
       "link": "https://bsky.app/profile/john-is-naked.bsky.social"
     },

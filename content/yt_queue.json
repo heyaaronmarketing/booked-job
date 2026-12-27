@@ -70,21 +70,6 @@
       "video": "site/reels/bj-cpl.mp4"
     },
     {
-      "id": "bj-agency12k",
-      "hook": "$12k/mo and nothing to show",
-      "title": "$12k/mo and nothing to show #Shorts",
-      "description": "The same horror story: $12k a month to an agency, no leads, no reports, no access to their own accounts. If they won't show you the work, there is no work.\n\n👇 Most you've paid for nothing?\n\n#marketingscam #agency #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
-      "tags": [
-        "marketingscam",
-        "agency",
-        "contractorlife",
-        "smallbusiness",
-        "tradeslife",
-        "homeservices"
-      ],
-      "video": "site/reels/bj-agency12k.mp4"
-    },
-    {
       "id": "bj-rev-elec",
       "hook": "Electricians: 64 to rank",
       "title": "Electricians: 64 to rank #Shorts",
@@ -99,6 +84,21 @@
         "homeservices"
       ],
       "video": "site/reels/bj-rev-elec.mp4"
+    },
+    {
+      "id": "bj-agency12k",
+      "hook": "$12k/mo and nothing to show",
+      "title": "$12k/mo and nothing to show #Shorts",
+      "description": "The same horror story: $12k a month to an agency, no leads, no reports, no access to their own accounts. If they won't show you the work, there is no work.\n\n👇 Most you've paid for nothing?\n\n#marketingscam #agency #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
+      "tags": [
+        "marketingscam",
+        "agency",
+        "contractorlife",
+        "smallbusiness",
+        "tradeslife",
+        "homeservices"
+      ],
+      "video": "site/reels/bj-agency12k.mp4"
     },
     {
       "id": "pod-ep01-refunds",
@@ -272,19 +272,6 @@
       "video": "site/reels/bj-rev-paint.mp4"
     },
     {
-      "id": "pod-ep01-ftc",
-      "hook": "The $7.2M FTC fine on Angi's leads",
-      "title": "The $7.2M FTC fine on Angi's leads #Shorts",
-      "description": "The $7.2M FTC fine on Angi's leads\n\nFull episode + free playbook: https://booked-job.com #Shorts",
-      "tags": [
-        "contractor",
-        "homeservices",
-        "leadgeneration",
-        "marketing"
-      ],
-      "video": "site/reels/pod-ep01-ftc.mp4"
-    },
-    {
       "id": "pod-ep02-howmany",
       "hook": "519 reviews to rank #1 — you've got 12",
       "title": "519 reviews to rank #1 — you've got 12 #Shorts",
@@ -298,20 +285,17 @@
       "video": "site/reels/pod-ep02-howmany.mp4"
     },
     {
-      "id": "bj-angi",
-      "hook": "$79 for ONE Angi lead",
-      "title": "$79 for ONE Angi lead #Shorts",
-      "description": "Angi charges $79 for a single lead — then sells it to 5 other guys. You're not buying a lead, you're buying a bidding war against yourself.\n\n👇 What's the worst lead-site bill you've paid?\n\n#angi #leadgen #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
+      "id": "pod-ep01-ftc",
+      "hook": "The $7.2M FTC fine on Angi's leads",
+      "title": "The $7.2M FTC fine on Angi's leads #Shorts",
+      "description": "The $7.2M FTC fine on Angi's leads\n\nFull episode + free playbook: https://booked-job.com #Shorts",
       "tags": [
-        "angi",
-        "leadgen",
-        "contractorlife",
-        "smallbusiness",
-        "tradeslife",
-        "homeservices"
+        "contractor",
+        "homeservices",
+        "leadgeneration",
+        "marketing"
       ],
-      "video": "site/reels/bj-angi.mp4",
-      "thumbnail": "site/thumbs/bj-angi-thumb.png"
+      "video": "site/reels/pod-ep01-ftc.mp4"
     },
     {
       "id": "bj-yelp",
@@ -340,6 +324,22 @@
         "marketing"
       ],
       "video": "site/reels/pod-ep03-channels.mp4"
+    },
+    {
+      "id": "bj-angi",
+      "hook": "$79 for ONE Angi lead",
+      "title": "$79 for ONE Angi lead #Shorts",
+      "description": "Angi charges $79 for a single lead — then sells it to 5 other guys. You're not buying a lead, you're buying a bidding war against yourself.\n\n👇 What's the worst lead-site bill you've paid?\n\n#angi #leadgen #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
+      "tags": [
+        "angi",
+        "leadgen",
+        "contractorlife",
+        "smallbusiness",
+        "tradeslife",
+        "homeservices"
+      ],
+      "video": "site/reels/bj-angi.mp4",
+      "thumbnail": "site/thumbs/bj-angi-thumb.png"
     },
     {
       "id": "pod-ep03-lie",
@@ -373,22 +373,6 @@
         "angi alternatives",
         "contractor leads"
       ]
-    },
-    {
-      "id": "bj-anon98",
-      "hook": "98% of visitors vanish",
-      "title": "98% of visitors vanish #Shorts",
-      "description": "98% of the people who visit your site leave without a trace — no call, no form. You paid to get them there and they're gone. Capture them or keep renting.\n\n👇 Know how many visitors your site gets?\n\n#marketing #leadgen #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
-      "tags": [
-        "marketing",
-        "leadgen",
-        "contractorlife",
-        "smallbusiness",
-        "tradeslife",
-        "homeservices"
-      ],
-      "video": "site/reels/bj-anon98.mp4",
-      "thumbnail": "site/thumbs/bj-anon98-thumb.png"
     },
     {
       "id": "bj-gbp",
@@ -509,6 +493,22 @@
       "video": "site/reels/pod-ep02-fake.mp4"
     },
     {
+      "id": "bj-anon98",
+      "hook": "98% of visitors vanish",
+      "title": "98% of visitors vanish #Shorts",
+      "description": "98% of the people who visit your site leave without a trace — no call, no form. You paid to get them there and they're gone. Capture them or keep renting.\n\n👇 Know how many visitors your site gets?\n\n#marketing #leadgen #contractorlife #smallbusiness #tradeslife #homeservices\nbooked-job.com #Shorts",
+      "tags": [
+        "marketing",
+        "leadgen",
+        "contractorlife",
+        "smallbusiness",
+        "tradeslife",
+        "homeservices"
+      ],
+      "video": "site/reels/bj-anon98.mp4",
+      "thumbnail": "site/thumbs/bj-anon98-thumb.png"
+    },
+    {
       "id": "bj-freecheck",
       "hook": "The 'free' system check",
       "title": "The 'free' system check #Shorts",
@@ -540,19 +540,6 @@
       "thumbnail": "site/thumbs/bj-missedcall-thumb.png"
     },
     {
-      "id": "pod-ep01-shared",
-      "hook": "One Angi lead — sold to 5 other guys",
-      "title": "One Angi lead — sold to 5 other guys #Shorts",
-      "description": "One Angi lead — sold to 5 other guys\n\nFull episode + free playbook: https://booked-job.com #Shorts",
-      "tags": [
-        "contractor",
-        "homeservices",
-        "leadgeneration",
-        "marketing"
-      ],
-      "video": "site/reels/pod-ep01-shared.mp4"
-    },
-    {
       "id": "pod-ep02-system",
       "hook": "The 90-day review system",
       "title": "The 90-day review system #Shorts",
@@ -564,6 +551,19 @@
         "marketing"
       ],
       "video": "site/reels/pod-ep02-system.mp4"
+    },
+    {
+      "id": "pod-ep01-shared",
+      "hook": "One Angi lead — sold to 5 other guys",
+      "title": "One Angi lead — sold to 5 other guys #Shorts",
+      "description": "One Angi lead — sold to 5 other guys\n\nFull episode + free playbook: https://booked-job.com #Shorts",
+      "tags": [
+        "contractor",
+        "homeservices",
+        "leadgeneration",
+        "marketing"
+      ],
+      "video": "site/reels/pod-ep01-shared.mp4"
     },
     {
       "id": "low-bid",
@@ -689,12 +689,6 @@
       "video": "site/reels/bj-cheapbid.mp4"
     },
     {
-      "id": "lesson-cpl-vs-cpbj",
-      "hook": "A cheap lead can be your most expensive one",
-      "script": "Cost per lead is the bait. Cost per booked job is the meal. A cheap lead that never books is the most expensive lead there is. Stop judging a source by the sticker price. Judge it by what a booked job actually costs you. Follow Booked Job.",
-      "title": "Why Cheap Leads Are a Trap (CPL vs CPBJ) #shorts #contractor"
-    },
-    {
       "id": "bj-stormchaser",
       "hook": "The storm-chaser scam",
       "title": "The storm-chaser scam #Shorts",
@@ -788,6 +782,12 @@
       "video": "site/reels/pod-ep02-peak.mp4"
     },
     {
+      "id": "lesson-cpl-vs-cpbj",
+      "hook": "A cheap lead can be your most expensive one",
+      "script": "Cost per lead is the bait. Cost per booked job is the meal. A cheap lead that never books is the most expensive lead there is. Stop judging a source by the sticker price. Judge it by what a booked job actually costs you. Follow Booked Job.",
+      "title": "Why Cheap Leads Are a Trap (CPL vs CPBJ) #shorts #contractor"
+    },
+    {
       "id": "lesson-map-pack",
       "hook": "Free real estate at the top of Google",
       "script": "The map pack is the top of local search. Three spots, totally free. Your Google Business Profile is what gets you in. Claim it, pick the right category, and add real photos of real work. Most contractors leave it half empty and wonder why they don't show up. Follow Booked Job.",
@@ -807,12 +807,6 @@
       "video": "site/reels/pod-ep03-verdict.mp4"
     },
     {
-      "id": "markup-vs-margin",
-      "hook": "A 50% markup is only a 33% margin",
-      "script": "Most contractors don't lose money on the work. They lose it on the estimate. Here's the trap. A fifty percent markup is only a thirty three percent margin. Price off margin, not markup, or you'll work all year and wonder where it went. Follow Booked Job.",
-      "title": "Markup vs Margin: The Money Math #shorts #contractor"
-    },
-    {
       "id": "pod-ep03-track",
       "hook": "The 1 number that cuts half your ad spend",
       "title": "The 1 number that cuts half your ad spend #Shorts",
@@ -824,6 +818,12 @@
         "marketing"
       ],
       "video": "site/reels/pod-ep03-track.mp4"
+    },
+    {
+      "id": "markup-vs-margin",
+      "hook": "A 50% markup is only a 33% margin",
+      "script": "Most contractors don't lose money on the work. They lose it on the estimate. Here's the trap. A fifty percent markup is only a thirty three percent margin. Price off margin, not markup, or you'll work all year and wonder where it went. Follow Booked Job.",
+      "title": "Markup vs Margin: The Money Math #shorts #contractor"
     },
     {
       "id": "lesson-website-job",
@@ -846,16 +846,16 @@
       "video": "site/reels/bj-favor.mp4"
     },
     {
-      "id": "lesson-ai-search",
-      "hook": "A third of people now ask AI who to hire",
-      "script": "Getting found used to mean Google. Now about a third of people ask an A I tool who to hire. Good news. The same foundation wins both. A strong profile, real reviews, and a clear website that actually answers questions. Build it once, get found everywhere. Follow Booked Job.",
-      "title": "Get Found by Google AND AI #shorts #contractor"
-    },
-    {
       "id": "lesson-scorecard",
       "hook": "The five numbers that run your shop",
       "script": "Track five numbers every month. Cost per lead, cost per booked job, close rate, review count, and response time. Color each one green, yellow, or red. Knowing your numbers is the one thing that makes you impossible to fleece. Run it like an owner. Follow Booked Job.",
       "title": "Your Marketing Scorecard: 5 Numbers #shorts #smallbiz"
+    },
+    {
+      "id": "lesson-ai-search",
+      "hook": "A third of people now ask AI who to hire",
+      "script": "Getting found used to mean Google. Now about a third of people ask an A I tool who to hire. Good news. The same foundation wins both. A strong profile, real reviews, and a clear website that actually answers questions. Build it once, get found everywhere. Follow Booked Job.",
+      "title": "Get Found by Google AND AI #shorts #contractor"
     },
     {
       "id": "lesson-five-doors",

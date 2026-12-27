@@ -114,12 +114,13 @@
       "bj-anon98",
       "bj-missedcall",
       "bj-stormchaser",
-      "bj-freecheck"
+      "bj-freecheck",
+      "bj-fakemaps"
     ],
-    "last_iso": "2026-12-27T08:38:54",
+    "last_iso": "2026-12-27T13:49:42",
     "day": {
       "date": "2026-12-27",
-      "count": 1
+      "count": 2
     }
   },
   "linkedin": {
@@ -167,23 +168,25 @@
       "bj-yelp",
       "bj-anon98",
       "bj-missedcall",
-      "bj-stormchaser"
+      "bj-stormchaser",
+      "bj-freecheck"
     ],
-    "last_iso": "2026-12-27T08:38:54",
+    "last_iso": "2026-12-27T13:49:42",
     "day": {
       "date": "2026-12-27",
-      "count": 1
+      "count": 2
     }
   },
   "facebook": {
     "posted": [
       "pod-ep03-verdict",
-      "pod-ep03-track"
+      "pod-ep03-track",
+      "pod-ep03-exclusive"
     ],
-    "last_iso": "2026-12-27T08:38:54",
+    "last_iso": "2026-12-27T13:49:42",
     "day": {
       "date": "2026-12-27",
-      "count": 1
+      "count": 2
     }
   },
   "pinterest": {
@@ -255,12 +258,13 @@
       "clip1-turd",
       "clip2-game",
       "clip3-onestar",
-      "is-angi-worth-it"
+      "is-angi-worth-it",
+      "money-leaks-torque"
     ],
-    "last_iso": "2026-12-27T08:38:54",
+    "last_iso": "2026-12-27T13:49:42",
     "day": {
       "date": "2026-12-27",
-      "count": 1
+      "count": 2
     }
   },
   "telegram": {
@@ -341,12 +345,13 @@
       "money-leaks-torque",
       "money-leaks",
       "explainer-lesson-01",
-      "rip-angi-rip"
+      "rip-angi-rip",
+      "rip-reviews-rip"
     ],
-    "last_iso": "2026-12-27T08:38:54",
+    "last_iso": "2026-12-27T13:49:42",
     "day": {
       "date": "2026-12-27",
-      "count": 1
+      "count": 2
     }
   }
 }

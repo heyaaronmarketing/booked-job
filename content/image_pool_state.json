@@ -5,12 +5,13 @@
       "card-angi",
       "card-reviews",
       "card-rev-plumb",
-      "card-rev-roof"
+      "card-rev-roof",
+      "card-rev-elec"
     ],
-    "last_iso": "2026-12-27T08:40:06",
+    "last_iso": "2026-12-27T13:50:18",
     "day": {
       "date": "2026-12-27",
-      "count": 1
+      "count": 2
     }
   },
   "ig": {

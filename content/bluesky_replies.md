@@ -2,6 +2,18 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@hopeandhire.bsky.social**: At 24, Hunter Harris owns Rebmulp Mobile Detailing in the Phoenix area. After New Freedom, a Phoenix reentry program, he worked as a painter, then started his detailing business when layoffs hit his p
+  → https://bsky.app/profile/hopeandhire.bsky.social/post/3n5libzi7y52k
+
+- **@prapproach.bsky.social**: Lost two shingles on Christmas Day. 
+
+Brand new shingles on a brand new roof. 
+
+A great small business just came out to fix it for us. 
+
+The nails used in our cap line are too short and the tar didn’t
+  → https://bsky.app/profile/prapproach.bsky.social/post/3n5nxqyitas2s
+
 - **@handle.invalid**: Contractor states: "I don't own my website." Ask your marketing company one thing today: If I leave, what do I keep? Get the answer in writing. What's yours? Tell me in the comments.
 
 Chris Heidlebaug
@@ -201,9 +213,3 @@ Website: https://lanehouse
 
 https://roofingleadscompany.com/guides/get-more-roofing-calls-from-google-maps?utm_source=bluesky&ut
   → https://bsky.app/profile/roofingleadshq.bsky.social/post/3n5gzrkzbsn2a
-
-- **@websitebuilders.bsky.social**: Your landscaping/roofing/HVAC business deserves a website that actually converts. We build it, optimize it for local SEO, add an AI chatbot to answer questions 24/7, and automate your lead follow-up. 
-  → https://bsky.app/profile/websitebuilders.bsky.social/post/3n5hc46y4l72o
-
-- **@allvirginianews.bsky.social**: Read more: https://allvirginia.news/news/henrico-county-school-board-meeting-explores-competitive-pay-for-skilled-trades?utm_source=bluesky&utm_medium=social&utm_campaign=post_comment&utm_content=arti
-  → https://bsky.app/profile/allvirginianews.bsky.social/post/3n5fp43wgs72n

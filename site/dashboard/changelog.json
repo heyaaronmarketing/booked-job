@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "ts": "2026-12-27T13:50",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Posted engagement to Bluesky: labor ghost"
+    },
+    {
       "ts": "2026-12-27T08:40",
       "kind": "site",
       "icon": "🌐",
@@ -1193,12 +1199,6 @@
       "kind": "site",
       "icon": "🌐",
       "text": "Posted engagement to Bluesky: homeowner neighbor"
-    },
-    {
-      "ts": "2026-11-12T12:24",
-      "kind": "reel",
-      "icon": "🎬",
-      "text": "Published YouTube Short: First 50 reviews, no begging"
     }
   ]
 }
