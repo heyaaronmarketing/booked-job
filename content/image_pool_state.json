@@ -3,12 +3,13 @@
     "posted": [
       "card-cpbj",
       "card-angi",
-      "card-reviews"
+      "card-reviews",
+      "card-rev-plumb"
     ],
-    "last_iso": "2026-12-26T14:58:30",
+    "last_iso": "2026-12-26T18:48:35",
     "day": {
       "date": "2026-12-26",
-      "count": 2
+      "count": 3
     }
   },
   "ig": {
@@ -33,12 +34,13 @@
       "card-speed",
       "card-ftc",
       "card-stars",
-      "card-ai"
+      "card-ai",
+      "card-anon98"
     ],
-    "last_iso": "2026-12-26T10:28:48",
+    "last_iso": "2026-12-26T18:48:35",
     "day": {
       "date": "2026-12-26",
-      "count": 1
+      "count": 2
     }
   }
 }

@@ -2,6 +2,77 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@roofingsuccess.bsky.social**: Is a roof repair business worth it?
+
+Jon Broce of MHI Roofing makes $1,000 a day on an eight-man replacement crew and $3,000 a day on a two-man repair crew. When five other roofers refuse the repair
+  → https://bsky.app/profile/roofingsuccess.bsky.social/post/3n5izhp3wc42d
+
+- **@stylelib.org**: Shelder – Roofing Services WordPress Theme + RTL
+
+ https://stylelib.org/?p=219301 
+
+#painting #remodeling #renovation #roofing #smartdatasoft #themeforest #wordpress #business #corporate #maintenance 
+  → https://bsky.app/profile/stylelib.org/post/3n5j6oxkt2i2e
+
+- **@roofingleadshq.bsky.social**: Multiple Google Business Profiles for one roofing shop? We say one profile, many city pages. How many cities do you cover?
+
+https://roofingleadscompany.com/audit?utm_source=bluesky&utm_medium=social&u
+  → https://bsky.app/profile/roofingleadshq.bsky.social/post/3n5m2opmovq2p
+
+- **@stylelib.org**: Plumbing Spl HTML Template
+
+ https://stylelib.org/?p=325385 
+
+#constructor #handyman #painter #plumbing #remodeling #renovation #roofing #sitetemplates #template #themeforest #business #plumber #corpo
+  → https://bsky.app/profile/stylelib.org/post/3n5m4kzqugt26
+
+- **@websitebuilders.bsky.social**: Your landscaping/roofing/plumbing business deserves a website that actually converts. We handle the whole thing: SEO, AI chatbot answering calls 24/7, booking automations. Result? More qualified leads
+  → https://bsky.app/profile/websitebuilders.bsky.social/post/3n5md22cp2p22
+
+- **@stylelib.org**: The Qlean – Housekeeping  Cleaning Company WordPress Theme
+
+ https://stylelib.org/?p=95925 
+
+#cleaning #electrician #handyman #plumbing #renovation #service #themeforest #themerex #wordpress #agency #
+  → https://bsky.app/profile/stylelib.org/post/3n4meonv2hf2w
+
+- **@rootkeep.family**: Who owns what in your family business? In RootKeep’s Companies module, keep shareholders, roles, assets and open questions together.
+
+The Murphys are fictional. AI illustration and real demo screens.
+
+  → https://bsky.app/profile/rootkeep.family/post/3n4mrsqiv22l5
+
+- **@flagstaffspotlight.bsky.social**: What does one business per category mean on our Flagstaff card? Only 1 plumber, 1 cleaner, 1 electrician. No competitor next to your ad.
+  → https://bsky.app/profile/flagstaffspotlight.bsky.social/post/3n4o5katqgz2l
+
+- **@localify.uk**: If someone asked ChatGPT for a good roofer, electrician or solicitor near you, would it name your business?
+
+AI answers draw on your website, your Google listing and what other sites say about you. Wh
+  → https://bsky.app/profile/localify.uk/post/3n4pi5wlb5c2h
+
+- **@managednerds.tech**: Same "electrician near me" search in Martinez and North Augusta: two different lists. Distance you can't change. Your Business Profile, service areas and matching listings you can: https://www.managed
+  → https://bsky.app/profile/managednerds.tech/post/3n4qiuslvr52i
+
+- **@bivincoelectric.bsky.social**: ⚡🔧 What's the Difference Between a Commercial and Industrial Electrician? Explains key differences in job responsibilities, work environments, electrical systems, specialized skills. #CommercialElectr
+  → https://bsky.app/profile/bivincoelectric.bsky.social/post/3n4z2my4ugc2f
+
+- **@stylelib.org**: Cleaning – Purify Service WordPress Theme
+
+ https://stylelib.org/?p=133827 
+
+#cleaning #electrician #handyman #painter #themeforest #wordpress #business #plumber #building #corporate #maintenance #con
+  → https://bsky.app/profile/stylelib.org/post/3n5lf43c3su26
+
+- **@steadyporch.bsky.social**: 687 five-star reviews and no website on Google. Here's a sample mobile preview we built for American Eagle Electric (sample only, not their official site) — reviews, services & tap-to-call up front. W
+  → https://bsky.app/profile/steadyporch.bsky.social/post/3n5lfutde6c2e
+
+- **@stylelib.org**: Homlane – Multipurpose Servicing And Repairing WordPress Theme
+
+ https://stylelib.org/?p=431774 
+
+#cleaning #electrician #handyman #painter #plumbing #remodeling #roofing #themeforest #wordpress #busi
+  → https://bsky.app/profile/stylelib.org/post/3n5m7wcyi7a26
+
 - **@alamancepulse.bsky.social**: Up to 250 HVAC/plumbing trades jobs are planned just over the Alamance line: employee-owned SPC Mechanical is taking over the former Prepac plant in Whitsett (Guilford Co.), adding to its Elon shop. D
   → https://bsky.app/profile/alamancepulse.bsky.social/post/3n5lqhuc3gn2k
 
@@ -133,75 +204,3 @@ blog.barlodi
 
 clientswing.com
   → https://bsky.app/profile/clientswing.bsky.social/post/3n4l5voze3a2f
-
-- **@we-run-ads.bsky.social**: Roofing owners: who actually wins the job?
-
-Not the best-reviewed roofer. Not the cheapest. Over 40% of roofing leads go to the FIRST contractor who responds.
-
-Fix: an instant reply the second a homeo
-  → https://bsky.app/profile/we-run-ads.bsky.social/post/3n4py34wtck2h
-
-- **@rexautomaton.bsky.social**: Why hasn't this roofer grown in ten years? Every estimate goes through the owner. An auto text says "we got your request." Ours keeps talking until the estimate is booked. For an HVAC contractor: afte
-  → https://bsky.app/profile/rexautomaton.bsky.social/post/3n4sccogxca2s
-
-- **@novixforge.com**: 2:04 AM. A pipe bursts. The plumber is asleep. His system is not.
-
-Follow the gold line from her first message to "Booked. Fixed. Done."
-
-Which business should it run through next? (Example workflow, 
-  → https://bsky.app/profile/novixforge.com/post/3n54gsjv5t22q
-
-- **@handle.invalid**: Contractor states: "I don't own my website." Ask your marketing company one thing today: If I leave, what do I keep? Get the answer in writing. What's yours? Tell me in the comments.
-
-Chris Heidlebaug
-  → https://bsky.app/profile/handle.invalid/post/3n5eavqtmt42e
-
-- **@aitocha.bsky.social**: Test drive before you buy. Call (415) 548-9989, it answers as Keystone Plumbing, a sample business. Ask what your customers ask you. Then send the number to the plumber who never trusts a…
-https://cx.
-  → https://bsky.app/profile/aitocha.bsky.social/post/3n5gdwqsjhj2j
-
-- **@petipois.bsky.social**: No website? No problem. A professional business page for your trade, with a quote form, for £75 a year. lclpage.com #smallbusiness #localbusiness #trades
-  → https://bsky.app/profile/petipois.bsky.social/post/3n5e73ylwj523
-
-- **@thebossross.bsky.social**: The plumber at the door. I open wearing a mask & tell him he doesn't need to worry, I'm not ill.
-Immediately his reply: "So why are you wearing it?"
-
-I want to say: This is none of your business.
-Inst
-  → https://bsky.app/profile/thebossross.bsky.social/post/3n4tvyyju7s2a
-
-- **@robbertveer.bsky.social**: For a first email to a plumber, think about the customer with a leak after hours. Can they tell whether the company covers their street? That question makes the email specific to the business.
-  → https://bsky.app/profile/robbertveer.bsky.social/post/3n4xjj7vaub2x
-
-- **@bmr-bc.bsky.social**: When somebody asks their phone for a plumber in your town, who comes up?
-
-Google's top 3 is half of it now. The AI answer on top picks its own list.
-
-I take one business per trade per town. Reply with
-  → https://bsky.app/profile/bmr-bc.bsky.social/post/3n4yctqdvmb2v
-
-- **@shinetimemaids.bsky.social**: Standard Cleaning or Deep Cleaning? Know the Difference! ✨
-Not sure which cleaning service your home needs? Learn when deep cleaning can help tackle neglected areas, built-up dirt, and hard-to-reach s
-  → https://bsky.app/profile/shinetimemaids.bsky.social/post/3n5dc742jos2l
-
-- **@cdillinger.bsky.social**: If your plumber makes a flyer for his business using AI, do you automatically assume he's fixing your pipe with a robot?
-  → https://bsky.app/profile/cdillinger.bsky.social/post/3n56fxklsec2a
-
-- **@stylelib.org**: Renovation – Construction Company WordPress Theme
-
- https://themes.stylelib.org/?p=7465 
-
-#architect #architecture #builder #building #business #construction #contractor #corporate #electrician #handy
-  → https://bsky.app/profile/stylelib.org/post/3n5d5dz2jj62z
-
-- **@kazwan.bsky.social**: Meet Evie Hughes, the Columbus Plumber Breaking Barriers and Making a Difference One Home at a Time
-
-Shorty’s Plumbing founder Evi...
-
-https://ohsem.me/2026/12/meet-evie-hughes-the-columbus-plumber-br
-  → https://bsky.app/profile/kazwan.bsky.social/post/3n5dimkbm6q2z
-
-- **@cyranothe2nd.bsky.social**: What business trades goods for writing? 
-
-If anything, the writing is the labor rather than the $$$, which is an argument for having in-house writers paid a good wage, rather than off-loading it to a 
-  → https://bsky.app/profile/cyranothe2nd.bsky.social/post/3n5cj4zc33k2d

@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-26T14:47",
+  "generated": "2026-12-26T18:35",
   "min_views_for_rank": 20,
   "channels": {
     "FB Reels": {
       "posts": 25,
-      "views": 4768,
+      "views": 4769,
       "engagements": 3,
       "er": 0.06
     },
@@ -16,7 +16,7 @@
     },
     "TikTok": {
       "posts": 1,
-      "views": 20,
+      "views": 23,
       "engagements": 0,
       "er": 0.0
     }
@@ -97,6 +97,18 @@
     },
     {
       "channel": "FB Reels",
+      "id": "2187095702199139",
+      "caption": "Shared-lead sites rent you an audience. The second you stop paying, the leads vanish. Build channels you own instead.\n\nhttps://booked-job.co",
+      "views": 20,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagements": 0,
+      "er": 0.0,
+      "date": "2026-12-26"
+    },
+    {
+      "channel": "FB Reels",
       "id": "1378959387596579",
       "caption": "78% of homeowners hire whoever responds first \u2014 not the cheapest, not the best. If it rings to voicemail, that job's gone. #speedtolead #con",
       "views": 207,
@@ -106,18 +118,6 @@
       "engagements": 0,
       "er": 0.0,
       "date": "2026-12-25"
-    },
-    {
-      "channel": "FB Reels",
-      "id": "2348217742638792",
-      "caption": "Angi sells your lead to a dozen guys, then you race to the bottom. The real cost per booked job? $542. #contractor #angi #trades\n\n\ud83d\udd27 Follow B",
-      "views": 229,
-      "reactions": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagements": 0,
-      "er": 0.0,
-      "date": "2026-12-24"
     }
   ],
   "bottom": [
