@@ -2,6 +2,18 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@handle.invalid**: Contractor states: "I don't own my website." Ask your marketing company one thing today: If I leave, what do I keep? Get the answer in writing. What's yours? Tell me in the comments.
+
+Chris Heidlebaug
+  → https://bsky.app/profile/handle.invalid/post/3n5eavqtmt42e
+
+- **@stylelib.org**: Rafter – Roofing Services WordPress Theme
+
+ https://stylelib.org/?p=901158 
+
+#remodeling #renovation #roofing #themeforest #wordpress #business #corporate #maintenance #construction
+  → https://bsky.app/profile/stylelib.org/post/3n5ni5s3wxe2s
+
 - **@roofingsuccess.bsky.social**: Is a roof repair business worth it?
 
 Jon Broce of MHI Roofing makes $1,000 a day on an eight-man replacement crew and $3,000 a day on a two-man repair crew. When five other roofers refuse the repair
@@ -195,12 +207,3 @@ https://roofingleadscompany.com/guides/get-more-roofing-calls-from-google-maps?u
 
 - **@allvirginianews.bsky.social**: Read more: https://allvirginia.news/news/henrico-county-school-board-meeting-explores-competitive-pay-for-skilled-trades?utm_source=bluesky&utm_medium=social&utm_campaign=post_comment&utm_content=arti
   → https://bsky.app/profile/allvirginianews.bsky.social/post/3n5fp43wgs72n
-
-- **@barlodigital.bsky.social**: Would you pay twice as much for a lead? At $600 per source, 20 leads with 3 bookings cost $200 per booking. Ten with 4 cost $150. Then check jobs won. An example for our contractor guide.
-blog.barlodi
-  → https://bsky.app/profile/barlodigital.bsky.social/post/3n4kixcs3zc2g
-
-- **@clientswing.bsky.social**: Everyone says "exclusive." Why is ClientSwing different? We don't sell leads, so we gain nothing by handing your homeowner to someone else. Ads for 1 contractor per trade, per area.
-
-clientswing.com
-  → https://bsky.app/profile/clientswing.bsky.social/post/3n4l5voze3a2f

@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "ts": "2026-12-27T08:40",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Posted engagement to Bluesky: labor show up"
+    },
+    {
       "ts": "2026-12-27T01:03",
       "kind": "site",
       "icon": "🌐",
@@ -1193,12 +1199,6 @@
       "kind": "reel",
       "icon": "🎬",
       "text": "Published YouTube Short: First 50 reviews, no begging"
-    },
-    {
-      "ts": "2026-11-12T12:23",
-      "kind": "site",
-      "icon": "🌐",
-      "text": "Posted to Mastodon: AI Receptionist vs Missed-Call Text-Back: Do the Math"
     }
   ]
 }
