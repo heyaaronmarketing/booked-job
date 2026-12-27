@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-27T13:38",
+  "generated": "2026-12-27T17:43",
   "min_views_for_rank": 20,
   "channels": {
     "FB Reels": {
       "posts": 25,
-      "views": 8285,
+      "views": 7763,
       "engagements": 7,
-      "er": 0.08
+      "er": 0.09
     },
     "YT Shorts": {
       "posts": 25,
@@ -99,19 +99,19 @@
       "channel": "FB Reels",
       "id": "1169173115850987",
       "caption": "The 2 numbers every contractor tracks \u2014 the full breakdown's on the pod. Free playbook: https://booked-job.com \ud83d\udc47\n\n\ud83d\udee0\ufe0f Follow for the math nob",
-      "views": 3807,
+      "views": 3818,
       "reactions": 4,
       "comments": 0,
       "shares": 0,
       "engagements": 4,
-      "er": 0.11,
+      "er": 0.1,
       "date": "2026-12-27"
     },
     {
       "channel": "FB Reels",
-      "id": "2685923051847032",
-      "caption": "The 1 number that cuts half your ad spend \u2014 the full breakdown's on the pod. Free playbook: https://booked-job.com \ud83d\udc47\n\n\u2795 Follow Booked Job fo",
-      "views": 156,
+      "id": "1170448788938369",
+      "caption": "Why an 'expensive' exclusive lead wins \u2014 the full breakdown's on the pod. Free playbook: https://booked-job.com \ud83d\udc47\n\n\ud83d\udd27 Follow Booked Job. Get ",
+      "views": 213,
       "reactions": 0,
       "comments": 0,
       "shares": 0,
@@ -121,18 +121,6 @@
     }
   ],
   "bottom": [
-    {
-      "channel": "FB Reels",
-      "id": "1192088193273540",
-      "caption": "That free HVAC check isn't free \u2014 it's a sales funnel. The tech is paid to find $4,000 of problems on a system that's fine. Honest work cost",
-      "views": 749,
-      "reactions": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagements": 0,
-      "er": 0.0,
-      "date": "2026-12-16"
-    },
     {
       "channel": "FB Reels",
       "id": "1712785090475572",
@@ -210,6 +198,18 @@
       "id": "2092022071483587",
       "caption": "We made our least-favorite roofer a radio ad he'll hate. From the podcast \u2014 free at booked-job.com/podcast. \ud83c\udfa7 @PlayMorePods #PodcastsOnAmazo",
       "views": 277,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagements": 0,
+      "er": 0.0,
+      "date": "2026-12-20"
+    },
+    {
+      "channel": "FB Reels",
+      "id": "2415760022545315",
+      "caption": "The dumbest, funniest game on the trades internet \u2014 round 2. Full episodes free at booked-job.com/podcast. \ud83c\udfa7 @PlayMorePods #PodcastsOnAmazon",
+      "views": 202,
       "reactions": 0,
       "comments": 0,
       "shares": 0,

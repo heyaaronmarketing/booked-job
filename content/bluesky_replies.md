@@ -2,6 +2,12 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@petipois.bsky.social**: Got no website? Your own LclPage business page is a professional online presence for £75 for 12 months. lclpage.com #smallbusiness #localbusiness #trades
+  → https://bsky.app/profile/petipois.bsky.social/post/3n5oczoeqcs2v
+
+- **@fife4europe.mastodon.scot.ap.brid.gy**: Cutting off skilled EU trades turned a tough skills shortage into a crisis. You can't build homes with Brexit slogans—and AI can't lay bricks or retrofit houses. What did "taking back control" actuall
+  → https://bsky.app/profile/fife4europe.mastodon.scot.ap.brid.gy/post/3n5oe43i4rdd2
+
 - **@hopeandhire.bsky.social**: At 24, Hunter Harris owns Rebmulp Mobile Detailing in the Phoenix area. After New Freedom, a Phoenix reentry program, he worked as a painter, then started his detailing business when layoffs hit his p
   → https://bsky.app/profile/hopeandhire.bsky.social/post/3n5libzi7y52k
 
@@ -197,19 +203,3 @@ He was like “I just did everything with angles and slope” and I was like “
 
 https://roofingleadscompany.com/guides/get-more-roofing-calls-from-google
   → https://bsky.app/profile/roofingleadshq.bsky.social/post/3n57ier2gi72x
-
-- **@lanehouseroofing.bsky.social**: Lane House Roofing & Exteriors
-
-3814 Lemay Ferry Rd St. Louis, MO 63125
-
-Phone: (314) 845-2166
-
-Google Business Profile: https://www.google.com/maps?cid=4493239553136043337
-
-Website: https://lanehouse
-  → https://bsky.app/profile/lanehouseroofing.bsky.social/post/3n5eaz5k4cx2i
-
-- **@roofingleadshq.bsky.social**: Google business profile categories: is yours roofing contractor or something broader? Narrow wins.
-
-https://roofingleadscompany.com/guides/get-more-roofing-calls-from-google-maps?utm_source=bluesky&ut
-  → https://bsky.app/profile/roofingleadshq.bsky.social/post/3n5gzrkzbsn2a
