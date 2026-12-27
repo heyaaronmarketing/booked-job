@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T00:35:19Z",
+  "updated": "2026-12-27T07:02:10Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -88,7 +88,7 @@
       },
       {
         "tag": "#plumbing",
-        "uses": 11,
+        "uses": 13,
         "link": "https://mastodon.social/tags/plumbing"
       },
       {
@@ -236,16 +236,9 @@
     {
       "handle": "@hvac66.bsky.social",
       "display": "William🇨🇦",
-      "followers": 1631,
+      "followers": 1632,
       "desc": "🇨🇦 🍁Windsor Ontario. Worn out service tech. Proud grandpa and lucky husband. Liberal. Manager. Teacher. Vaxed to the max",
       "link": "https://bsky.app/profile/hvac66.bsky.social"
-    },
-    {
-      "handle": "@thatroofingguy.bsky.social",
-      "display": "That Roofing Guy",
-      "followers": 1416,
-      "desc": "Blue voter Will definitely put a taliMAGAban cult member in their place. Seahawks, Mariners, Kraken, Storm, Sounders #br",
-      "link": "https://bsky.app/profile/thatroofingguy.bsky.social"
     },
     {
       "handle": "@girdley.bsky.social",
@@ -288,6 +281,13 @@
       "followers": 424,
       "desc": "• Conta de Roleplay • Bill cipher da HANDYMAN AU • Foto de perfil feita por: @NakariiaLe on twt • Meu amor: @stanfordfpi",
       "link": "https://bsky.app/profile/handymanbill.bsky.social"
+    },
+    {
+      "handle": "@casey.marketing",
+      "display": "Casey The Marketing Guy",
+      "followers": 361,
+      "desc": "Casey.Marketing | Marketer | YouTuber | Podcaster | On a Mission to Get Small Business Owners Marketing Their Business C",
+      "link": "https://bsky.app/profile/casey.marketing"
     }
   ]
 }

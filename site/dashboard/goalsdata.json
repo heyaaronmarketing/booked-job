@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T18:51",
+  "generated": "2026-12-27T01:06",
   "period": {
     "start": "2026-07-28",
     "end": "2026-08-27",
@@ -23,7 +23,7 @@
         "cat": "Social",
         "icon": "\ud83d\udce3",
         "label": "Social posts (all channels)",
-        "current": 4,
+        "current": 1,
         "target": 22,
         "status": "red",
         "needs": null
@@ -43,7 +43,7 @@
         "cat": "Traffic",
         "icon": "\ud83c\udf10",
         "label": "Website visits",
-        "current": 592,
+        "current": 979,
         "target": 40,
         "status": "green",
         "needs": null
@@ -75,7 +75,7 @@
         "cat": "Social",
         "icon": "\ud83d\udce3",
         "label": "Social posts",
-        "current": 36,
+        "current": 32,
         "target": 150,
         "status": "red",
         "needs": null
@@ -105,7 +105,7 @@
         "cat": "Social",
         "icon": "\ud83d\udc65",
         "label": "New followers (all)",
-        "current": 7,
+        "current": 6,
         "target": 120,
         "status": "red",
         "needs": null
@@ -115,7 +115,7 @@
         "cat": "Social",
         "icon": "\ud83d\udd25",
         "label": "Engagement actions",
-        "current": 0,
+        "current": 4,
         "target": 250,
         "status": "red",
         "needs": null
@@ -125,7 +125,7 @@
         "cat": "Traffic",
         "icon": "\ud83c\udf10",
         "label": "Website visits",
-        "current": 7178,
+        "current": 6676,
         "target": 300,
         "status": "green",
         "needs": null
@@ -207,7 +207,7 @@
         "cat": "Traffic",
         "icon": "\ud83c\udf10",
         "label": "Website visits",
-        "current": 29220,
+        "current": 28886,
         "target": 1500,
         "status": "green",
         "needs": null
@@ -222,9 +222,9 @@
   "counters": {
     "articles": 162,
     "reels": 57,
-    "social_posts": 1157,
+    "social_posts": 1158,
     "followers": 452,
-    "engagement": 3,
+    "engagement": 7,
     "yt_views": 2631,
     "yt_shorts": 73,
     "email_subs": 165,
@@ -254,8 +254,8 @@
     },
     {
       "title": "\ud83d\udce3 Social posts behind this week",
-      "why": "36/150 \u2014 114 short of pace.",
-      "prompt": "We're behind on social posts this week (36/150). Refill the social queues / add more variant cards."
+      "why": "32/150 \u2014 118 short of pace.",
+      "prompt": "We're behind on social posts this week (32/150). Refill the social queues / add more variant cards."
     },
     {
       "title": "\ud83c\udfac Reels behind this week",
@@ -269,13 +269,13 @@
     },
     {
       "title": "\ud83d\udc65 New followers (all) behind this week",
-      "why": "7/120 \u2014 113 short of pace.",
-      "prompt": "We're behind on new followers (all) this week (7/120). Refill the social queues / add more variant cards."
+      "why": "6/120 \u2014 114 short of pace.",
+      "prompt": "We're behind on new followers (all) this week (6/120). Refill the social queues / add more variant cards."
     },
     {
       "title": "\ud83d\udd25 Engagement actions behind this week",
-      "why": "0/250 \u2014 250 short of pace.",
-      "prompt": "We're behind on engagement actions this week (0/250). Refill the social queues / add more variant cards."
+      "why": "4/250 \u2014 246 short of pace.",
+      "prompt": "We're behind on engagement actions this week (4/250). Refill the social queues / add more variant cards."
     }
   ]
 }

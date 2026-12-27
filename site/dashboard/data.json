@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T18:35",
+  "updated": "2026-12-27T01:02",
   "goals": {
     "label": "Month 2 \u2014 Convert the audience we built",
     "end": "2026-08-27",
@@ -41,9 +41,9 @@
       {
         "label": "FB engagement",
         "icon": "\ud83d\udd25",
-        "current": 3,
+        "current": 7,
         "target": 60,
-        "pct": 5,
+        "pct": 12,
         "on_track": false
       },
       {
@@ -111,7 +111,7 @@
   },
   "content": {
     "posts_published": 73,
-    "reactions": 3,
+    "reactions": 7,
     "comments": 0,
     "shares": 0,
     "reels_published": 57,
@@ -137,7 +137,7 @@
   "instagram": {
     "connected": true,
     "followers": 1,
-    "media": 832
+    "media": 833
   },
   "email": {
     "subscribers": 165
@@ -151,16 +151,10 @@
   "search": {
     "google": {
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
-      "position": 44.4,
+      "position": 37.5,
       "top_queries": [
-        {
-          "query": "booked job systems",
-          "clicks": 0,
-          "impressions": 1,
-          "position": 72
-        },
         {
           "query": "thumbtack vs angi",
           "clicks": 0,
@@ -171,12 +165,12 @@
       "days": 28
     },
     "cloudflare": {
-      "pageviews_daily": 592,
-      "pageviews_weekly": 7166,
-      "pageviews_monthly": 22047
+      "pageviews_daily": 979,
+      "pageviews_weekly": 6672,
+      "pageviews_monthly": 22398
     },
     "total_clicks": 0,
-    "total_impressions": 5,
+    "total_impressions": 4,
     "configured": true
   },
   "buffer": {
@@ -437,7 +431,7 @@
       "group": "social",
       "views": 1722,
       "followers": 21,
-      "likes": 3
+      "likes": 7
     },
     {
       "name": "Instagram",
@@ -446,7 +440,7 @@
       "unit": "posts",
       "grade": "B",
       "group": "social",
-      "views": 499,
+      "views": 506,
       "followers": 1
     },
     {
@@ -487,7 +481,7 @@
     {
       "name": "Bluesky",
       "status": "live",
-      "count": 30,
+      "count": 31,
       "unit": "posts",
       "followers": 426,
       "grade": "A",
@@ -599,7 +593,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 4
+        "count": 6
       },
       {
         "type": "Polls",
@@ -629,7 +623,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 4
+        "count": 6
       },
       {
         "type": "Long video",
@@ -685,7 +679,7 @@
       {
         "type": "Native video",
         "status": "live",
-        "count": 42
+        "count": 43
       },
       {
         "type": "Articles",
@@ -716,12 +710,12 @@
       {
         "type": "Posts",
         "status": "live",
-        "count": 30
+        "count": 31
       },
       {
         "type": "Video",
         "status": "live",
-        "count": 58
+        "count": 59
       }
     ],
     "Mastodon": [
@@ -780,7 +774,7 @@
       {
         "type": "Video",
         "status": "live",
-        "count": 60
+        "count": 61
       }
     ]
   },
@@ -822,16 +816,16 @@
     }
   ],
   "funnel": {
-    "reach": 33699,
-    "engagement": 3,
+    "reach": 33710,
+    "engagement": 7,
     "audience": 617,
     "cr_clicks": 272
   },
   "trends": {
-    "audience": 7,
-    "engagement": 0,
+    "audience": 6,
+    "engagement": 4,
     "email": 0,
-    "reach": 98
+    "reach": 216
   },
   "mafia": {
     "metrics": [
@@ -847,7 +841,7 @@
       },
       {
         "label": "Total Posts",
-        "value": 1762,
+        "value": 1763,
         "grade": "A"
       },
       {
@@ -862,8 +856,8 @@
       },
       {
         "label": "Engagement",
-        "value": 3,
-        "grade": "F"
+        "value": 7,
+        "grade": "D"
       }
     ],
     "overall": "B",

@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-26T18:35",
+  "generated": "2026-12-27T01:02",
   "min_views_for_rank": 20,
   "channels": {
     "FB Reels": {
       "posts": 25,
-      "views": 4769,
-      "engagements": 3,
-      "er": 0.06
+      "views": 8301,
+      "engagements": 7,
+      "er": 0.08
     },
     "YT Shorts": {
       "posts": 25,
@@ -97,6 +97,18 @@
     },
     {
       "channel": "FB Reels",
+      "id": "1169173115850987",
+      "caption": "The 2 numbers every contractor tracks \u2014 the full breakdown's on the pod. Free playbook: https://booked-job.com \ud83d\udc47\n\n\ud83d\udee0\ufe0f Follow for the math nob",
+      "views": 3757,
+      "reactions": 4,
+      "comments": 0,
+      "shares": 0,
+      "engagements": 4,
+      "er": 0.11,
+      "date": "2026-12-27"
+    },
+    {
+      "channel": "FB Reels",
       "id": "2187095702199139",
       "caption": "Shared-lead sites rent you an audience. The second you stop paying, the leads vanish. Build channels you own instead.\n\nhttps://booked-job.co",
       "views": 20,
@@ -106,33 +118,9 @@
       "engagements": 0,
       "er": 0.0,
       "date": "2026-12-26"
-    },
-    {
-      "channel": "FB Reels",
-      "id": "1378959387596579",
-      "caption": "78% of homeowners hire whoever responds first \u2014 not the cheapest, not the best. If it rings to voicemail, that job's gone. #speedtolead #con",
-      "views": 207,
-      "reactions": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagements": 0,
-      "er": 0.0,
-      "date": "2026-12-25"
     }
   ],
   "bottom": [
-    {
-      "channel": "FB Reels",
-      "id": "1856623532329832",
-      "caption": "Shops miss about 1 in 7 calls. That customer isn't leaving a voicemail \u2014 they're dialing the next name on Google before you see the notifica",
-      "views": 226,
-      "reactions": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagements": 0,
-      "er": 0.0,
-      "date": "2026-12-13"
-    },
     {
       "channel": "FB Reels",
       "id": "941094222327121",
@@ -210,6 +198,18 @@
       "id": "1888981342296437",
       "caption": "Our competitor's radio ad \u2014 the one we paid to have made. Get Booked, Not F***ed, free at booked-job.com/podcast. \ud83c\udfa7 @PlayMorePods #PodcastsO",
       "views": 45,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagements": 0,
+      "er": 0.0,
+      "date": "2026-12-19"
+    },
+    {
+      "channel": "FB Reels",
+      "id": "2296924777549423",
+      "caption": "We hated our competitor, so we paid to have his radio ad made. Pure vendetta. From Get Booked, Not F***ed \u2014 free at booked-job.com/podcast. ",
+      "views": 113,
       "reactions": 0,
       "comments": 0,
       "shares": 0,
