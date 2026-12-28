@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T17:42",
+  "updated": "2026-12-28T00:00",
   "goals": {
     "label": "Month 2 \u2014 Convert the audience we built",
     "end": "2026-08-27",
@@ -137,7 +137,7 @@
   "instagram": {
     "connected": true,
     "followers": 1,
-    "media": 835
+    "media": 836
   },
   "email": {
     "subscribers": 165
@@ -165,9 +165,9 @@
       "days": 28
     },
     "cloudflare": {
-      "pageviews_daily": 979,
-      "pageviews_weekly": 7385,
-      "pageviews_monthly": 23111
+      "pageviews_daily": 1086,
+      "pageviews_weekly": 6077,
+      "pageviews_monthly": 23359
     },
     "total_clicks": 0,
     "total_impressions": 4,
@@ -440,7 +440,7 @@
       "unit": "posts",
       "grade": "B",
       "group": "social",
-      "views": 475,
+      "views": 489,
       "followers": 1
     },
     {
@@ -481,7 +481,7 @@
     {
       "name": "Bluesky",
       "status": "live",
-      "count": 34,
+      "count": 35,
       "unit": "posts",
       "followers": 425,
       "grade": "A",
@@ -593,7 +593,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 8
+        "count": 10
       },
       {
         "type": "Polls",
@@ -623,7 +623,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 8
+        "count": 10
       },
       {
         "type": "Long video",
@@ -679,7 +679,7 @@
       {
         "type": "Native video",
         "status": "live",
-        "count": 45
+        "count": 46
       },
       {
         "type": "Articles",
@@ -710,12 +710,12 @@
       {
         "type": "Posts",
         "status": "live",
-        "count": 34
+        "count": 35
       },
       {
         "type": "Video",
         "status": "live",
-        "count": 61
+        "count": 62
       }
     ],
     "Mastodon": [
@@ -774,7 +774,7 @@
       {
         "type": "Video",
         "status": "live",
-        "count": 63
+        "count": 64
       }
     ]
   },
@@ -816,16 +816,16 @@
     }
   ],
   "funnel": {
-    "reach": 33685,
+    "reach": 33707,
     "engagement": 8,
     "audience": 616,
     "cr_clicks": 276
   },
   "trends": {
-    "audience": 5,
+    "audience": 6,
     "engagement": 5,
     "email": 0,
-    "reach": 191
+    "reach": 198
   },
   "mafia": {
     "metrics": [
@@ -841,7 +841,7 @@
       },
       {
         "label": "Total Posts",
-        "value": 1766,
+        "value": 1767,
         "grade": "A"
       },
       {

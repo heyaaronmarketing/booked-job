@@ -2,6 +2,30 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@roofingleadshq.bsky.social**: Google business profile categories: is yours roofing contractor or something broader? Narrow wins.
+
+https://roofingleadscompany.com/guides/get-more-roofing-calls-from-google-maps?utm_source=bluesky&ut
+  → https://bsky.app/profile/roofingleadshq.bsky.social/post/3n5gzrkzbsn2a
+
+- **@websitebuilders.bsky.social**: Your landscaping/roofing/HVAC business deserves a website that actually converts. We build it, optimize it for local SEO, add an AI chatbot to answer questions 24/7, and automate your lead follow-up. 
+  → https://bsky.app/profile/websitebuilders.bsky.social/post/3n5hc46y4l72o
+
+- **@seoillusion.bsky.social**: Looking to attract more customers and grow your roofing business? SEO for Roofing Companies is an effective way to improve your online visibility and reach potential customers searching for roofing se
+  → https://bsky.app/profile/seoillusion.bsky.social/post/3n5orxucf2k2k
+
+- **@natlantastar.bsky.social**: A Sandy Springs HVAC company builds its business one referral at a time
+
+Dana Marek sometimes hears a question from customers: Why haven’t we heard of your company before?...
+  → https://bsky.app/profile/natlantastar.bsky.social/post/3mxra5dbutq2a
+
+- **@whatagentscando.com**: Own a small business? Your old quotes might be money.
+
+An HVAC owner had Grok Bot send 100+ personal follow-ups from his phone, each using the customer's real appointment. He says one became a $2,000 
+  → https://bsky.app/profile/whatagentscando.com/post/3mz6wxrgndd2z
+
+- **@rumedre.bsky.social**: 5/10 presence through relevant marketing strategies. AEO — Owner question Q: How can an HVAC, plumbing or electrical contractor attract more local customers? A: Contractors can improve local visibilit
+  → https://bsky.app/profile/rumedre.bsky.social/post/3n5okwm7abt2j
+
 - **@petipois.bsky.social**: Got no website? Your own LclPage business page is a professional online presence for £75 for 12 months. lclpage.com #smallbusiness #localbusiness #trades
   → https://bsky.app/profile/petipois.bsky.social/post/3n5oczoeqcs2v
 
@@ -175,31 +199,3 @@ You know, a lot of times an owner tells me, “We already had somebody set that 
 
 - **@rutherfordsource.bsky.social**: Retrofitting Older Commercial HVAC Systems: What's the ROI on Aging Equipment Upgrades?- https://rutherfordsource.com/retrofitting-older-commercial-hvac-systems-whats-the-roi-on-aging-equipment-upgrad
   → https://bsky.app/profile/rutherfordsource.bsky.social/post/3n2t32mvobn2e
-
-- **@leadvalets.bsky.social**: An HVAC owner reviews a maintenance plan while a technician is between calls. The customer asks, “Does this cover both visits, or is that extra?”
-
-If the answer takes a minute to explain, the plan may
-  → https://bsky.app/profile/leadvalets.bsky.social/post/3n5dpavajmt2u
-
-- **@kazwan.bsky.social**: Electrical Contractor Content Marketing for AI Visibility: DFY Service Updated
-
-Northern Media Services announces an update to Eightavision, a "done-fo...
-
-https://ohsem.me/2026/12/electrical-contract
-  → https://bsky.app/profile/kazwan.bsky.social/post/3n57unwsair2l
-
-- **@exadyto.bsky.social**: I discovered that my dad, a retired general contractor, has no idea about trigonometric functions. 
-
-He was like “I just did everything with angles and slope” and I was like “What if there was a funct
-  → https://bsky.app/profile/exadyto.bsky.social/post/3n5hpcxpqek2x
-
-- **@gohirevirtual.bsky.social**: Electricians: if you could hand off one back-office task tomorrow, which would it be? Scheduling, quote follow-ups, or paperwork? A virtual assistant can take any of them. https://gohirevirtual.com/so
-  → https://bsky.app/profile/gohirevirtual.bsky.social/post/3n5hduz2xad2o
-
-- **@websitebuilders.bsky.social**: Your landscaping/roofing/HVAC business deserves a website that actually converts. We handle the whole thing: custom site, local SEO, AI chatbot answering calls 24/7, automated lead follow-ups. Result?
-  → https://bsky.app/profile/websitebuilders.bsky.social/post/3n4y7cobvyz2m
-
-- **@roofingleadshq.bsky.social**: Google business profile without address? Hide it, use a real place, film your truck and tools. Did yours pass the first time?
-
-https://roofingleadscompany.com/guides/get-more-roofing-calls-from-google
-  → https://bsky.app/profile/roofingleadshq.bsky.social/post/3n57ier2gi72x
