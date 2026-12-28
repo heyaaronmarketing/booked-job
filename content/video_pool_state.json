@@ -61,12 +61,13 @@
       "clip2-game",
       "clip3-onestar",
       "is-angi-worth-it",
-      "money-leaks-torque"
+      "money-leaks-torque",
+      "money-leaks"
     ],
-    "last_iso": "2026-12-27T17:54:26",
+    "last_iso": "2026-12-28T10:32:46",
     "day": {
-      "date": "2026-12-27",
-      "count": 2
+      "date": "2026-12-28",
+      "count": 1
     }
   },
   "tiktok": {
@@ -117,12 +118,13 @@
       "bj-stormchaser",
       "bj-freecheck",
       "bj-fakemaps",
-      "bj-agency12k"
+      "bj-agency12k",
+      "bj-reviews50"
     ],
-    "last_iso": "2026-12-27T17:54:26",
+    "last_iso": "2026-12-28T10:32:46",
     "day": {
-      "date": "2026-12-27",
-      "count": 3
+      "date": "2026-12-28",
+      "count": 1
     }
   },
   "linkedin": {
@@ -172,24 +174,26 @@
       "bj-missedcall",
       "bj-stormchaser",
       "bj-freecheck",
-      "bj-fakemaps"
+      "bj-fakemaps",
+      "bj-agency12k"
     ],
-    "last_iso": "2026-12-27T17:54:26",
+    "last_iso": "2026-12-28T10:32:46",
     "day": {
-      "date": "2026-12-27",
-      "count": 3
+      "date": "2026-12-28",
+      "count": 1
     }
   },
   "facebook": {
     "posted": [
       "pod-ep03-verdict",
       "pod-ep03-track",
-      "pod-ep03-exclusive"
+      "pod-ep03-exclusive",
+      "pod-ep03-channels"
     ],
-    "last_iso": "2026-12-27T13:49:42",
+    "last_iso": "2026-12-28T10:32:46",
     "day": {
-      "date": "2026-12-27",
-      "count": 2
+      "date": "2026-12-28",
+      "count": 1
     }
   },
   "pinterest": {
@@ -263,12 +267,13 @@
       "clip3-onestar",
       "is-angi-worth-it",
       "money-leaks-torque",
-      "money-leaks"
+      "money-leaks",
+      "explainer-lesson-01"
     ],
-    "last_iso": "2026-12-27T17:54:26",
+    "last_iso": "2026-12-28T10:32:46",
     "day": {
-      "date": "2026-12-27",
-      "count": 3
+      "date": "2026-12-28",
+      "count": 1
     }
   },
   "telegram": {
@@ -351,12 +356,13 @@
       "explainer-lesson-01",
       "rip-angi-rip",
       "rip-reviews-rip",
-      "rip-speed-rip"
+      "rip-speed-rip",
+      "stop-renting-leads"
     ],
-    "last_iso": "2026-12-27T17:54:26",
+    "last_iso": "2026-12-28T10:32:46",
     "day": {
-      "date": "2026-12-27",
-      "count": 3
+      "date": "2026-12-28",
+      "count": 1
     }
   }
 }

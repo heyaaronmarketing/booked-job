@@ -1,6 +1,30 @@
 {
   "entries": [
     {
+      "ts": "2026-12-28T10:34",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Posted to Mastodon: Slow-Season Moves That Actually Pay Off"
+    },
+    {
+      "ts": "2026-12-28T10:34",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Posted engagement to Bluesky: biz money leaks"
+    },
+    {
+      "ts": "2026-12-28T10:34",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Syndicated to Telegraph: Slow-Season Moves That Actually Pay Off"
+    },
+    {
+      "ts": "2026-12-28T10:33",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Syndicated to Blogger (backlink): Slow-Season Moves That Actually Pay Off"
+    },
+    {
       "ts": "2026-12-28T00:01",
       "kind": "site",
       "icon": "🌐",
@@ -1175,30 +1199,6 @@
       "kind": "site",
       "icon": "🌐",
       "text": "Posted engagement to Bluesky: humor 10mm"
-    },
-    {
-      "ts": "2026-11-13T10:25",
-      "kind": "site",
-      "icon": "🌐",
-      "text": "Syndicated to Telegraph: Do You Need Field Service Software? An Honest Answer"
-    },
-    {
-      "ts": "2026-11-13T10:25",
-      "kind": "site",
-      "icon": "🌐",
-      "text": "Syndicated to Blogger (backlink): Do You Need Field Service Software? An Honest Answer"
-    },
-    {
-      "ts": "2026-11-13T10:22",
-      "kind": "reel",
-      "icon": "🎬",
-      "text": "Published Reel: AI receptionist fail"
-    },
-    {
-      "ts": "2026-11-13T01:50",
-      "kind": "site",
-      "icon": "🌐",
-      "text": "Posted engagement to Bluesky: homeowner cash"
     }
   ]
 }
