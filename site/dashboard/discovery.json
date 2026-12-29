@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T16:20:55Z",
+  "updated": "2026-12-29T00:58:57Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -78,18 +78,13 @@
     "tags": [
       {
         "tag": "#contractors",
-        "uses": 28,
+        "uses": 26,
         "link": "https://mastodon.social/tags/contractors"
       },
       {
         "tag": "#homeimprovement",
-        "uses": 21,
+        "uses": 18,
         "link": "https://mastodon.social/tags/homeimprovement"
-      },
-      {
-        "tag": "#plumbing",
-        "uses": 14,
-        "link": "https://mastodon.social/tags/plumbing"
       },
       {
         "tag": "#hvac",
@@ -97,19 +92,24 @@
         "link": "https://mastodon.social/tags/hvac"
       },
       {
-        "tag": "#hvacr",
+        "tag": "#plumbing",
+        "uses": 13,
+        "link": "https://mastodon.social/tags/plumbing"
+      },
+      {
+        "tag": "#contractor",
         "uses": 7,
+        "link": "https://mastodon.social/tags/contractor"
+      },
+      {
+        "tag": "#hvacr",
+        "uses": 6,
         "link": "https://mastodon.social/tags/hvacr"
       },
       {
         "tag": "#HVACControls",
-        "uses": 5,
+        "uses": 6,
         "link": "https://mastodon.social/tags/HVACControls"
-      },
-      {
-        "tag": "#contractor",
-        "uses": 5,
-        "link": "https://mastodon.social/tags/contractor"
       },
       {
         "tag": "#smallbusinessowners",
@@ -122,30 +122,30 @@
         "link": "https://mastodon.social/tags/roofing"
       },
       {
+        "tag": "#HVACStub",
+        "uses": 1,
+        "link": "https://mastodon.social/tags/HVACStub"
+      },
+      {
         "tag": "#hvacthefinalfrontier",
         "uses": 1,
         "link": "https://mastodon.social/tags/hvacthefinalfrontier"
       },
       {
-        "tag": "#PlumbingCodes",
+        "tag": "#ContractorInvoicing",
         "uses": 1,
-        "link": "https://mastodon.social/tags/PlumbingCodes"
-      },
-      {
-        "tag": "#PlumbingPermits",
-        "uses": 1,
-        "link": "https://mastodon.social/tags/PlumbingPermits"
+        "link": "https://mastodon.social/tags/ContractorInvoicing"
       }
     ],
     "accounts": [
       {
         "handle": "@BusinessInsider@flipboard.com",
-        "followers": 471536,
+        "followers": 471569,
         "link": "https://flipboard.com/@BusinessInsider"
       },
       {
         "handle": "@FamilyHandyman@flipboard.com",
-        "followers": 37007,
+        "followers": 37008,
         "link": "https://flipboard.com/@FamilyHandyman"
       },
       {
@@ -155,7 +155,7 @@
       },
       {
         "handle": "@homeassistant@fosstodon.org",
-        "followers": 24134,
+        "followers": 24137,
         "link": "https://fosstodon.org/@homeassistant"
       },
       {
@@ -185,7 +185,7 @@
       },
       {
         "handle": "@Noshir",
-        "followers": 734,
+        "followers": 733,
         "link": "https://mastodon.social/@Noshir"
       }
     ]
@@ -201,7 +201,7 @@
     {
       "handle": "@hungcontractor.bsky.social",
       "display": "Hung contractor",
-      "followers": 8712,
+      "followers": 8714,
       "desc": "…",
       "link": "https://bsky.app/profile/hungcontractor.bsky.social"
     },
@@ -222,7 +222,7 @@
     {
       "handle": "@john-is-naked.bsky.social",
       "display": "Handyman John",
-      "followers": 2289,
+      "followers": 2298,
       "desc": "I'm working on my bucket list project.   I'm trying to video myself Cumming in 100 different places.   I plan to post th",
       "link": "https://bsky.app/profile/john-is-naked.bsky.social"
     },

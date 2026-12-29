@@ -1,70 +1,52 @@
 {
-  "updated": "2026-12-28T10:37",
+  "updated": "2026-12-28T19:16",
   "posts": [
     {
-      "ts": "2026-12-28T10:34:48",
+      "ts": "2026-12-28T19:14:21",
       "channel": "facebook",
-      "item": "carousel-leadsites",
+      "item": "card-cpbj",
       "url": null
     },
     {
-      "ts": "2026-12-28T10:34:44",
-      "channel": "ig",
-      "item": "carousel-leadsites",
-      "url": null
-    },
-    {
-      "ts": "2026-12-28T10:34:07",
+      "ts": "2026-12-28T19:14:17",
       "channel": "mastodon",
-      "item": "card-speed",
+      "item": "card-ftc",
       "url": null
     },
     {
-      "ts": "2026-12-28T10:34:04",
-      "channel": "mastodon",
-      "item": "slow-season-moves-that-actually-pay-off",
-      "url": "https://mastodon.social/@bookedjob/117864899801972392"
-    },
-    {
-      "ts": "2026-12-28T10:34:00",
-      "channel": "telegraph",
-      "item": "slow-season-moves-that-actually-pay-off",
-      "url": "https://telegra.ph/Slow-Season-Moves-That-Actually-Pay-Off-12-28"
-    },
-    {
-      "ts": "2026-12-28T10:33:58",
+      "ts": "2026-12-28T19:14:13",
       "channel": "tumblr",
-      "item": "stop-renting-leads",
+      "item": "pod-ep03-verdict",
       "url": null
     },
     {
-      "ts": "2026-12-28T10:33:56",
+      "ts": "2026-12-28T19:14:12",
       "channel": "bluesky",
-      "item": "explainer-lesson-01",
+      "item": "rip-angi-rip",
       "url": null
     },
     {
-      "ts": "2026-12-28T10:33:54",
+      "ts": "2026-12-28T19:14:09",
       "channel": "linkedin",
-      "item": "bj-agency12k",
-      "url": null
-    },
-    {
-      "ts": "2026-12-28T10:33:52",
-      "channel": "tiktok",
       "item": "bj-reviews50",
       "url": null
     },
     {
-      "ts": "2026-12-28T10:33:51",
-      "channel": "ig",
-      "item": "money-leaks",
+      "ts": "2026-12-28T19:14:08",
+      "channel": "tiktok",
+      "item": "bj-gbp",
       "url": null
     },
     {
-      "ts": "2026-12-28T10:33:16",
+      "ts": "2026-12-28T19:13:59",
+      "channel": "ig",
+      "item": "explainer-lesson-01",
+      "url": null
+    },
+    {
+      "ts": "2026-12-28T19:12:26",
       "channel": "facebook",
-      "item": "pod-ep03-channels",
+      "item": "pod-ep03-trap",
       "url": null
     }
   ]
