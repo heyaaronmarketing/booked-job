@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T08:09:10Z",
+  "updated": "2026-12-29T17:07:42Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -78,33 +78,33 @@
     "tags": [
       {
         "tag": "#contractors",
-        "uses": 26,
+        "uses": 27,
         "link": "https://mastodon.social/tags/contractors"
       },
       {
         "tag": "#homeimprovement",
-        "uses": 20,
+        "uses": 24,
         "link": "https://mastodon.social/tags/homeimprovement"
       },
       {
         "tag": "#hvac",
-        "uses": 14,
+        "uses": 17,
         "link": "https://mastodon.social/tags/hvac"
       },
       {
         "tag": "#plumbing",
-        "uses": 13,
+        "uses": 15,
         "link": "https://mastodon.social/tags/plumbing"
+      },
+      {
+        "tag": "#hvacr",
+        "uses": 7,
+        "link": "https://mastodon.social/tags/hvacr"
       },
       {
         "tag": "#contractor",
         "uses": 7,
         "link": "https://mastodon.social/tags/contractor"
-      },
-      {
-        "tag": "#hvacr",
-        "uses": 6,
-        "link": "https://mastodon.social/tags/hvacr"
       },
       {
         "tag": "#HVACControls",
@@ -185,7 +185,7 @@
       },
       {
         "handle": "@Noshir",
-        "followers": 733,
+        "followers": 734,
         "link": "https://mastodon.social/@Noshir"
       }
     ]
@@ -201,7 +201,7 @@
     {
       "handle": "@hungcontractor.bsky.social",
       "display": "Hung contractor",
-      "followers": 8714,
+      "followers": 8715,
       "desc": "…",
       "link": "https://bsky.app/profile/hungcontractor.bsky.social"
     },
@@ -222,7 +222,7 @@
     {
       "handle": "@john-is-naked.bsky.social",
       "display": "Handyman John",
-      "followers": 2305,
+      "followers": 2319,
       "desc": "I'm working on my bucket list project.   I'm trying to video myself Cumming in 100 different places.   I plan to post th",
       "link": "https://bsky.app/profile/john-is-naked.bsky.social"
     },
@@ -236,7 +236,7 @@
     {
       "handle": "@cocksroade.bsky.social",
       "display": "Handyman",
-      "followers": 1945,
+      "followers": 1947,
       "desc": "In Palm Springs  February -March ish Hit me up  if you need a handyman work in the future.    Also  started Loveseat . A",
       "link": "https://bsky.app/profile/cocksroade.bsky.social"
     },

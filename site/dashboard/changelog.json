@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "ts": "2026-12-29T11:20",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Posted engagement to Bluesky: biz review timing"
+    },
+    {
+      "ts": "2026-12-29T11:08",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Sent weekly newsletter: Booked Job — Is Angi Worth It?"
+    },
+    {
       "ts": "2026-12-29T02:11",
       "kind": "site",
       "icon": "🌐",
@@ -1187,18 +1199,6 @@
       "kind": "site",
       "icon": "🌐",
       "text": "Posted engagement to Bluesky: humor that guy"
-    },
-    {
-      "ts": "2026-11-13T16:42",
-      "kind": "reel",
-      "icon": "🎬",
-      "text": "Published Reel: AI receptionist fail"
-    },
-    {
-      "ts": "2026-11-13T10:26",
-      "kind": "reel",
-      "icon": "🎬",
-      "text": "Published YouTube Short: Track every lead source"
     }
   ]
 }

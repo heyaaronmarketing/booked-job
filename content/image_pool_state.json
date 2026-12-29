@@ -9,32 +9,34 @@
       "card-rev-elec",
       "card-rev-paint",
       "card-speed",
-      "card-ftc"
+      "card-ftc",
+      "card-stars"
     ],
-    "last_iso": "2026-12-28T19:14:14",
+    "last_iso": "2026-12-29T11:20:44",
     "day": {
-      "date": "2026-12-28",
-      "count": 2
+      "date": "2026-12-29",
+      "count": 1
     }
   },
   "ig": {
     "posted": [
       "carousel-leadsites"
     ],
-    "last_iso": "2026-12-28T10:34:04",
+    "last_iso": "2026-12-29T11:20:44",
     "day": {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "count": 1
     }
   },
   "facebook": {
     "posted": [
-      "card-cpbj"
+      "card-cpbj",
+      "card-angi"
     ],
-    "last_iso": "2026-12-28T19:14:14",
+    "last_iso": "2026-12-29T11:20:44",
     "day": {
-      "date": "2026-12-28",
-      "count": 2
+      "date": "2026-12-29",
+      "count": 1
     }
   }
 }

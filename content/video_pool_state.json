@@ -63,12 +63,13 @@
       "is-angi-worth-it",
       "money-leaks-torque",
       "money-leaks",
-      "explainer-lesson-01"
+      "explainer-lesson-01",
+      "rip-angi-rip"
     ],
-    "last_iso": "2026-12-28T19:12:00",
+    "last_iso": "2026-12-29T11:19:02",
     "day": {
-      "date": "2026-12-28",
-      "count": 2
+      "date": "2026-12-29",
+      "count": 1
     }
   },
   "tiktok": {
@@ -121,12 +122,13 @@
       "bj-fakemaps",
       "bj-agency12k",
       "bj-reviews50",
-      "bj-gbp"
+      "bj-gbp",
+      "bj-track"
     ],
-    "last_iso": "2026-12-28T19:12:00",
+    "last_iso": "2026-12-29T11:19:02",
     "day": {
-      "date": "2026-12-28",
-      "count": 2
+      "date": "2026-12-29",
+      "count": 1
     }
   },
   "linkedin": {
@@ -178,12 +180,13 @@
       "bj-freecheck",
       "bj-fakemaps",
       "bj-agency12k",
-      "bj-reviews50"
+      "bj-reviews50",
+      "bj-gbp"
     ],
-    "last_iso": "2026-12-28T19:12:00",
+    "last_iso": "2026-12-29T11:19:02",
     "day": {
-      "date": "2026-12-28",
-      "count": 2
+      "date": "2026-12-29",
+      "count": 1
     }
   },
   "facebook": {
@@ -192,12 +195,13 @@
       "pod-ep03-track",
       "pod-ep03-exclusive",
       "pod-ep03-channels",
-      "pod-ep03-trap"
+      "pod-ep03-trap",
+      "pod-ep03-lie"
     ],
-    "last_iso": "2026-12-28T19:12:00",
+    "last_iso": "2026-12-29T11:19:02",
     "day": {
-      "date": "2026-12-28",
-      "count": 2
+      "date": "2026-12-29",
+      "count": 1
     }
   },
   "pinterest": {
@@ -273,12 +277,13 @@
       "money-leaks-torque",
       "money-leaks",
       "explainer-lesson-01",
-      "rip-angi-rip"
+      "rip-angi-rip",
+      "rip-reviews-rip"
     ],
-    "last_iso": "2026-12-28T19:12:00",
+    "last_iso": "2026-12-29T11:19:02",
     "day": {
-      "date": "2026-12-28",
-      "count": 2
+      "date": "2026-12-29",
+      "count": 1
     }
   },
   "telegram": {
@@ -298,12 +303,13 @@
   },
   "tumblr": {
     "posted": [
-      "pod-ep03-verdict"
+      "pod-ep03-verdict",
+      "pod-ep03-track"
     ],
-    "last_iso": "2026-12-28T19:12:00",
+    "last_iso": "2026-12-29T11:19:02",
     "day": {
-      "date": "2026-12-28",
-      "count": 2
+      "date": "2026-12-29",
+      "count": 1
     }
   }
 }

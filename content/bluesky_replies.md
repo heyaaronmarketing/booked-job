@@ -2,6 +2,23 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@natalie-reed.bsky.social**: Nasdaq paid $110 million for a company that helped Wall Street stop bad trades. Meet FTEN.
+
+https://yespress.io/ften?utm_source=bluesky&utm_medium=social on Yespress
+  → https://bsky.app/profile/natalie-reed.bsky.social/post/3n5svtbjxb72r
+
+- **@refigman.bsky.social**: As a small business owner, white male, a college education, skilled in the trades, more than any white male group in the USA, we’re discriminated against the most in an attempt to bring required balan
+  → https://bsky.app/profile/refigman.bsky.social/post/3len6bblir22y
+
+- **@premarcu.bsky.social**: Rebuilt a quote-drafting flow for a small trades business.
+
+V1 wrote clean professional quotes. The owner rewrote every one.
+
+So I fed it his own past emails and had it copy his phrasing, not mine.
+
+A
+  → https://bsky.app/profile/premarcu.bsky.social/post/3mzuhohmb6x26
+
 - **@sectoroneinc.bsky.social**: Searching for "HVAC repair near me," but still wondering whether you have found the right company? Choosing someone to service your home or business should come with confidence, not uncertainty. At Se
   → https://bsky.app/profile/sectoroneinc.bsky.social/post/3n5op72penx2o
 
@@ -184,18 +201,3 @@ If you are a plumber or home-service pro, that feels simple… until it does not
 
 Here is a quick gut-check to see if you
   → https://bsky.app/profile/bizfuel.bsky.social/post/3n5i4wnv6do2g
-
-- **@nozme.ai**: 'Plumber near me.' Who shows up?
-
-We'd give your business a team of digital employees that work around the clock.
-
-They'd get your business found everywhere people look: Google, maps, reviews, and AI 
-  → https://bsky.app/profile/nozme.ai/post/3n5jndlrghk2i
-
-- **@handle.invalid**: If you own an HVAC, plumbing, or electrical company, when did you last check your Google Business Profile yourself?
-
-You know, a lot of times an owner tells me, “We already had somebody set that up.” 
-  → https://bsky.app/profile/handle.invalid/post/3mx7ssrdqs52g
-
-- **@sarkisz.bsky.social**: What have you built? Statistically speaking you're a wagecuck or at best an HVAC business owner like the people who stormed the capitol on January 6th
-  → https://bsky.app/profile/sarkisz.bsky.social/post/3mybbospbzs2x
