@@ -2,6 +2,9 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@sectoroneinc.bsky.social**: Searching for "HVAC repair near me," but still wondering whether you have found the right company? Choosing someone to service your home or business should come with confidence, not uncertainty. At Se
+  → https://bsky.app/profile/sectoroneinc.bsky.social/post/3n5op72penx2o
+
 - **@roofingleadshq.bsky.social**: Google business profile categories: is yours roofing contractor or something broader? Narrow wins.
 
 https://roofingleadscompany.com/guides/get-more-roofing-calls-from-google-maps?utm_source=bluesky&ut
@@ -196,6 +199,3 @@ You know, a lot of times an owner tells me, “We already had somebody set that 
 
 - **@sarkisz.bsky.social**: What have you built? Statistically speaking you're a wagecuck or at best an HVAC business owner like the people who stormed the capitol on January 6th
   → https://bsky.app/profile/sarkisz.bsky.social/post/3mybbospbzs2x
-
-- **@rutherfordsource.bsky.social**: Retrofitting Older Commercial HVAC Systems: What's the ROI on Aging Equipment Upgrades?- https://rutherfordsource.com/retrofitting-older-commercial-hvac-systems-whats-the-roi-on-aging-equipment-upgrad
-  → https://bsky.app/profile/rutherfordsource.bsky.social/post/3n2t32mvobn2e
