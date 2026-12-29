@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-29T11:07",
+  "generated": "2026-12-29T17:26",
   "min_views_for_rank": 20,
   "channels": {
     "FB Reels": {
       "posts": 25,
-      "views": 7858,
+      "views": 7744,
       "engagements": 7,
       "er": 0.09
     },
     "YT Shorts": {
       "posts": 25,
-      "views": 369,
+      "views": 370,
       "engagements": 26,
-      "er": 7.05
+      "er": 7.03
     },
     "TikTok": {
       "posts": 1,
@@ -27,12 +27,12 @@
       "channel": "YT Shorts",
       "id": "bvXiA1jgt_w",
       "caption": "Yelp: worth it? #Shorts",
-      "views": 89,
+      "views": 90,
       "reactions": 1,
       "comments": 1,
       "shares": 0,
       "engagements": 2,
-      "er": 2.25,
+      "er": 2.22,
       "date": "2026-10-21"
     },
     {
@@ -109,9 +109,9 @@
     },
     {
       "channel": "FB Reels",
-      "id": "1962914941754791",
-      "caption": "Why the 'cheap' lead is the expensive one \u2014 the full breakdown's on the pod. Free playbook: https://booked-job.com \ud83d\udc47\n\n\ud83d\udd27 Follow Booked Job. G",
-      "views": 210,
+      "id": "1885381595936067",
+      "caption": "Cost per lead is a lie \u2014 the full breakdown's on the pod. Free playbook: https://booked-job.com \ud83d\udc47\n\n\u2795 Follow \u2014 we do this every day. Your pip",
+      "views": 115,
       "reactions": 0,
       "comments": 0,
       "shares": 0,
@@ -121,18 +121,6 @@
     }
   ],
   "bottom": [
-    {
-      "channel": "FB Reels",
-      "id": "1491833065659196",
-      "caption": "Text every happy customer the day after with a direct link. Ask in person before you pull off the drive. People say yes when you make it eas",
-      "views": 232,
-      "reactions": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagements": 0,
-      "er": 0.0,
-      "date": "2026-12-18"
-    },
     {
       "channel": "FB Reels",
       "id": "2084008205638357",
@@ -216,6 +204,18 @@
       "engagements": 0,
       "er": 0.0,
       "date": "2026-12-21"
+    },
+    {
+      "channel": "FB Reels",
+      "id": "1495777362728424",
+      "caption": "Two old tradesmen and an idiot apprentice talking real shop marketing. Episode 1 is live \u2014 listen free, link at booked-job.com/podcast. \ud83c\udfa7 #c",
+      "views": 256,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagements": 0,
+      "er": 0.0,
+      "date": "2026-12-22"
     }
   ],
   "note": "ER = (reactions+comments+shares)/views, %. 'top' = hooks that earned a reaction when seen; feed these patterns into new posts. Everything near 0 = reach without resonance (content problem)."

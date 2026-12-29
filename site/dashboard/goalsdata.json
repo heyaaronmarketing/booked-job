@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T11:23",
+  "generated": "2026-12-29T17:41",
   "period": {
     "start": "2026-07-28",
     "end": "2026-08-27",
@@ -23,7 +23,7 @@
         "cat": "Social",
         "icon": "\ud83d\udce3",
         "label": "Social posts (all channels)",
-        "current": 2,
+        "current": 3,
         "target": 22,
         "status": "red",
         "needs": null
@@ -75,7 +75,7 @@
         "cat": "Social",
         "icon": "\ud83d\udce3",
         "label": "Social posts",
-        "current": 34,
+        "current": 35,
         "target": 150,
         "status": "yellow",
         "needs": null
@@ -105,7 +105,7 @@
         "cat": "Social",
         "icon": "\ud83d\udc65",
         "label": "New followers (all)",
-        "current": 9,
+        "current": 10,
         "target": 120,
         "status": "red",
         "needs": null
@@ -125,7 +125,7 @@
         "cat": "Traffic",
         "icon": "\ud83c\udf10",
         "label": "Website visits",
-        "current": 6281,
+        "current": 6430,
         "target": 300,
         "status": "green",
         "needs": null
@@ -207,7 +207,7 @@
         "cat": "Traffic",
         "icon": "\ud83c\udf10",
         "label": "Website visits",
-        "current": 29309,
+        "current": 29458,
         "target": 1500,
         "status": "green",
         "needs": null
@@ -222,10 +222,10 @@
   "counters": {
     "articles": 163,
     "reels": 57,
-    "social_posts": 1169,
-    "followers": 454,
+    "social_posts": 1170,
+    "followers": 455,
     "engagement": 8,
-    "yt_views": 2631,
+    "yt_views": 2632,
     "yt_shorts": 73,
     "email_subs": 165,
     "traffic": 0
@@ -259,8 +259,8 @@
     },
     {
       "title": "\ud83d\udc65 New followers (all) behind this week",
-      "why": "9/120 \u2014 111 short of pace.",
-      "prompt": "We're behind on new followers (all) this week (9/120). Refill the social queues / add more variant cards."
+      "why": "10/120 \u2014 110 short of pace.",
+      "prompt": "We're behind on new followers (all) this week (10/120). Refill the social queues / add more variant cards."
     },
     {
       "title": "\ud83d\udd25 Engagement actions behind this week",

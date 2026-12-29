@@ -2,6 +2,14 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@lisalarue.bsky.social**: This whole business is sketch!!https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading?renderPlatform=nprone_ios&unified=true
+  → https://bsky.app/profile/lisalarue.bsky.social/post/3n5tgbcsbws2x
+
+- **@brssupply.bsky.social**: How to Cut Commercial Roofing Costs?
+
+Partnering with a trusted commercial roofing supply company in Marietta, GA helps you select quality materials, reduce waste, and keep roofing expenses under cont
+  → https://bsky.app/profile/brssupply.bsky.social/post/3n5pslnrbnc2p
+
 - **@natalie-reed.bsky.social**: Nasdaq paid $110 million for a company that helped Wall Street stop bad trades. Meet FTEN.
 
 https://yespress.io/ften?utm_source=bluesky&utm_medium=social on Yespress
@@ -187,17 +195,3 @@ When an RCD keeps tripping at night, it's easy to panic-book the first result yo
 
 #electrician #remodeling #renovation #themeforest #visualcomposer #wordpress #architecture #business #building #en
   → https://bsky.app/profile/stylelib.org/post/3n5eojlnyr42l
-
-- **@stylelib.org**: Reneva –  Small Business HTML Template
-
- https://stylelib.org/?p=285538 
-
-#buildingcompany #constructor #electrician #handyman #painter #renovation #sitetemplates #themeforest #architect #architecture
-  → https://bsky.app/profile/stylelib.org/post/3n5kreipl3h22
-
-- **@bizfuel.bsky.social**: Still giving customers your personal cell number on every truck and yard sign?
-
-If you are a plumber or home-service pro, that feels simple… until it does not.
-
-Here is a quick gut-check to see if you
-  → https://bsky.app/profile/bizfuel.bsky.social/post/3n5i4wnv6do2g
