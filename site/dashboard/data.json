@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T08:04",
+  "updated": "2026-12-30T17:35",
   "goals": {
     "label": "Month 2 \u2014 Convert the audience we built",
     "end": "2026-08-27",
@@ -137,7 +137,7 @@
   "instagram": {
     "connected": true,
     "followers": 1,
-    "media": 841
+    "media": 843
   },
   "email": {
     "subscribers": 165
@@ -172,8 +172,8 @@
     },
     "cloudflare": {
       "pageviews_daily": 755,
-      "pageviews_weekly": 6058,
-      "pageviews_monthly": 24977
+      "pageviews_weekly": 6357,
+      "pageviews_monthly": 25276
     },
     "total_clicks": 0,
     "total_impressions": 6,
@@ -190,9 +190,9 @@
     },
     "tiktok": {
       "name": "bookedjob",
-      "posts": 54,
+      "posts": 55,
       "views": 21,
-      "reactions": 0,
+      "reactions": 6,
       "comments": 0,
       "engagement_rate": 0
     },
@@ -446,7 +446,7 @@
       "unit": "posts",
       "grade": "B",
       "group": "social",
-      "views": 504,
+      "views": 523,
       "followers": 1
     },
     {
@@ -487,12 +487,12 @@
     {
       "name": "Bluesky",
       "status": "live",
-      "count": 42,
+      "count": 43,
       "unit": "posts",
       "followers": 431,
       "grade": "A",
       "group": "social",
-      "likes": 21
+      "likes": 19
     },
     {
       "name": "Mastodon",
@@ -553,9 +553,9 @@
       "status": "live",
       "count": 85,
       "unit": "videos (Buffer)",
-      "stat": "21 views \u00b7 0 reactions",
+      "stat": "21 views \u00b7 6 reactions",
       "views": 21,
-      "likes": 0,
+      "likes": 6,
       "grade": "B",
       "group": "social"
     },
@@ -599,7 +599,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 16
+        "count": 18
       },
       {
         "type": "Polls",
@@ -629,7 +629,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 16
+        "count": 18
       },
       {
         "type": "Long video",
@@ -685,7 +685,7 @@
       {
         "type": "Native video",
         "status": "live",
-        "count": 50
+        "count": 51
       },
       {
         "type": "Articles",
@@ -716,12 +716,12 @@
       {
         "type": "Posts",
         "status": "live",
-        "count": 42
+        "count": 43
       },
       {
         "type": "Video",
         "status": "live",
-        "count": 66
+        "count": 67
       }
     ],
     "Mastodon": [
@@ -780,7 +780,7 @@
       {
         "type": "Video",
         "status": "live",
-        "count": 3
+        "count": 4
       }
     ]
   },
@@ -822,7 +822,7 @@
     }
   ],
   "funnel": {
-    "reach": 33864,
+    "reach": 33899,
     "engagement": 8,
     "audience": 622,
     "cr_clicks": 280
@@ -831,7 +831,7 @@
     "audience": 10,
     "engagement": 6,
     "email": 0,
-    "reach": 140
+    "reach": 175
   },
   "mafia": {
     "metrics": [
@@ -847,7 +847,7 @@
       },
       {
         "label": "Total Posts",
-        "value": 1778,
+        "value": 1779,
         "grade": "A"
       },
       {

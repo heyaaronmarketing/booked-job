@@ -12,12 +12,13 @@
       "card-ftc",
       "card-stars",
       "card-ai",
-      "card-anon98"
+      "card-anon98",
+      "card-missedcall"
     ],
-    "last_iso": "2026-12-30T08:19:34",
+    "last_iso": "2026-12-30T17:48:23",
     "day": {
       "date": "2026-12-30",
-      "count": 1
+      "count": 2
     }
   },
   "ig": {
@@ -34,12 +35,13 @@
     "posted": [
       "card-cpbj",
       "card-angi",
-      "card-reviews"
+      "card-reviews",
+      "card-rev-plumb"
     ],
-    "last_iso": "2026-12-30T08:19:34",
+    "last_iso": "2026-12-30T17:48:23",
     "day": {
       "date": "2026-12-30",
-      "count": 1
+      "count": 2
     }
   }
 }

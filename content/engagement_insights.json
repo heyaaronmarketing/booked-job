@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-30T08:04",
+  "generated": "2026-12-30T17:35",
   "min_views_for_rank": 20,
   "channels": {
     "FB Reels": {
       "posts": 25,
-      "views": 7770,
+      "views": 7729,
       "engagements": 7,
       "er": 0.09
     },
@@ -17,8 +17,8 @@
     "TikTok": {
       "posts": 1,
       "views": 21,
-      "engagements": 0,
-      "er": 0.0
+      "engagements": 6,
+      "er": 28.57
     }
   },
   "post_count": 51,
@@ -109,30 +109,18 @@
     },
     {
       "channel": "FB Reels",
-      "id": "1743347390803129",
-      "caption": "The 90-day review system \u2014 the full breakdown's on the pod. Free playbook: https://booked-job.com \ud83d\udc47\n\n\u2795 Follow \u2014 we do this every day. Your p",
-      "views": 214,
+      "id": "3577168215799382",
+      "caption": "Never buy fake reviews \u2014 here's why \u2014 the full breakdown's on the pod. Free playbook: https://booked-job.com \ud83d\udc47\n\n\u2795 Follow \u2014 we do this every ",
+      "views": 165,
       "reactions": 0,
       "comments": 0,
       "shares": 0,
       "engagements": 0,
       "er": 0.0,
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     }
   ],
   "bottom": [
-    {
-      "channel": "FB Reels",
-      "id": "1583510426978114",
-      "caption": "You can't fix marketing you don't track. Put a different number or QR code on every truck, sign, and ad. Guessing is how you burn $10k a yea",
-      "views": 206,
-      "reactions": 0,
-      "comments": 0,
-      "shares": 0,
-      "engagements": 0,
-      "er": 0.0,
-      "date": "2026-12-18"
-    },
     {
       "channel": "FB Reels",
       "id": "1888981342296437",
@@ -216,6 +204,18 @@
       "engagements": 0,
       "er": 0.0,
       "date": "2026-12-22"
+    },
+    {
+      "channel": "FB Reels",
+      "id": "1183130414598345",
+      "caption": "Angi sells your \"lead\" to a dozen guys, then you race to the bottom on price. Here's the real cost per booked job \u2014 full breakdown + a free ",
+      "views": 69,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagements": 0,
+      "er": 0.0,
+      "date": "2026-12-23"
     }
   ],
   "note": "ER = (reactions+comments+shares)/views, %. 'top' = hooks that earned a reaction when seen; feed these patterns into new posts. Everything near 0 = reach without resonance (content problem)."

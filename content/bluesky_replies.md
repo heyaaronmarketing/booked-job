@@ -2,6 +2,9 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@fieldgatesapp.bsky.social**: Verification video rejected, no storefront? Skip the sign. Film a nearby street sign, your tools and a permit in your business name.
+  → https://bsky.app/profile/fieldgatesapp.bsky.social/post/3n5vfvqve4a2m
+
 - **@bizfuel.bsky.social**: Tired of guessing which leads are actually worth paying for?  
 
 Here is a quick reality check for 2026:  
@@ -189,6 +192,3 @@ AI answers draw on your website, your Google listing and what other sites say ab
 
 #cleaning #electrician #handyman #painter #themeforest #wordpress #business #plumber #building #corporate #maintenance #con
   → https://bsky.app/profile/stylelib.org/post/3n5lf43c3su26
-
-- **@steadyporch.bsky.social**: 687 five-star reviews and no website on Google. Here's a sample mobile preview we built for American Eagle Electric (sample only, not their official site) — reviews, services & tap-to-call up front. W
-  → https://bsky.app/profile/steadyporch.bsky.social/post/3n5lfutde6c2e
