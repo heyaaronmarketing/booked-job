@@ -2,6 +2,14 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@bizfuel.bsky.social**: Tired of guessing which leads are actually worth paying for?  
+
+Here is a quick reality check for 2026:  
+
+Owned digital (website, local SEO for contractors, Google Business Profile):  
+- Cost per lea
+  → https://bsky.app/profile/bizfuel.bsky.social/post/3n5m7ovas5l2a
+
 - **@kazwan.bsky.social**: Electrical Contractor Content Marketing for AI Visibility: DFY Service Updated
 
 Northern Media Services announces an update to Eightavision, a "done-fo...
@@ -184,10 +192,3 @@ AI answers draw on your website, your Google listing and what other sites say ab
 
 - **@steadyporch.bsky.social**: 687 five-star reviews and no website on Google. Here's a sample mobile preview we built for American Eagle Electric (sample only, not their official site) — reviews, services & tap-to-call up front. W
   → https://bsky.app/profile/steadyporch.bsky.social/post/3n5lfutde6c2e
-
-- **@stylelib.org**: Homlane – Multipurpose Servicing And Repairing WordPress Theme
-
- https://stylelib.org/?p=431774 
-
-#cleaning #electrician #handyman #painter #plumbing #remodeling #roofing #themeforest #wordpress #busi
-  → https://bsky.app/profile/stylelib.org/post/3n5m7wcyi7a26
