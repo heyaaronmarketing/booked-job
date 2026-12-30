@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T23:26:53Z",
+  "updated": "2026-12-30T06:00:30Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -78,17 +78,17 @@
     "tags": [
       {
         "tag": "#contractors",
-        "uses": 28,
+        "uses": 27,
         "link": "https://mastodon.social/tags/contractors"
       },
       {
         "tag": "#homeimprovement",
-        "uses": 24,
+        "uses": 22,
         "link": "https://mastodon.social/tags/homeimprovement"
       },
       {
         "tag": "#hvac",
-        "uses": 18,
+        "uses": 16,
         "link": "https://mastodon.social/tags/hvac"
       },
       {
@@ -98,13 +98,8 @@
       },
       {
         "tag": "#hvacr",
-        "uses": 7,
+        "uses": 6,
         "link": "https://mastodon.social/tags/hvacr"
-      },
-      {
-        "tag": "#contractor",
-        "uses": 7,
-        "link": "https://mastodon.social/tags/contractor"
       },
       {
         "tag": "#HVACControls",
@@ -112,14 +107,14 @@
         "link": "https://mastodon.social/tags/HVACControls"
       },
       {
-        "tag": "#smallbusinessowners",
-        "uses": 3,
-        "link": "https://mastodon.social/tags/smallbusinessowners"
+        "tag": "#contractor",
+        "uses": 6,
+        "link": "https://mastodon.social/tags/contractor"
       },
       {
-        "tag": "#roofing",
+        "tag": "#smallbusinessowners",
         "uses": 2,
-        "link": "https://mastodon.social/tags/roofing"
+        "link": "https://mastodon.social/tags/smallbusinessowners"
       },
       {
         "tag": "#HVACStub",
@@ -132,9 +127,14 @@
         "link": "https://mastodon.social/tags/hvacthefinalfrontier"
       },
       {
-        "tag": "#ContractorInvoicing",
+        "tag": "#roofing",
         "uses": 1,
-        "link": "https://mastodon.social/tags/ContractorInvoicing"
+        "link": "https://mastodon.social/tags/roofing"
+      },
+      {
+        "tag": "#handyman",
+        "uses": 1,
+        "link": "https://mastodon.social/tags/handyman"
       }
     ],
     "accounts": [
@@ -155,7 +155,7 @@
       },
       {
         "handle": "@homeassistant@fosstodon.org",
-        "followers": 24149,
+        "followers": 24148,
         "link": "https://fosstodon.org/@homeassistant"
       },
       {
@@ -165,7 +165,7 @@
       },
       {
         "handle": "@home-page-newyorktimes@flipboard.com",
-        "followers": 8443,
+        "followers": 8441,
         "link": "https://flipboard.com/@newyorktimes/home-page-91uottdbz"
       },
       {
@@ -185,7 +185,7 @@
       },
       {
         "handle": "@Noshir",
-        "followers": 734,
+        "followers": 733,
         "link": "https://mastodon.social/@Noshir"
       }
     ]
@@ -201,28 +201,28 @@
     {
       "handle": "@hungcontractor.bsky.social",
       "display": "Hung contractor",
-      "followers": 8716,
+      "followers": 8717,
       "desc": "…",
       "link": "https://bsky.app/profile/hungcontractor.bsky.social"
     },
     {
       "handle": "@hndymn.bsky.social",
       "display": "HandymanNick",
-      "followers": 4453,
+      "followers": 4454,
       "desc": "Married pig faggot growing its hole, spreading some love and ffinding its tribe| 18+ | FF | piss | cum | big toys | big ",
       "link": "https://bsky.app/profile/hndymn.bsky.social"
     },
     {
       "handle": "@sbaer28.bsky.social",
       "display": "S Baer",
-      "followers": 3819,
+      "followers": 3820,
       "desc": "Mom | competitive intelligence consultant | lover of farmers and small business owners | dog, cat, rabbit, and snake own",
       "link": "https://bsky.app/profile/sbaer28.bsky.social"
     },
     {
       "handle": "@john-is-naked.bsky.social",
       "display": "Handyman John",
-      "followers": 2322,
+      "followers": 2325,
       "desc": "I'm working on my bucket list project.   I'm trying to video myself Cumming in 100 different places.   I plan to post th",
       "link": "https://bsky.app/profile/john-is-naked.bsky.social"
     },
@@ -236,7 +236,7 @@
     {
       "handle": "@cocksroade.bsky.social",
       "display": "Handyman",
-      "followers": 1947,
+      "followers": 1946,
       "desc": "In Palm Springs  February -March ish Hit me up  if you need a handyman work in the future.    Also  started Loveseat . A",
       "link": "https://bsky.app/profile/cocksroade.bsky.social"
     },
@@ -271,7 +271,7 @@
     {
       "handle": "@thebarehandyman.bsky.social",
       "display": "The Bare Handyman",
-      "followers": 755,
+      "followers": 756,
       "desc": "professional handyman",
       "link": "https://bsky.app/profile/thebarehandyman.bsky.social"
     },

@@ -2,6 +2,43 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@kazwan.bsky.social**: Electrical Contractor Content Marketing for AI Visibility: DFY Service Updated
+
+Northern Media Services announces an update to Eightavision, a "done-fo...
+
+https://ohsem.me/2026/12/electrical-contract
+  → https://bsky.app/profile/kazwan.bsky.social/post/3n57unwsair2l
+
+- **@handle.invalid**: Contractor states: "I'm paying too much for Google Ads." Maybe. Read 20 of your search terms first and count how many you'd want to answer the phone for. What's yours?
+
+Chris Heidlebaugh | Digital Mar
+  → https://bsky.app/profile/handle.invalid/post/3n5qtdx7vws2r
+
+- **@sarkisz.bsky.social**: What have you built? Statistically speaking you're a wagecuck or at best an HVAC business owner like the people who stormed the capitol on January 6th
+  → https://bsky.app/profile/sarkisz.bsky.social/post/3mybbospbzs2x
+
+- **@rutherfordsource.bsky.social**: Retrofitting Older Commercial HVAC Systems: What's the ROI on Aging Equipment Upgrades?- https://rutherfordsource.com/retrofitting-older-commercial-hvac-systems-whats-the-roi-on-aging-equipment-upgrad
+  → https://bsky.app/profile/rutherfordsource.bsky.social/post/3n2t32mvobn2e
+
+- **@leadvalets.bsky.social**: An HVAC owner reviews a maintenance plan while a technician is between calls. The customer asks, “Does this cover both visits, or is that extra?”
+
+If the answer takes a minute to explain, the plan may
+  → https://bsky.app/profile/leadvalets.bsky.social/post/3n5dpavajmt2u
+
+- **@extremecdnliberal.bsky.social**: Former spy chiefs warn #Carney to tread carefully with new FOREIGN SPY SERVICE
+Yeah, because the rest of the world isn’t used to Canada being in the know …
+
+Anyone who’s insecure about this has someth
+  → https://bsky.app/profile/extremecdnliberal.bsky.social/post/3n4hbitl4wk2p
+
+- **@babayaga25.bsky.social**: Sure. But you could say that about any company in a high demand field.
+
+"Don't use this service because the business might become a monopoly eventually" isn't going to seriously dissuade anyone in dem
+  → https://bsky.app/profile/babayaga25.bsky.social/post/3n4xp2264ws22
+
+- **@betabound.bsky.social**: Verizon is testing a new AI receptionist for small businesses that answers calls, books appointments, and captures leads. Run a trade or field-service business on Verizon Business? Click here to apply
+  → https://bsky.app/profile/betabound.bsky.social/post/3n5rew4cwis2i
+
 - **@lisalarue.bsky.social**: This whole business is sketch!!https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading?renderPlatform=nprone_ios&unified=true
   → https://bsky.app/profile/lisalarue.bsky.social/post/3n5tgbcsbws2x
 
@@ -154,44 +191,3 @@ AI answers draw on your website, your Google listing and what other sites say ab
 
 #cleaning #electrician #handyman #painter #plumbing #remodeling #roofing #themeforest #wordpress #busi
   → https://bsky.app/profile/stylelib.org/post/3n5m7wcyi7a26
-
-- **@alamancepulse.bsky.social**: Up to 250 HVAC/plumbing trades jobs are planned just over the Alamance line: employee-owned SPC Mechanical is taking over the former Prepac plant in Whitsett (Guilford Co.), adding to its Elon shop. D
-  → https://bsky.app/profile/alamancepulse.bsky.social/post/3n5lqhuc3gn2k
-
-- **@kazwan.bsky.social**: Roofing Contractor Marketing Plan With Revenue Projections: Service Announced
-
-Roofing contractors can now access a customized 12-month marketing plan f...
-
-https://ohsem.me/2026/12/roofing-contractor
-  → https://bsky.app/profile/kazwan.bsky.social/post/3n4ncmlkcgh2w
-
-- **@dynasum.bsky.social**: What happens when AI agents move from answering questions to running business processes?
-Explore how Dynamics 365 and Microsoft Copilot are reshaping sales, finance, procurement and field service, wit
-  → https://bsky.app/profile/dynasum.bsky.social/post/3n56gsdqad22c
-
-- **@citizenptnewsnj.bsky.social**: The Elizabeth City Council is set to tackle a staggering $375.2 million budget and crucial city contracts at their upcoming meeting—what's on the line for residents? 
-
-Click to read more!
-
-#ElizabethU
-  → https://bsky.app/profile/citizenptnewsnj.bsky.social/post/3n5j3f4m5j72l
-
-- **@sakibquraisheseo.bsky.social**: Try asking ChatGPT 'who's the best electrician in Denver?' and see who it names.
-
-For more and more buyers, that answer is the shortlist. Checking a handful of real customer questions every month show
-  → https://bsky.app/profile/sakibquraisheseo.bsky.social/post/3n4ibp2jfri2l
-
-- **@schlumbrechtselec.bsky.social**: Looking for electrical work for your business? Schlumbrecht's Electric provides Commercial electrician services in New Orleans, LA, and nearby areas. We handle commercial electrical needs with care an
-  → https://bsky.app/profile/schlumbrechtselec.bsky.social/post/3n5czmvt2b22g
-
-- **@tikssssnet.bsky.social**: Emergency Call-Outs vs. Planned Electrical Work: What's Reasonable?
-
-When an RCD keeps tripping at night, it's easy to panic-book the first result you see. For non-urgent jobs, checking Local Trades R
-  → https://bsky.app/profile/tikssssnet.bsky.social/post/3n5d664qenc2c
-
-- **@stylelib.org**: Konstruct – Construction, Building WordPress Theme
-
- https://stylelib.org/?p=322580 
-
-#electrician #remodeling #renovation #themeforest #visualcomposer #wordpress #architecture #business #building #en
-  → https://bsky.app/profile/stylelib.org/post/3n5eojlnyr42l
