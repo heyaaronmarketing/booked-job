@@ -128,12 +128,13 @@
       "bj-track",
       "ad-arctic",
       "ad-pauls",
-      "ad-summit"
+      "ad-summit",
+      "clip-porno2"
     ],
-    "last_iso": "2026-12-30T17:46:52",
+    "last_iso": "2026-12-30T19:49:20",
     "day": {
       "date": "2026-12-30",
-      "count": 2
+      "count": 3
     }
   },
   "linkedin": {
@@ -189,12 +190,13 @@
       "bj-gbp",
       "bj-track",
       "ad-arctic",
-      "ad-pauls"
+      "ad-pauls",
+      "ad-summit"
     ],
-    "last_iso": "2026-12-30T17:46:52",
+    "last_iso": "2026-12-30T19:49:20",
     "day": {
       "date": "2026-12-30",
-      "count": 2
+      "count": 3
     }
   },
   "facebook": {
@@ -225,12 +227,13 @@
   },
   "bluesky": {
     "posted": [
-      "pod-ep03-verdict"
+      "pod-ep03-verdict",
+      "pod-ep03-track"
     ],
-    "last_iso": "2026-12-30T17:46:52",
+    "last_iso": "2026-12-30T19:49:20",
     "day": {
       "date": "2026-12-30",
-      "count": 2
+      "count": 3
     }
   },
   "telegram": {
@@ -254,12 +257,13 @@
       "pod-ep03-track",
       "pod-ep03-exclusive",
       "pod-ep03-channels",
-      "pod-ep03-trap"
+      "pod-ep03-trap",
+      "pod-ep03-lie"
     ],
-    "last_iso": "2026-12-30T17:46:52",
+    "last_iso": "2026-12-30T19:49:20",
     "day": {
       "date": "2026-12-30",
-      "count": 2
+      "count": 3
     }
   }
 }

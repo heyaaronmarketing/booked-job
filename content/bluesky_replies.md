@@ -2,6 +2,50 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@fieldagentai.bsky.social**: 2:17 am. The puppy has the keys. The human has one phone call.
+
+FieldAgent answers for the locksmith and emails over the details.
+
+Get an AI receptionist for your business. Join for free
+https://field
+  → https://bsky.app/profile/fieldagentai.bsky.social/post/3n5w4mt4lvk2l
+
+- **@we-run-ads.bsky.social**: Roofing owners: who actually wins the job?
+
+Not the best-reviewed roofer. Not the cheapest. Over 40% of roofing leads go to the FIRST contractor who responds.
+
+Fix: an instant reply the second a homeo
+  → https://bsky.app/profile/we-run-ads.bsky.social/post/3n4py34wtck2h
+
+- **@rexautomaton.bsky.social**: Why hasn't this roofer grown in ten years? Every estimate goes through the owner. An auto text says "we got your request." Ours keeps talking until the estimate is booked. For an HVAC contractor: afte
+  → https://bsky.app/profile/rexautomaton.bsky.social/post/3n4sccogxca2s
+
+- **@leadvalets.bsky.social**: Grow your contracting business with practical, straightforward sales and marketing advice from Jonathan Floyd, founder and president of LeadValets, with 35 years of sales and marketing experience.
+
+vi
+  → https://bsky.app/profile/leadvalets.bsky.social/post/3n5vszkbsfe2g
+
+- **@dynasum.bsky.social**: What happens when AI agents move from answering questions to running business processes?
+Explore how Dynamics 365 and Microsoft Copilot are reshaping sales, finance, procurement and field service, wit
+  → https://bsky.app/profile/dynasum.bsky.social/post/3n56gsdqad22c
+
+- **@citizenptnewsnj.bsky.social**: The Elizabeth City Council is set to tackle a staggering $375.2 million budget and crucial city contracts at their upcoming meeting—what's on the line for residents? 
+
+Click to read more!
+
+#ElizabethU
+  → https://bsky.app/profile/citizenptnewsnj.bsky.social/post/3n5j3f4m5j72l
+
+- **@stylelib.org**: Homlane – Multipurpose Servicing And Repairing WordPress Theme
+
+ https://stylelib.org/?p=431774 
+
+#cleaning #electrician #handyman #painter #plumbing #remodeling #roofing #themeforest #wordpress #busi
+  → https://bsky.app/profile/stylelib.org/post/3n5m7wcyi7a26
+
+- **@websitebuilders.bsky.social**: Your landscaping/roofing/plumbing business doesn't need a fancy website. You need one that answers phones. We build sites with AI chatbots that qualify leads 24/7, rank on Google, and send you actual 
+  → https://bsky.app/profile/websitebuilders.bsky.social/post/3n5tugsj62n2o
+
 - **@fieldgatesapp.bsky.social**: Verification video rejected, no storefront? Skip the sign. Film a nearby street sign, your tools and a permit in your business name.
   → https://bsky.app/profile/fieldgatesapp.bsky.social/post/3n5vfvqve4a2m
 
@@ -155,40 +199,3 @@ https://roofingleadscompany.com/audit?utm_source=bluesky&utm_medium=social&u
 
 #constructor #handyman #painter #plumbing #remodeling #renovation #roofing #sitetemplates #template #themeforest #business #plumber #corpo
   → https://bsky.app/profile/stylelib.org/post/3n5m4kzqugt26
-
-- **@websitebuilders.bsky.social**: Your landscaping/roofing/plumbing business deserves a website that actually converts. We handle the whole thing: SEO, AI chatbot answering calls 24/7, booking automations. Result? More qualified leads
-  → https://bsky.app/profile/websitebuilders.bsky.social/post/3n5md22cp2p22
-
-- **@stylelib.org**: The Qlean – Housekeeping  Cleaning Company WordPress Theme
-
- https://stylelib.org/?p=95925 
-
-#cleaning #electrician #handyman #plumbing #renovation #service #themeforest #themerex #wordpress #agency #
-  → https://bsky.app/profile/stylelib.org/post/3n4meonv2hf2w
-
-- **@rootkeep.family**: Who owns what in your family business? In RootKeep’s Companies module, keep shareholders, roles, assets and open questions together.
-
-The Murphys are fictional. AI illustration and real demo screens.
-
-  → https://bsky.app/profile/rootkeep.family/post/3n4mrsqiv22l5
-
-- **@flagstaffspotlight.bsky.social**: What does one business per category mean on our Flagstaff card? Only 1 plumber, 1 cleaner, 1 electrician. No competitor next to your ad.
-  → https://bsky.app/profile/flagstaffspotlight.bsky.social/post/3n4o5katqgz2l
-
-- **@localify.uk**: If someone asked ChatGPT for a good roofer, electrician or solicitor near you, would it name your business?
-
-AI answers draw on your website, your Google listing and what other sites say about you. Wh
-  → https://bsky.app/profile/localify.uk/post/3n4pi5wlb5c2h
-
-- **@managednerds.tech**: Same "electrician near me" search in Martinez and North Augusta: two different lists. Distance you can't change. Your Business Profile, service areas and matching listings you can: https://www.managed
-  → https://bsky.app/profile/managednerds.tech/post/3n4qiuslvr52i
-
-- **@bivincoelectric.bsky.social**: ⚡🔧 What's the Difference Between a Commercial and Industrial Electrician? Explains key differences in job responsibilities, work environments, electrical systems, specialized skills. #CommercialElectr
-  → https://bsky.app/profile/bivincoelectric.bsky.social/post/3n4z2my4ugc2f
-
-- **@stylelib.org**: Cleaning – Purify Service WordPress Theme
-
- https://stylelib.org/?p=133827 
-
-#cleaning #electrician #handyman #painter #themeforest #wordpress #business #plumber #building #corporate #maintenance #con
-  → https://bsky.app/profile/stylelib.org/post/3n5lf43c3su26

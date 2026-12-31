@@ -55,13 +55,22 @@
       "id": "bluesky-q0",
       "platform": "Bluesky",
       "emoji": "🦋",
+      "task": "Reply to @fieldgatesapp.bsky.social: “Verification video rejected, no storefront? Skip the sign. Film a nearby street sign, your…”",
+      "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
+      "link": "https://bsky.app/profile/fieldgatesapp.bsky.social/post/3n5vfvqve4a2m",
+      "est": "2 min"
+    },
+    {
+      "id": "bluesky-q1",
+      "platform": "Bluesky",
+      "emoji": "🦋",
       "task": "Reply to @bizfuel.bsky.social: “Tired of guessing which leads are actually worth paying for?    Here is a quick reality ch…”",
       "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
       "link": "https://bsky.app/profile/bizfuel.bsky.social/post/3n5m7ovas5l2a",
       "est": "2 min"
     },
     {
-      "id": "bluesky-q1",
+      "id": "bluesky-q2",
       "platform": "Bluesky",
       "emoji": "🦋",
       "task": "Reply to @kazwan.bsky.social: “Electrical Contractor Content Marketing for AI Visibility: DFY Service Updated  Northern M…”",
@@ -70,7 +79,7 @@
       "est": "2 min"
     },
     {
-      "id": "bluesky-q2",
+      "id": "bluesky-q3",
       "platform": "Bluesky",
       "emoji": "🦋",
       "task": "Reply to @handle.invalid: “Contractor states: \"I'm paying too much for Google Ads.\" Maybe. Read 20 of your search ter…”",
@@ -79,21 +88,12 @@
       "est": "2 min"
     },
     {
-      "id": "bluesky-q3",
+      "id": "bluesky-q4",
       "platform": "Bluesky",
       "emoji": "🦋",
       "task": "Reply to @sarkisz.bsky.social: “What have you built? Statistically speaking you're a wagecuck or at best an HVAC business …”",
       "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
       "link": "https://bsky.app/profile/sarkisz.bsky.social/post/3mybbospbzs2x",
-      "est": "2 min"
-    },
-    {
-      "id": "bluesky-q4",
-      "platform": "Bluesky",
-      "emoji": "🦋",
-      "task": "Reply to @rutherfordsource.bsky.social: “Retrofitting Older Commercial HVAC Systems: What's the ROI on Aging Equipment Upgrades?- h…”",
-      "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
-      "link": "https://bsky.app/profile/rutherfordsource.bsky.social/post/3n2t32mvobn2e",
       "est": "2 min"
     },
     {
