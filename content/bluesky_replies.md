@@ -2,6 +2,15 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@wealthroomwire.bsky.social**: Good morning, Asia: top 5 stories
+
+1. Trump signs ban on prediction market death bets (Business Insider)
+2. Santa Rally Meets S&P 500 Death Cross for the First Time Ever: Here's What Could Happen Next
+  → https://bsky.app/profile/wealthroomwire.bsky.social/post/3n5wevnbm5d2g
+
+- **@websitebuilders.bsky.social**: Your landscaping/roofing/plumbing business deserves a website that actually converts. We handle the whole thing: SEO, AI chatbot answering calls 24/7, booking automations. Result? More qualified leads
+  → https://bsky.app/profile/websitebuilders.bsky.social/post/3n5md22cp2p22
+
 - **@fieldagentai.bsky.social**: 2:17 am. The puppy has the keys. The human has one phone call.
 
 FieldAgent answers for the locksmith and emails over the details.
@@ -187,15 +196,3 @@ Jon Broce of MHI Roofing makes $1,000 a day on an eight-man replacement crew and
 
 #painting #remodeling #renovation #roofing #smartdatasoft #themeforest #wordpress #business #corporate #maintenance 
   → https://bsky.app/profile/stylelib.org/post/3n5j6oxkt2i2e
-
-- **@roofingleadshq.bsky.social**: Multiple Google Business Profiles for one roofing shop? We say one profile, many city pages. How many cities do you cover?
-
-https://roofingleadscompany.com/audit?utm_source=bluesky&utm_medium=social&u
-  → https://bsky.app/profile/roofingleadshq.bsky.social/post/3n5m2opmovq2p
-
-- **@stylelib.org**: Plumbing Spl HTML Template
-
- https://stylelib.org/?p=325385 
-
-#constructor #handyman #painter #plumbing #remodeling #renovation #roofing #sitetemplates #template #themeforest #business #plumber #corpo
-  → https://bsky.app/profile/stylelib.org/post/3n5m4kzqugt26

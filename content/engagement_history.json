@@ -1038,5 +1038,25 @@
         "er": 28.57
       }
     }
+  },
+  {
+    "date": "2026-12-31",
+    "channels": {
+      "FB Reels": {
+        "views": 7808,
+        "engagements": 7,
+        "er": 0.09
+      },
+      "YT Shorts": {
+        "views": 371,
+        "engagements": 26,
+        "er": 7.01
+      },
+      "TikTok": {
+        "views": 21,
+        "engagements": 6,
+        "er": 28.57
+      }
+    }
   }
 ]
