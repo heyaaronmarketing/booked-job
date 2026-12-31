@@ -2,6 +2,13 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@stylelib.org**: Renovation – Repair Service, Home Maintenance Elementor WP Theme
+
+ https://themes.stylelib.org/?p=5337 
+
+#building #business #company #construction #constructor #contractor #corporate #electrician #in
+  → https://bsky.app/profile/stylelib.org/post/3n5u4iq72262s
+
 - **@wealthroomwire.bsky.social**: Good morning, Asia: top 5 stories
 
 1. Trump signs ban on prediction market death bets (Business Insider)
@@ -189,10 +196,3 @@ Chris Heidlebaug
 
 Jon Broce of MHI Roofing makes $1,000 a day on an eight-man replacement crew and $3,000 a day on a two-man repair crew. When five other roofers refuse the repair
   → https://bsky.app/profile/roofingsuccess.bsky.social/post/3n5izhp3wc42d
-
-- **@stylelib.org**: Shelder – Roofing Services WordPress Theme + RTL
-
- https://stylelib.org/?p=219301 
-
-#painting #remodeling #renovation #roofing #smartdatasoft #themeforest #wordpress #business #corporate #maintenance 
-  → https://bsky.app/profile/stylelib.org/post/3n5j6oxkt2i2e
