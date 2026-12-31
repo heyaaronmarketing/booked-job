@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T11:49",
+  "updated": "2026-12-31T17:26",
   "goals": {
     "label": "Month 2 \u2014 Convert the audience we built",
     "end": "2026-08-27",
@@ -137,7 +137,7 @@
   "instagram": {
     "connected": true,
     "followers": 1,
-    "media": 844
+    "media": 846
   },
   "email": {
     "subscribers": 165
@@ -172,8 +172,8 @@
     },
     "cloudflare": {
       "pageviews_daily": 711,
-      "pageviews_weekly": 6084,
-      "pageviews_monthly": 25914
+      "pageviews_weekly": 6268,
+      "pageviews_monthly": 26098
     },
     "total_clicks": 0,
     "total_impressions": 7,
@@ -190,7 +190,7 @@
     },
     "tiktok": {
       "name": "bookedjob",
-      "posts": 55,
+      "posts": 57,
       "views": 21,
       "reactions": 6,
       "comments": 0,
@@ -446,7 +446,7 @@
       "unit": "posts",
       "grade": "B",
       "group": "social",
-      "views": 529,
+      "views": 533,
       "followers": 1
     },
     {
@@ -487,9 +487,9 @@
     {
       "name": "Bluesky",
       "status": "live",
-      "count": 46,
+      "count": 47,
       "unit": "posts",
-      "followers": 431,
+      "followers": 432,
       "grade": "A",
       "group": "social",
       "likes": 18
@@ -599,7 +599,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 4
+        "count": 6
       },
       {
         "type": "Polls",
@@ -629,7 +629,7 @@
       {
         "type": "Stories",
         "status": "live",
-        "count": 4
+        "count": 6
       },
       {
         "type": "Long video",
@@ -685,7 +685,7 @@
       {
         "type": "Native video",
         "status": "live",
-        "count": 53
+        "count": 54
       },
       {
         "type": "Articles",
@@ -716,12 +716,12 @@
       {
         "type": "Posts",
         "status": "live",
-        "count": 46
+        "count": 47
       },
       {
         "type": "Video",
         "status": "live",
-        "count": 2
+        "count": 3
       }
     ],
     "Mastodon": [
@@ -780,7 +780,7 @@
       {
         "type": "Video",
         "status": "live",
-        "count": 6
+        "count": 7
       }
     ]
   },
@@ -822,16 +822,16 @@
     }
   ],
   "funnel": {
-    "reach": 33978,
+    "reach": 33983,
     "engagement": 8,
-    "audience": 622,
+    "audience": 623,
     "cr_clicks": 282
   },
   "trends": {
-    "audience": 9,
+    "audience": 10,
     "engagement": 6,
     "email": 0,
-    "reach": 304
+    "reach": 309
   },
   "mafia": {
     "metrics": [
@@ -847,7 +847,7 @@
       },
       {
         "label": "Total Posts",
-        "value": 1782,
+        "value": 1783,
         "grade": "A"
       },
       {
@@ -857,7 +857,7 @@
       },
       {
         "label": "Audience Size",
-        "value": 622,
+        "value": 623,
         "grade": "B"
       },
       {
@@ -867,6 +867,6 @@
       }
     ],
     "overall": "B",
-    "summary": "Strong. 622 audience and 282 clicks to Consent Resolve \u2014 this is working. To hit an A: scale the winning channels, push reach (ads + video), and fix the funnel's weakest stage."
+    "summary": "Strong. 623 audience and 282 clicks to Consent Resolve \u2014 this is working. To hit an A: scale the winning channels, push reach (ads + video), and fix the funnel's weakest stage."
   }
 }
