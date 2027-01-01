@@ -1063,7 +1063,7 @@
     "date": "2027-01-01",
     "channels": {
       "FB Reels": {
-        "views": 7927,
+        "views": 7787,
         "engagements": 7,
         "er": 0.09
       },
@@ -1073,9 +1073,9 @@
         "er": 7.01
       },
       "TikTok": {
-        "views": 21,
-        "engagements": 6,
-        "er": 28.57
+        "views": 17,
+        "engagements": 0,
+        "er": 0.0
       }
     }
   }

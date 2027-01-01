@@ -2,6 +2,9 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@dsmhomeservices.bsky.social**: Own a home-service business in the Des Moines area? Basic listings in our directory are free. Request a listing or correct your details here: dsm-home-services-directory.pages.dev/request-list... #Des
+  → https://bsky.app/profile/dsmhomeservices.bsky.social/post/3n5tubqmbx22u
+
 - **@curiousramble.bsky.social**: Which career paths lead into the skilled trades? Curious Ramble explores nine careers, their pay and how to start.
 youtu.be/XWW7SJFHNKM
 curiousramble.com/women-in-ski...
@@ -189,10 +192,3 @@ The nails used in our cap line are too short and the tar didn’t
 
 Chris Heidlebaug
   → https://bsky.app/profile/handle.invalid/post/3n5eavqtmt42e
-
-- **@stylelib.org**: Rafter – Roofing Services WordPress Theme
-
- https://stylelib.org/?p=901158 
-
-#remodeling #renovation #roofing #themeforest #wordpress #business #corporate #maintenance #construction
-  → https://bsky.app/profile/stylelib.org/post/3n5ni5s3wxe2s

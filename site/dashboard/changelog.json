@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "ts": "2027-01-01T16:20",
+      "kind": "site",
+      "icon": "🌐",
+      "text": "Posted engagement to Bluesky: tools lost tape"
+    },
+    {
       "ts": "2027-01-01T09:58",
       "kind": "site",
       "icon": "🌐",
@@ -1193,12 +1199,6 @@
       "kind": "site",
       "icon": "🌐",
       "text": "Posted engagement to Bluesky: tools borrowed"
-    },
-    {
-      "ts": "2026-11-15T11:10",
-      "kind": "reel",
-      "icon": "🎬",
-      "text": "Published Reel: AI receptionist fail"
     }
   ]
 }
