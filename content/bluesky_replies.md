@@ -2,6 +2,11 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@curiousramble.bsky.social**: Which career paths lead into the skilled trades? Curious Ramble explores nine careers, their pay and how to start.
+youtu.be/XWW7SJFHNKM
+curiousramble.com/women-in-ski...
+  → https://bsky.app/profile/curiousramble.bsky.social/post/3n5yddc2zl22i
+
 - **@stylelib.org**: Renovation – Repair Service, Home Maintenance Elementor WP Theme
 
  https://themes.stylelib.org/?p=5337 
@@ -191,8 +196,3 @@ Chris Heidlebaug
 
 #remodeling #renovation #roofing #themeforest #wordpress #business #corporate #maintenance #construction
   → https://bsky.app/profile/stylelib.org/post/3n5ni5s3wxe2s
-
-- **@roofingsuccess.bsky.social**: Is a roof repair business worth it?
-
-Jon Broce of MHI Roofing makes $1,000 a day on an eight-man replacement crew and $3,000 a day on a two-man repair crew. When five other roofers refuse the repair
-  → https://bsky.app/profile/roofingsuccess.bsky.social/post/3n5izhp3wc42d

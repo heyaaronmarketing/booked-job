@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T23:26:47Z",
+  "updated": "2027-01-01T06:35:13Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -78,17 +78,17 @@
     "tags": [
       {
         "tag": "#contractors",
-        "uses": 39,
+        "uses": 35,
         "link": "https://mastodon.social/tags/contractors"
       },
       {
         "tag": "#homeimprovement",
-        "uses": 32,
+        "uses": 31,
         "link": "https://mastodon.social/tags/homeimprovement"
       },
       {
         "tag": "#hvac",
-        "uses": 21,
+        "uses": 20,
         "link": "https://mastodon.social/tags/hvac"
       },
       {
@@ -117,11 +117,6 @@
         "link": "https://mastodon.social/tags/roofing"
       },
       {
-        "tag": "#smallbusinessowners",
-        "uses": 2,
-        "link": "https://mastodon.social/tags/smallbusinessowners"
-      },
-      {
         "tag": "#HVACStub",
         "uses": 1,
         "link": "https://mastodon.social/tags/HVACStub"
@@ -135,6 +130,11 @@
         "tag": "#PlumbingSetup",
         "uses": 1,
         "link": "https://mastodon.social/tags/PlumbingSetup"
+      },
+      {
+        "tag": "#Electricians",
+        "uses": 1,
+        "link": "https://mastodon.social/tags/Electricians"
       }
     ],
     "accounts": [
@@ -155,7 +155,7 @@
       },
       {
         "handle": "@homeassistant@fosstodon.org",
-        "followers": 24169,
+        "followers": 24167,
         "link": "https://fosstodon.org/@homeassistant"
       },
       {
@@ -194,21 +194,21 @@
     {
       "handle": "@handymanken.bsky.social",
       "display": "Ken",
-      "followers": 10904,
+      "followers": 10905,
       "desc": "A handyman, problem solver, husband, father, grandfather, American, democrat, disappointed person",
       "link": "https://bsky.app/profile/handymanken.bsky.social"
     },
     {
       "handle": "@hungcontractor.bsky.social",
       "display": "Hung contractor",
-      "followers": 8719,
+      "followers": 8720,
       "desc": "…",
       "link": "https://bsky.app/profile/hungcontractor.bsky.social"
     },
     {
       "handle": "@hndymn.bsky.social",
       "display": "HandymanNick",
-      "followers": 4456,
+      "followers": 4457,
       "desc": "Married pig faggot growing its hole, spreading some love and ffinding its tribe| 18+ | FF | piss | cum | big toys | big ",
       "link": "https://bsky.app/profile/hndymn.bsky.social"
     },
@@ -222,7 +222,7 @@
     {
       "handle": "@john-is-naked.bsky.social",
       "display": "Handyman John",
-      "followers": 2358,
+      "followers": 2359,
       "desc": "I'm working on my bucket list project.   I'm trying to video myself Cumming in 100 different places.   I plan to post th",
       "link": "https://bsky.app/profile/john-is-naked.bsky.social"
     },
@@ -243,7 +243,7 @@
     {
       "handle": "@hvac66.bsky.social",
       "display": "William🇨🇦",
-      "followers": 1632,
+      "followers": 1633,
       "desc": "🇨🇦 🍁Windsor Ontario. Worn out service tech. Proud grandpa and lucky husband. Liberal. Manager. Teacher. Vaxed to the max",
       "link": "https://bsky.app/profile/hvac66.bsky.social"
     },
