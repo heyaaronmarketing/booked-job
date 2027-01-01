@@ -55,13 +55,22 @@
       "id": "bluesky-q0",
       "platform": "Bluesky",
       "emoji": "🦋",
+      "task": "Reply to @curiousramble.bsky.social: “Which career paths lead into the skilled trades? Curious Ramble explores nine careers, the…”",
+      "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
+      "link": "https://bsky.app/profile/curiousramble.bsky.social/post/3n5yddc2zl22i",
+      "est": "2 min"
+    },
+    {
+      "id": "bluesky-q1",
+      "platform": "Bluesky",
+      "emoji": "🦋",
       "task": "Reply to @stylelib.org: “Renovation – Repair Service, Home Maintenance Elementor WP Theme   https://themes.stylelib…”",
       "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
       "link": "https://bsky.app/profile/stylelib.org/post/3n5u4iq72262s",
       "est": "2 min"
     },
     {
-      "id": "bluesky-q1",
+      "id": "bluesky-q2",
       "platform": "Bluesky",
       "emoji": "🦋",
       "task": "Reply to @wealthroomwire.bsky.social: “Good morning, Asia: top 5 stories  1. Trump signs ban on prediction market death bets (Bus…”",
@@ -70,7 +79,7 @@
       "est": "2 min"
     },
     {
-      "id": "bluesky-q2",
+      "id": "bluesky-q3",
       "platform": "Bluesky",
       "emoji": "🦋",
       "task": "Reply to @websitebuilders.bsky.social: “Your landscaping/roofing/plumbing business deserves a website that actually converts. We h…”",
@@ -79,21 +88,12 @@
       "est": "2 min"
     },
     {
-      "id": "bluesky-q3",
+      "id": "bluesky-q4",
       "platform": "Bluesky",
       "emoji": "🦋",
       "task": "Reply to @fieldagentai.bsky.social: “2:17 am. The puppy has the keys. The human has one phone call.  FieldAgent answers for the…”",
       "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
       "link": "https://bsky.app/profile/fieldagentai.bsky.social/post/3n5w4mt4lvk2l",
-      "est": "2 min"
-    },
-    {
-      "id": "bluesky-q4",
-      "platform": "Bluesky",
-      "emoji": "🦋",
-      "task": "Reply to @we-run-ads.bsky.social: “Roofing owners: who actually wins the job?  Not the best-reviewed roofer. Not the cheapest…”",
-      "note": "Add genuine value or a question — these are live threads the daemon surfaced.",
-      "link": "https://bsky.app/profile/we-run-ads.bsky.social/post/3n4py34wtck2h",
       "est": "2 min"
     },
     {

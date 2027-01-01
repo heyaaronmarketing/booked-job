@@ -1,21 +1,22 @@
 {
   "mastodon": {
     "posted": [
-      "card-cpbj"
+      "card-cpbj",
+      "card-angi"
     ],
-    "last_iso": "2026-12-31T17:38:42",
+    "last_iso": "2027-01-01T09:58:58",
     "day": {
-      "date": "2026-12-31",
-      "count": 2
+      "date": "2027-01-01",
+      "count": 1
     }
   },
   "ig": {
     "posted": [
       "carousel-leadsites"
     ],
-    "last_iso": "2026-12-31T12:05:21",
+    "last_iso": "2027-01-01T09:58:58",
     "day": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "count": 1
     }
   },
@@ -25,11 +26,12 @@
       "card-angi",
       "card-reviews",
       "card-rev-plumb",
-      "card-rev-roof"
+      "card-rev-roof",
+      "card-rev-elec"
     ],
-    "last_iso": "2026-12-31T12:05:21",
+    "last_iso": "2027-01-01T09:58:58",
     "day": {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "count": 1
     }
   }
