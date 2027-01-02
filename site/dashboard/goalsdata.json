@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T21:24",
+  "generated": "2027-01-02T05:22",
   "period": {
     "start": "2026-07-28",
     "end": "2026-08-27",
@@ -23,7 +23,7 @@
         "cat": "Social",
         "icon": "\ud83d\udce3",
         "label": "Social posts (all channels)",
-        "current": 4,
+        "current": 1,
         "target": 22,
         "status": "red",
         "needs": null
@@ -43,7 +43,7 @@
         "cat": "Traffic",
         "icon": "\ud83c\udf10",
         "label": "Website visits",
-        "current": 829,
+        "current": 1902,
         "target": 40,
         "status": "green",
         "needs": null
@@ -75,7 +75,7 @@
         "cat": "Social",
         "icon": "\ud83d\udce3",
         "label": "Social posts",
-        "current": 28,
+        "current": 25,
         "target": 150,
         "status": "red",
         "needs": null
@@ -105,7 +105,7 @@
         "cat": "Social",
         "icon": "\ud83d\udc65",
         "label": "New followers (all)",
-        "current": 9,
+        "current": 5,
         "target": 120,
         "status": "red",
         "needs": null
@@ -125,7 +125,7 @@
         "cat": "Traffic",
         "icon": "\ud83c\udf10",
         "label": "Website visits",
-        "current": 7736,
+        "current": 7454,
         "target": 300,
         "status": "green",
         "needs": null
@@ -207,7 +207,7 @@
         "cat": "Traffic",
         "icon": "\ud83c\udf10",
         "label": "Website visits",
-        "current": 30919,
+        "current": 30588,
         "target": 1500,
         "status": "green",
         "needs": null
@@ -222,8 +222,8 @@
   "counters": {
     "articles": 163,
     "reels": 57,
-    "social_posts": 1181,
-    "followers": 458,
+    "social_posts": 1182,
+    "followers": 457,
     "engagement": 8,
     "yt_views": 2633,
     "yt_shorts": 73,
@@ -254,8 +254,8 @@
     },
     {
       "title": "\ud83d\udce3 Social posts behind this week",
-      "why": "28/150 \u2014 122 short of pace.",
-      "prompt": "We're behind on social posts this week (28/150). Refill the social queues / add more variant cards."
+      "why": "25/150 \u2014 125 short of pace.",
+      "prompt": "We're behind on social posts this week (25/150). Refill the social queues / add more variant cards."
     },
     {
       "title": "\ud83c\udfac Reels behind this week",
@@ -269,8 +269,8 @@
     },
     {
       "title": "\ud83d\udc65 New followers (all) behind this week",
-      "why": "9/120 \u2014 111 short of pace.",
-      "prompt": "We're behind on new followers (all) this week (9/120). Refill the social queues / add more variant cards."
+      "why": "5/120 \u2014 115 short of pace.",
+      "prompt": "We're behind on new followers (all) this week (5/120). Refill the social queues / add more variant cards."
     },
     {
       "title": "\ud83d\udd25 Engagement actions behind this week",

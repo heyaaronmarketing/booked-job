@@ -1,12 +1,12 @@
 {
-  "generated": "2027-01-01T21:19",
+  "generated": "2027-01-02T05:18",
   "min_views_for_rank": 20,
   "channels": {
     "FB Reels": {
       "posts": 25,
-      "views": 7734,
-      "engagements": 7,
-      "er": 0.09
+      "views": 7803,
+      "engagements": 6,
+      "er": 0.08
     },
     "YT Shorts": {
       "posts": 25,
@@ -73,18 +73,6 @@
     },
     {
       "channel": "FB Reels",
-      "id": "2121285121833649",
-      "caption": "You don't lose jobs on price \u2014 you lose them on the phone. New episode 'Answer Your Phone' free at booked-job.com/podcast. \ud83c\udfa7 @PlayMorePods #",
-      "views": 212,
-      "reactions": 1,
-      "comments": 0,
-      "shares": 0,
-      "engagements": 1,
-      "er": 0.47,
-      "date": "2026-12-21"
-    },
-    {
-      "channel": "FB Reels",
       "id": "29584281004533881",
       "caption": "Want to rank #1 for HVAC in your town? The top shop has 519 Google reviews. Here's the real bar by trade. #hvac #contractor #googlereviews\n\n",
       "views": 261,
@@ -109,9 +97,21 @@
     },
     {
       "channel": "FB Reels",
+      "id": "2261892291424379",
+      "caption": "Answer in 5 minutes or lose the job \u2014 the full breakdown's on the pod. Free playbook: https://booked-job.com \ud83d\udc47\n\n\ud83d\udee0\ufe0f Follow for the math nobod",
+      "views": 280,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagements": 0,
+      "er": 0.0,
+      "date": "2027-01-02"
+    },
+    {
+      "channel": "FB Reels",
       "id": "1166385296314899",
       "caption": "When to fire Angi \u2014 the full breakdown's on the pod. Free playbook: https://booked-job.com \ud83d\udc47\n\n\ud83d\udee0\ufe0f Follow for the math nobody in marketing sho",
-      "views": 148,
+      "views": 149,
       "reactions": 0,
       "comments": 0,
       "shares": 0,

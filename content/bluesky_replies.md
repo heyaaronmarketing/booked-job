@@ -2,6 +2,60 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@gafferops.bsky.social**: UK trades reminder: HMRC approved car and van mileage rose from 45p to 55p for the first 10,000 business miles in 2026/27 (up to £5,500 allowable).
+
+Read guide: https://gafferops.co.uk/guides/hmrc-55p
+  → https://bsky.app/profile/gafferops.bsky.social/post/3n62qw44fe62k
+
+- **@petipois.bsky.social**: Still without a website? You don't need one. Get a professional business page for £75 a year, no monthly fees. lclpage.com #smallbusiness #localbusiness #trades
+  → https://bsky.app/profile/petipois.bsky.social/post/3n636cjaby225
+
+- **@coachgilbert66.bsky.social**: 🚀 2027 Is the Year to Work Smarter, Grow Faster & Spend Less!
+
+Are you a 1099 independent contractor, entrepreneur or small business owner struggling with rising expenses, generating leads, marketing 
+  → https://bsky.app/profile/coachgilbert66.bsky.social/post/3n644nddqbs24
+
+- **@roofingleadshq.bsky.social**: Multiple Google Business Profiles for one roofing shop? We say one profile, many city pages. How many cities do you cover?
+
+https://roofingleadscompany.com/audit?utm_source=bluesky&utm_medium=social&u
+  → https://bsky.app/profile/roofingleadshq.bsky.social/post/3n5m2opmovq2p
+
+- **@stylelib.org**: Plumbing Spl HTML Template
+
+ https://stylelib.org/?p=325385 
+
+#constructor #handyman #painter #plumbing #remodeling #renovation #roofing #sitetemplates #template #themeforest #business #plumber #corpo
+  → https://bsky.app/profile/stylelib.org/post/3n5m4kzqugt26
+
+- **@stylelib.org**: Rafter – Roofing Services WordPress Theme
+
+ https://stylelib.org/?p=901158 
+
+#remodeling #renovation #roofing #themeforest #wordpress #business #corporate #maintenance #construction
+  → https://bsky.app/profile/stylelib.org/post/3n5ni5s3wxe2s
+
+- **@prapproach.bsky.social**: Lost two shingles on Christmas Day. 
+
+Brand new shingles on a brand new roof. 
+
+A great small business just came out to fix it for us. 
+
+The nails used in our cap line are too short and the tar didn’t
+  → https://bsky.app/profile/prapproach.bsky.social/post/3n5nxqyitas2s
+
+- **@seoillusion.bsky.social**: Looking to attract more customers and grow your roofing business? SEO for Roofing Companies is an effective way to improve your online visibility and reach potential customers searching for roofing se
+  → https://bsky.app/profile/seoillusion.bsky.social/post/3n5orxucf2k2k
+
+- **@fixfoxai.bsky.social**: If you run or own a sign and print shop, listen to who picked up at 8:45 PM.
+
+A roofing contractor called a sign and print shop at 8:45 PM, when the business was closed. He ran out of yard signs with 
+  → https://bsky.app/profile/fixfoxai.bsky.social/post/3n62wbnusrl2q
+
+- **@natalie-reed.bsky.social**: Nazr Irfan once delivered pizzas while running an agency. Today he leads two businesses. The story of a software project manager who found his niche in roofing.
+
+https://yespress.io/nazr-irfan?utm_sou
+  → https://bsky.app/profile/natalie-reed.bsky.social/post/3n64exvj3aw2m
+
 - **@gohirevirtual.bsky.social**: Electricians: if you could hand off one back-office task tomorrow, which would it be? Scheduling, quote follow-ups, or paperwork? A virtual assistant can take any of them. https://gohirevirtual.com/so
   → https://bsky.app/profile/gohirevirtual.bsky.social/post/3n5hduz2xad2o
 
@@ -167,50 +221,3 @@ Chris Heidlebaugh | Digital Mar
 
 If the answer takes a minute to explain, the plan may
   → https://bsky.app/profile/leadvalets.bsky.social/post/3n5dpavajmt2u
-
-- **@extremecdnliberal.bsky.social**: Former spy chiefs warn #Carney to tread carefully with new FOREIGN SPY SERVICE
-Yeah, because the rest of the world isn’t used to Canada being in the know …
-
-Anyone who’s insecure about this has someth
-  → https://bsky.app/profile/extremecdnliberal.bsky.social/post/3n4hbitl4wk2p
-
-- **@babayaga25.bsky.social**: Sure. But you could say that about any company in a high demand field.
-
-"Don't use this service because the business might become a monopoly eventually" isn't going to seriously dissuade anyone in dem
-  → https://bsky.app/profile/babayaga25.bsky.social/post/3n4xp2264ws22
-
-- **@betabound.bsky.social**: Verizon is testing a new AI receptionist for small businesses that answers calls, books appointments, and captures leads. Run a trade or field-service business on Verizon Business? Click here to apply
-  → https://bsky.app/profile/betabound.bsky.social/post/3n5rew4cwis2i
-
-- **@lisalarue.bsky.social**: This whole business is sketch!!https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading?renderPlatform=nprone_ios&unified=true
-  → https://bsky.app/profile/lisalarue.bsky.social/post/3n5tgbcsbws2x
-
-- **@brssupply.bsky.social**: How to Cut Commercial Roofing Costs?
-
-Partnering with a trusted commercial roofing supply company in Marietta, GA helps you select quality materials, reduce waste, and keep roofing expenses under cont
-  → https://bsky.app/profile/brssupply.bsky.social/post/3n5pslnrbnc2p
-
-- **@natalie-reed.bsky.social**: Nasdaq paid $110 million for a company that helped Wall Street stop bad trades. Meet FTEN.
-
-https://yespress.io/ften?utm_source=bluesky&utm_medium=social on Yespress
-  → https://bsky.app/profile/natalie-reed.bsky.social/post/3n5svtbjxb72r
-
-- **@refigman.bsky.social**: As a small business owner, white male, a college education, skilled in the trades, more than any white male group in the USA, we’re discriminated against the most in an attempt to bring required balan
-  → https://bsky.app/profile/refigman.bsky.social/post/3len6bblir22y
-
-- **@premarcu.bsky.social**: Rebuilt a quote-drafting flow for a small trades business.
-
-V1 wrote clean professional quotes. The owner rewrote every one.
-
-So I fed it his own past emails and had it copy his phrasing, not mine.
-
-A
-  → https://bsky.app/profile/premarcu.bsky.social/post/3mzuhohmb6x26
-
-- **@sectoroneinc.bsky.social**: Searching for "HVAC repair near me," but still wondering whether you have found the right company? Choosing someone to service your home or business should come with confidence, not uncertainty. At Se
-  → https://bsky.app/profile/sectoroneinc.bsky.social/post/3n5op72penx2o
-
-- **@roofingleadshq.bsky.social**: Google business profile categories: is yours roofing contractor or something broader? Narrow wins.
-
-https://roofingleadscompany.com/guides/get-more-roofing-calls-from-google-maps?utm_source=bluesky&ut
-  → https://bsky.app/profile/roofingleadshq.bsky.social/post/3n5gzrkzbsn2a
