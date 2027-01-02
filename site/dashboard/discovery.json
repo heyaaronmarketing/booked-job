@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T22:07:55Z",
+  "updated": "2027-01-02T03:19:39Z",
   "reddit": [
     {
       "name": "r/HVAC",
@@ -77,39 +77,39 @@
   "mastodon": {
     "tags": [
       {
-        "tag": "#contractors",
-        "uses": 37,
-        "link": "https://mastodon.social/tags/contractors"
-      },
-      {
         "tag": "#homeimprovement",
-        "uses": 35,
+        "uses": 33,
         "link": "https://mastodon.social/tags/homeimprovement"
       },
       {
+        "tag": "#contractors",
+        "uses": 26,
+        "link": "https://mastodon.social/tags/contractors"
+      },
+      {
         "tag": "#hvac",
-        "uses": 21,
+        "uses": 16,
         "link": "https://mastodon.social/tags/hvac"
       },
       {
         "tag": "#plumbing",
-        "uses": 17,
+        "uses": 11,
         "link": "https://mastodon.social/tags/plumbing"
       },
       {
         "tag": "#hvacr",
-        "uses": 6,
+        "uses": 5,
         "link": "https://mastodon.social/tags/hvacr"
       },
       {
-        "tag": "#HVACControls",
-        "uses": 6,
-        "link": "https://mastodon.social/tags/HVACControls"
+        "tag": "#contractor",
+        "uses": 5,
+        "link": "https://mastodon.social/tags/contractor"
       },
       {
-        "tag": "#contractor",
-        "uses": 6,
-        "link": "https://mastodon.social/tags/contractor"
+        "tag": "#HVACControls",
+        "uses": 4,
+        "link": "https://mastodon.social/tags/HVACControls"
       },
       {
         "tag": "#roofing",
@@ -140,7 +140,7 @@
     "accounts": [
       {
         "handle": "@BusinessInsider@flipboard.com",
-        "followers": 471657,
+        "followers": 471658,
         "link": "https://flipboard.com/@BusinessInsider"
       },
       {
@@ -155,7 +155,7 @@
       },
       {
         "handle": "@homeassistant@fosstodon.org",
-        "followers": 24172,
+        "followers": 24173,
         "link": "https://fosstodon.org/@homeassistant"
       },
       {
@@ -165,12 +165,12 @@
       },
       {
         "handle": "@home-page-newyorktimes@flipboard.com",
-        "followers": 8442,
+        "followers": 8441,
         "link": "https://flipboard.com/@newyorktimes/home-page-91uottdbz"
       },
       {
         "handle": "@BusinessPunk@flipboard.com",
-        "followers": 7272,
+        "followers": 7273,
         "link": "https://flipboard.com/@BusinessPunk"
       },
       {
@@ -185,7 +185,7 @@
       },
       {
         "handle": "@Noshir",
-        "followers": 733,
+        "followers": 732,
         "link": "https://mastodon.social/@Noshir"
       }
     ]
@@ -194,21 +194,21 @@
     {
       "handle": "@handymanken.bsky.social",
       "display": "Ken",
-      "followers": 10905,
+      "followers": 10907,
       "desc": "A handyman, problem solver, husband, father, grandfather, American, democrat, disappointed person",
       "link": "https://bsky.app/profile/handymanken.bsky.social"
     },
     {
       "handle": "@hungcontractor.bsky.social",
       "display": "Hung contractor",
-      "followers": 8721,
+      "followers": 8722,
       "desc": "…",
       "link": "https://bsky.app/profile/hungcontractor.bsky.social"
     },
     {
       "handle": "@hndymn.bsky.social",
       "display": "HandymanNick",
-      "followers": 4461,
+      "followers": 4463,
       "desc": "Married pig faggot growing its hole, spreading some love and ffinding its tribe| 18+ | FF | piss | cum | big toys | big ",
       "link": "https://bsky.app/profile/hndymn.bsky.social"
     },
@@ -222,7 +222,7 @@
     {
       "handle": "@john-is-naked.bsky.social",
       "display": "Handyman John",
-      "followers": 2425,
+      "followers": 2455,
       "desc": "I'm working on my bucket list project.   I'm trying to video myself Cumming in 100 different places.   I plan to post th",
       "link": "https://bsky.app/profile/john-is-naked.bsky.social"
     },

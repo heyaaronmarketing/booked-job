@@ -2,6 +2,70 @@
 
 _Auto-surfaced relevant conversations. Reply by hand (keeps it human + safe). Newest first._
 
+- **@gohirevirtual.bsky.social**: Electricians: if you could hand off one back-office task tomorrow, which would it be? Scheduling, quote follow-ups, or paperwork? A virtual assistant can take any of them. https://gohirevirtual.com/so
+  → https://bsky.app/profile/gohirevirtual.bsky.social/post/3n5hduz2xad2o
+
+- **@stylelib.org**: Reneva –  Small Business HTML Template
+
+ https://stylelib.org/?p=285538 
+
+#buildingcompany #constructor #electrician #handyman #painter #renovation #sitetemplates #themeforest #architect #architecture
+  → https://bsky.app/profile/stylelib.org/post/3n5kreipl3h22
+
+- **@stylelib.org**: Cleaning – Purify Service WordPress Theme
+
+ https://stylelib.org/?p=133827 
+
+#cleaning #electrician #handyman #painter #themeforest #wordpress #business #plumber #building #corporate #maintenance #con
+  → https://bsky.app/profile/stylelib.org/post/3n5lf43c3su26
+
+- **@stylelib.org**: Bixol – Cleaning Services HTML Template
+
+ https://stylelib.org/?p=426294 
+
+#cleaning #cleaningcompany #electrician #handyman #painter #sitetemplates #themeforest #themexriver #business #plumber #corpo
+  → https://bsky.app/profile/stylelib.org/post/3n5pvbg233i2m
+
+- **@stylelib.org**: Vastcon – Construction  Building WordPress Theme
+
+ https://themes.stylelib.org/?p=839674 
+
+#architecture #builder #building #business #company #construction #constructor #contractor #corporate #electr
+  → https://bsky.app/profile/stylelib.org/post/3n5qkiwtznn26
+
+- **@gimsresults.bsky.social**: Five-minute check for tonight.
+
+Search your main job, like "electrician Joondalup". Google's map shows three businesses, each with its category under the name. Note each category.
+
+Your main category 
+  → https://bsky.app/profile/gimsresults.bsky.social/post/3n5rervbthx26
+
+- **@seoontop.bsky.social**: Need a trusted Nassau County electrician? Discover why professional electrical services are essential for safety, efficiency, and protecting your home or business from costly electrical issues.
+
+#Nass
+  → https://bsky.app/profile/seoontop.bsky.social/post/3n5zhxxzwgs2n
+
+- **@ownlisto.bsky.social**: ⚡ Are you an electrician looking for more customers?
+
+Promote your electrical services on OwnListo! List your business, share your contact details, and help people find your services online.
+
+👉 ownlis
+  → https://bsky.app/profile/ownlisto.bsky.social/post/3n5zpwtpxak2c
+
+- **@stylelib.org**: Fixology – Handyman Multi-Service WordPress Theme
+
+ https://themes.stylelib.org/?p=3591 
+
+#business #construction #corporate #electrician #engineering #handyman #industry #maintenance #plumber #renova
+  → https://bsky.app/profile/stylelib.org/post/3n62t36yrdu27
+
+- **@stylelib.org**: Clifton – Cleaning Service Agency WordPress Theme
+
+ https://themes.stylelib.org/?p=810236 
+
+#agency #business #contractor #corporate #electrician #handyman #maintenance #painter #plumber #themeforest 
+  → https://bsky.app/profile/stylelib.org/post/3n63kk7nio72l
+
 - **@dsmhomeservices.bsky.social**: Own a home-service business in the Des Moines area? Basic listings in our directory are free. Request a listing or correct your details here: dsm-home-services-directory.pages.dev/request-list... #Des
   → https://bsky.app/profile/dsmhomeservices.bsky.social/post/3n5tubqmbx22u
 
@@ -150,45 +214,3 @@ A
 
 https://roofingleadscompany.com/guides/get-more-roofing-calls-from-google-maps?utm_source=bluesky&ut
   → https://bsky.app/profile/roofingleadshq.bsky.social/post/3n5gzrkzbsn2a
-
-- **@websitebuilders.bsky.social**: Your landscaping/roofing/HVAC business deserves a website that actually converts. We build it, optimize it for local SEO, add an AI chatbot to answer questions 24/7, and automate your lead follow-up. 
-  → https://bsky.app/profile/websitebuilders.bsky.social/post/3n5hc46y4l72o
-
-- **@seoillusion.bsky.social**: Looking to attract more customers and grow your roofing business? SEO for Roofing Companies is an effective way to improve your online visibility and reach potential customers searching for roofing se
-  → https://bsky.app/profile/seoillusion.bsky.social/post/3n5orxucf2k2k
-
-- **@natlantastar.bsky.social**: A Sandy Springs HVAC company builds its business one referral at a time
-
-Dana Marek sometimes hears a question from customers: Why haven’t we heard of your company before?...
-  → https://bsky.app/profile/natlantastar.bsky.social/post/3mxra5dbutq2a
-
-- **@whatagentscando.com**: Own a small business? Your old quotes might be money.
-
-An HVAC owner had Grok Bot send 100+ personal follow-ups from his phone, each using the customer's real appointment. He says one became a $2,000 
-  → https://bsky.app/profile/whatagentscando.com/post/3mz6wxrgndd2z
-
-- **@rumedre.bsky.social**: 5/10 presence through relevant marketing strategies. AEO — Owner question Q: How can an HVAC, plumbing or electrical contractor attract more local customers? A: Contractors can improve local visibilit
-  → https://bsky.app/profile/rumedre.bsky.social/post/3n5okwm7abt2j
-
-- **@petipois.bsky.social**: Got no website? Your own LclPage business page is a professional online presence for £75 for 12 months. lclpage.com #smallbusiness #localbusiness #trades
-  → https://bsky.app/profile/petipois.bsky.social/post/3n5oczoeqcs2v
-
-- **@fife4europe.mastodon.scot.ap.brid.gy**: Cutting off skilled EU trades turned a tough skills shortage into a crisis. You can't build homes with Brexit slogans—and AI can't lay bricks or retrofit houses. What did "taking back control" actuall
-  → https://bsky.app/profile/fife4europe.mastodon.scot.ap.brid.gy/post/3n5oe43i4rdd2
-
-- **@hopeandhire.bsky.social**: At 24, Hunter Harris owns Rebmulp Mobile Detailing in the Phoenix area. After New Freedom, a Phoenix reentry program, he worked as a painter, then started his detailing business when layoffs hit his p
-  → https://bsky.app/profile/hopeandhire.bsky.social/post/3n5libzi7y52k
-
-- **@prapproach.bsky.social**: Lost two shingles on Christmas Day. 
-
-Brand new shingles on a brand new roof. 
-
-A great small business just came out to fix it for us. 
-
-The nails used in our cap line are too short and the tar didn’t
-  → https://bsky.app/profile/prapproach.bsky.social/post/3n5nxqyitas2s
-
-- **@handle.invalid**: Contractor states: "I don't own my website." Ask your marketing company one thing today: If I leave, what do I keep? Get the answer in writing. What's yours? Tell me in the comments.
-
-Chris Heidlebaug
-  → https://bsky.app/profile/handle.invalid/post/3n5eavqtmt42e

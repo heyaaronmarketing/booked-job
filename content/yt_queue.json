@@ -342,19 +342,6 @@
       "thumbnail": "site/thumbs/bj-angi-thumb.png"
     },
     {
-      "id": "pod-ep03-lie",
-      "hook": "Cost per lead is a lie",
-      "title": "Cost per lead is a lie #Shorts",
-      "description": "Cost per lead is a lie\n\nFull episode + free playbook: https://booked-job.com #Shorts",
-      "tags": [
-        "contractor",
-        "homeservices",
-        "leadgeneration",
-        "marketing"
-      ],
-      "video": "site/reels/pod-ep03-lie.mp4"
-    },
-    {
       "id": "pod-ep01-cost",
       "hook": "$542 vs $168 — the Angi tax",
       "title": "$542 vs $168 — the Angi tax #Shorts",
@@ -366,6 +353,19 @@
         "marketing"
       ],
       "video": "site/reels/pod-ep01-cost.mp4"
+    },
+    {
+      "id": "pod-ep03-lie",
+      "hook": "Cost per lead is a lie",
+      "title": "Cost per lead is a lie #Shorts",
+      "description": "Cost per lead is a lie\n\nFull episode + free playbook: https://booked-job.com #Shorts",
+      "tags": [
+        "contractor",
+        "homeservices",
+        "leadgeneration",
+        "marketing"
+      ],
+      "video": "site/reels/pod-ep03-lie.mp4"
     },
     {
       "id": "stop-renting-leads",
@@ -648,6 +648,19 @@
       "video": "site/reels/bj-slow.mp4"
     },
     {
+      "id": "pod-ep01-starter",
+      "hook": "The ONE time Angi actually makes sense",
+      "title": "The ONE time Angi actually makes sense #Shorts",
+      "description": "The ONE time Angi actually makes sense\n\nFull episode + free playbook: https://booked-job.com #Shorts",
+      "tags": [
+        "contractor",
+        "homeservices",
+        "leadgeneration",
+        "marketing"
+      ],
+      "video": "site/reels/pod-ep01-starter.mp4"
+    },
+    {
       "id": "pod-ep03-trap",
       "hook": "Why the 'cheap' lead is the expensive one",
       "title": "Why the 'cheap' lead is the expensive one #Shorts",
@@ -672,19 +685,6 @@
         "marketing"
       ],
       "video": "site/reels/pod-ep03-exclusive.mp4"
-    },
-    {
-      "id": "pod-ep01-starter",
-      "hook": "The ONE time Angi actually makes sense",
-      "title": "The ONE time Angi actually makes sense #Shorts",
-      "description": "The ONE time Angi actually makes sense\n\nFull episode + free playbook: https://booked-job.com #Shorts",
-      "tags": [
-        "contractor",
-        "homeservices",
-        "leadgeneration",
-        "marketing"
-      ],
-      "video": "site/reels/pod-ep01-starter.mp4"
     },
     {
       "id": "bj-cheapbid",
